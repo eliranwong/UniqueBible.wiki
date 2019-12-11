@@ -1,1 +1,0 @@
-# Descriptions on config.py
