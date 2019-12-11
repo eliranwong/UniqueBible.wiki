@@ -12,7 +12,9 @@ You can always restore to default settings, by:
 
 # Version number
 
-The first line is the version number.  It helps to check if a newer version is available.  Do NOT change it!
+The first line is the version number.  It helps to check if a newer version is available.
+
+<b>Do NOT change it!</b>
 
 > config.version = 5.5
 
