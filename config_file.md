@@ -1,6 +1,8 @@
 # File "config.py"
 
-This document describes items of configuration file "config.py".  You may change some of them according to your needs.
+This document describes items of configuration file "config.py".
+
+You may change some of them according to your needs.
 
 # Version number
 
