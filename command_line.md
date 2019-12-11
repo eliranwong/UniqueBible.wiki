@@ -1,3 +1,14 @@
+# Command Line
+
+UniqueBible.app support a set of command lines for quick navigation to bible passages or tools.
+
+# General Remarks:
+
+These remarks apply to all supported commands described below.
+
+1) Use of command KEYWORD is case-insensitive.  For example, "compare:::John 3:16" produces the same result as "COMPARE:::John 3:16"
+2) Where bible reference is part of a command, common book abbreviations are supported.  For example, the following references are all accepted:
+"John 3:16", "Jn 3:16", "Joh 3:16"
 
 # [KEYWORD] BIBLE
 <b>Feature - </b>Open a bible chapter or multiples verses on main or study view.<br>
