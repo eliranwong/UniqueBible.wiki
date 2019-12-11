@@ -1,13 +1,14 @@
 # [KEYWORD] BIBLE
-Feature - Open a bible chapter or multiples verses on main or study view.<br>
-Usage - BIBLE:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
-Remarks:<br>
+<b>Feature - </b>Open a bible chapter or multiples verses on main or study view.<br>
+<b>Usage - </b>BIBLE:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
+<b>Remarks:</b><br>
 1) The bible version currently active on main view is opened by default if "[BIBLE_VERSION]:::" or "BIBLE:::[BIBLE_VERSION]:::" is omitted.<br>
 2) If "BIBLE:::" command is called from manual entry via command field or a link within the content on main view, bible text is opened on main view.<br>
 3) If "BIBLE:::" command is called from a link within the content on study view and "Bible Display on Study View" is enabled, bible text is opened on study view.<br>
 4) If "BIBLE:::" command is called from a link within the content on study view and "Bible Display on Study View" is disabled, bible text is opened on main view.<br>
 5) Common abbreviations of bible references are supported.<br>
-Examples:<br>
+<br>
+<b>Examples:</b><br>
 e.g. John 3:16<br>
 e.g. Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. BIBLE:::John 3:16<br>
@@ -15,12 +16,13 @@ e.g. BIBLE:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. BIBLE:::KJV:::John 3:16<br>
 e.g. BIBLE:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 # [KEYWORD] MAIN
-Feature - Open a bible chapter or multiples verses on main view.<br>
-Usage - MAIN:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
-Remarks:<br>
+<b>Feature - </b>Open a bible chapter or multiples verses on main view.<br>
+<b>Usage - </b>MAIN:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
+<b>Remarks:</b><br>
 1) The bible version currently active on main view is opened by default if "[BIBLE_VERSION]:::" or "MAIN:::[BIBLE_VERSION]:::" is omitted.<br>
 2) Common abbreviations of bible references are supported.<br>
-Examples:<br>
+<br>
+<b>Examples:</b><br>
 e.g. John 3:16<br>
 e.g. Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. MAIN:::John 3:16<br>
@@ -28,27 +30,28 @@ e.g. MAIN:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. MAIN:::KJV:::John 3:16<br>
 e.g. MAIN:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 # [KEYWORD] STUDY
-Feature - Open a bible chapter or multiples verses on study / main view.<br>
-Usage - STUDY:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
-Remarks:<br>
+<b>Feature - </b>Open a bible chapter or multiples verses on study / main view.<br>
+<b>Usage - </b>STUDY:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
+<b>Remarks:</b><br>
 1) The bible version currently active on study view is opened by default if "[BIBLE_VERSION]:::" is omitted.<br>
 2) If "Bible Display on Study View" is enabled, bible text is opened on study view.<br>
 3) If "Bible Display on Study View" is disabled, bible text is opened on main view.<br>
 4) Common abbreviations of bible references are supported.<br>
-Examples:<br>
+<br>
+<b>Examples:</b><br>
 e.g. STUDY:::John 3:16<br>
 e.g. STUDY:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. STUDY:::KJV:::John 3:16<br>
 e.g. STUDY:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 # [KEYWORD] TEXT
-Feature - Change the bible version of the currently active passage on main view.<br>
-Usage - TEXT:::[BIBLE_VERSION]<br>
+<b>Feature - </b>Change the bible version of the currently active passage on main view.<br>
+<b>Usage - </b>TEXT:::[BIBLE_VERSION]<br>
 e.g. TEXT:::KJV<br>
 e.g. TEXT:::NET<br>
 # [KEYWORD] COMPARE
-Feature - Compare bible versions of a single or multiple references.<br>
-Usage - COMPARE:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
-Remarks:<br>
+<b>Feature - </b>Compare bible versions of a single or multiple references.<br>
+<b>Usage - </b>COMPARE:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
+<b>Remarks:</b><br>
 1) All installed bible versions are opened for comparison if "[BIBLE_VERSION(S)]:::" is omitted.<br>
 2) Multiple bible versions for comparison are separated by "_".<br>
 3) If a single reference is entered and bible versions for comparison are specified, verses of the same chapter of the entered reference are opened.<br>
@@ -57,9 +60,9 @@ e.g. COMPARE:::John 3:16<br>
 e.g. COMPARE:::KJV_NET_CUV:::John 3:16<br>
 e.g. COMPARE:::KJV_NET_CUV:::John 3:16; Rm 5:8<br>
 # [KEYWORD] PARALLEL
-Feature - Display bible versions of the same chapter in parallel columns.<br>
-Usage - PARALLEL:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE]<br>
-Remarks:<br>
+<b>Feature - </b>Display bible versions of the same chapter in parallel columns.<br>
+<b>Usage - </b>PARALLEL:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE]<br>
+<b>Remarks:</b><br>
 1) Multiple bible versions for comparison are separated by "_".<br>
 2) If a single reference is entered and bible versions for comparison are specified, verses of the same chapter of the entered reference are opened.<br>
 3) Muliple verse references are supported for comparison.<br>
@@ -97,17 +100,17 @@ e.g. CROSSREFERENCE:::Gen 1:1<br>
 # [KEYWORD] TSKE
 e.g. TSKE:::Gen 1:1<br>
 # [KEYWORD] COMMENTARY
-Feature - Open commentary of a bible reference.<br>
-Usage - COMMENTARY:::[COMMENTARY_MODULE]:::[BIBLE_REFERENCE]<br>
-Remarks:<br>
+<b>Feature - </b>Open commentary of a bible reference.<br>
+<b>Usage - </b>COMMENTARY:::[COMMENTARY_MODULE]:::[BIBLE_REFERENCE]<br>
+<b>Remarks:</b><br>
 1) The last opened commentary module is opened if "[COMMENTARY_MODULE]:::" is omitted.<br>
 2) Commentary is opened on study view.<br>
 e.g. COMMENTARY:::John 3:16<br>
 e.g. COMMENTARY:::CBSC:::John 3:16<br>
 # [KEYWORD] COMMENTARY2
-Feature - Open commentary of a bible reference.<br>
-Usage - COMMENTARY2:::[COMMENTARY_MODULE]:::[BIBLE_REFERENCE]<br>
-Remarks:<br>
+<b>Feature - </b>Open commentary of a bible reference.<br>
+<b>Usage - </b>COMMENTARY2:::[COMMENTARY_MODULE]:::[BIBLE_REFERENCE]<br>
+<b>Remarks:</b><br>
 1) The last opened commentary module is opened if "[COMMENTARY_MODULE]:::" is omitted.<br>
 2) Commentary is opened on study view.<br>
 3) Bible reference used with "COMMENTARY2:::" is formatted as [BOOK_NUMBER.CHAPTER_NUMBER.VERSE_NUMBER], see examples below.<br>
