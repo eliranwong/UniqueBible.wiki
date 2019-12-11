@@ -2,7 +2,7 @@
 
 Click on the download button on this page to download a zip copy of this repository, i.e. "UniqueBible-master.zip".
 
-<img src="../downloadButton.png">
+<img src="../tree/master/installation/downloadButton.png">
 
 # Installation
 
