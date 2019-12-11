@@ -1,6 +1,6 @@
 # Command Line
 
-UniqueBible.app support a set of command lines for quick navigation to bible passages or tools.
+UniqueBible.app supports a set of command lines for quick navigation to bible passages or tools.
 
 # General Remarks:
 
