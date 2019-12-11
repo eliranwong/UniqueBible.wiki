@@ -4,6 +4,12 @@ This document describes items of configuration file "config.py".
 
 You may change some of them according to your needs.
 
+You can always restore to default settings, by:
+
+1) close the app.
+2) delete file "config.py"
+3) open the app again and close properly.
+
 # Version number
 
 The first line is the version number.  It helps to check if a newer version is available.  Do NOT change it!
