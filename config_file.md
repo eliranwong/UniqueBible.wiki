@@ -18,7 +18,9 @@ The first line is the version number.  It helps to check if a newer version is a
 
 > config.version = 5.5
 
-# Personal google api key for display of google maps
+# Personal google api key
+
+You can enter your personal google api key here.  It removes the water mark "... development ..." of google maps when you access "Exhaustive Library of Bible Locations".
 
 > config.myGoogleApiKey = ""
 
