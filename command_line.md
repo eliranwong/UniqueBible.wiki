@@ -15,6 +15,7 @@ e.g. BIBLE:::John 3:16<br>
 e.g. BIBLE:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 e.g. BIBLE:::KJV:::John 3:16<br>
 e.g. BIBLE:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4<br>
+
 # [KEYWORD] MAIN
 <b>Feature - </b>Open a bible chapter or multiples verses on main view.<br>
 <b>Usage - </b>MAIN:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
