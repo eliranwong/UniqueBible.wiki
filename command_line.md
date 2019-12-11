@@ -58,6 +58,7 @@ These remarks apply to all supported commands described below.
 # [KEYWORD] TEXT
 <b>Feature - </b>Change the bible version of the currently active passage on main view.<br>
 <b>Usage - </b>TEXT:::[BIBLE_VERSION]<br>
+<br>
 <b>e.g. </b>TEXT:::KJV<br>
 <b>e.g. </b>TEXT:::NET<br>
 
@@ -69,6 +70,7 @@ These remarks apply to all supported commands described below.
 2) Multiple bible versions for comparison are separated by "_".<br>
 3) If a single reference is entered and bible versions for comparison are specified, verses of the same chapter of the entered reference are opened.<br>
 4) Muliple verse references are supported for comparison.<br>
+<br>
 <b>e.g. </b>COMPARE:::John 3:16<br>
 <b>e.g. </b>COMPARE:::KJV_NET_CUV:::John 3:16<br>
 <b>e.g. </b>COMPARE:::KJV_NET_CUV:::John 3:16; Rm 5:8<br>
@@ -81,6 +83,7 @@ These remarks apply to all supported commands described below.
 2) If a single reference is entered and bible versions for comparison are specified, verses of the same chapter of the entered reference are opened.<br>
 3) Muliple verse references are supported for comparison.<br>
 4) Only the bible version currently active on main view is opened if "[BIBLE_VERSION(S)]:::" is omitted.<br>
+<br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16<br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16; Rm 5:8<br>
 
@@ -133,6 +136,7 @@ alias of, <b>e.g. </b>ADVANCEDISEARCH:::KJV:::Scripture LIKE "%love%" OR Scriptu
 <b>Remarks:</b><br>
 1) The last opened commentary module is opened if "[COMMENTARY_MODULE]:::" is omitted.<br>
 2) Commentary is opened on study view.<br>
+<br>
 <b>e.g. </b>COMMENTARY:::John 3:16<br>
 <b>e.g. </b>COMMENTARY:::CBSC:::John 3:16<br>
 
@@ -143,6 +147,7 @@ alias of, <b>e.g. </b>ADVANCEDISEARCH:::KJV:::Scripture LIKE "%love%" OR Scriptu
 1) The last opened commentary module is opened if "[COMMENTARY_MODULE]:::" is omitted.<br>
 2) Commentary is opened on study view.<br>
 3) Bible reference used with "COMMENTARY2:::" is formatted as [BOOK_NUMBER.CHAPTER_NUMBER.VERSE_NUMBER], see examples below.<br>
+<br>
 <b>e.g. </b>COMMENTARY2:::43.3.16<br>
 <b>e.g. </b>COMMENTARY2:::CBSC:::43.3.16<br>
 
