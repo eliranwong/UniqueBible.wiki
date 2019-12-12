@@ -6,8 +6,9 @@ UniqueBible.app supports a set of command lines for quick navigation to bible pa
 
 These remarks apply to all supported commands described below.
 
-1) Use of command KEYWORD is case-insensitive.  For example, "compare:::John 3:16" produces the same result as "COMPARE:::John 3:16".
-2) Where bible reference is part of a command, common book abbreviations are supported.  For example, the following references are all accepted:<br>
+1) You can press "TAB" as a shortcut to make command line field in focus and ready for typing.
+2) Use of command KEYWORD is case-insensitive.  For example, "compare:::John 3:16" produces the same result as "COMPARE:::John 3:16".
+3) Where bible reference is part of a command, common book abbreviations are supported.  For example, the following references are all accepted:<br>
 "John 3:16", "Jn 3:16", "Joh 3:16".
 
 # [KEYWORD] BIBLE
