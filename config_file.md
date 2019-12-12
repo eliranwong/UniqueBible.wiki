@@ -122,6 +122,10 @@ Remarks: More tabs may make slower the app to run.  Please use a reasonable numb
 
 > config.importRtlOT = False
 
+# List of modules, which contains Hebrew / Greek texts
+
+> config.originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']
+
 # List of modules, which contains right-to-left texts on old testament
 
 > config.rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]
