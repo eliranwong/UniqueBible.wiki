@@ -90,6 +90,20 @@ These remarks apply to all supported commands described below.
 <b>e.g. </b>DIFF:::Joh 3:16<br>
 <b>e.g. </b>DIFF:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
 
+# [KEYWORD] DIFFERENT
+<b>Feature - </b>same as [KEYWORD] DIFF<br>
+<b>Usage - </b>DIFFERENT:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
+<br>
+<b>e.g. </b>DIFFERENT:::Joh 3:16<br>
+<b>e.g. </b>DIFFERENT:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
+
+# [KEYWORD] DIFFERENCE
+<b>Feature - </b>same as [KEYWORD] DIFF<br>
+<b>Usage - </b>DIFFERENCE:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
+<br>
+<b>e.g. </b>DIFFERENCE:::Joh 3:16<br>
+<b>e.g. </b>DIFFERENCE:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
+
 # [KEYWORD] PARALLEL
 <b>Feature - </b>Display bible versions of the same chapter in parallel columns.<br>
 <b>Usage - </b>PARALLEL:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE]<br>
