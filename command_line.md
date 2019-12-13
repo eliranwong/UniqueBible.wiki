@@ -10,6 +10,7 @@ These remarks apply to all supported commands described below.
 2) Use of command KEYWORD is case-insensitive.  For example, "compare:::John 3:16" produces the same result as "COMPARE:::John 3:16".
 3) Where bible reference is part of a command, common book abbreviations are supported.  For example, the following references are all accepted:<br>
 "John 3:16", "Jn 3:16", "Joh 3:16".
+4) Keywords starting with "_" are generally internal commands created for GUI operations.  They are not kept as part of history records.
 
 # [KEYWORD] BIBLE
 <b>Feature - </b>Open a bible chapter or multiples verses on main or study view.<br>
@@ -75,6 +76,19 @@ These remarks apply to all supported commands described below.
 <b>e.g. </b>COMPARE:::John 3:16<br>
 <b>e.g. </b>COMPARE:::KJV_NET_CUV:::John 3:16<br>
 <b>e.g. </b>COMPARE:::KJV_NET_CUV:::John 3:16; Rm 5:8<br>
+
+# [KEYWORD] DIFF
+<b>Feature - </b>Compare bible versions against the last opened version, with highlights of differences.<br>
+<b>Dependency - </b>This feature is available since the release of version 5.7.  You have to install package 'diff_match_patch' to run this feature.  Read https://github.com/eliranwong/UniqueBible#install-dependencies for guideline on installation.<br>
+<b>Usage - </b>DIFF:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
+<b>Remarks:</b><br>
+1) Last-opened bible version is always displayed at the top for comparison.<br>
+2) All installed bible versions are opened for comparison if "[BIBLE_VERSION(S)]:::" is omitted.<br>
+3) Multiple bible versions for comparison are separated by "_".<br>
+4) Muliple verse references are supported for comparison.<br>
+<br>
+<b>e.g. </b>DIFF:::Joh 3:16<br>
+<b>e.g. </b>DIFF:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
 
 # [KEYWORD] PARALLEL
 <b>Feature - </b>Display bible versions of the same chapter in parallel columns.<br>
