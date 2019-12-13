@@ -258,3 +258,78 @@ alias of <b>e.g. </b>MORPHOLOGY:::LexicalEntry LIKE '%E70002,%' AND (Morphology 
 
 # [KEYWORD] SEARCHVERSENOTE
 <b>e.g. </b>SEARCHVERSENOTE:::faith<br>
+
+# [KEYWORD] _imv
+<b>e.g. </b>_imv:::1.1.1
+<b>e.g. </b>_imv:::43.3.16
+
+# [KEYWORD] _instantverse
+<b>e.g. </b>_instantVerse:::KJV:::1.1.1
+
+# [KEYWORD] _instantword
+<b>e.g. </b>_instantWord:::1:::h2
+
+# [KEYWORD] _menu
+<b>e.g. </b>_menu:::
+
+# [KEYWORD] _commentary
+<b>e.g. </b>_commentary:::CBSC.1.1.1
+
+# [KEYWORD] _book
+<b>e.g. </b>_book:::
+
+# [KEYWORD] _info
+<b>e.g. </b>_info:::Genesis
+
+# [KEYWORD] _bibleinfo
+<b>e.g. </b>_bibleinfo:::KJV
+
+# [KEYWORD] _commentaryinfo
+<b>e.g. </b>_commentaryinfo:::CBSC
+
+# [KEYWORD] _command
+<b>e.g. </b>_command:::testing
+
+# [KEYWORD] _history
+<b>e.g. </b>_history:::main
+<b>e.g. </b>_history:::study
+
+# [KEYWORD] _historyrecord
+<b>e.g. </b>_historyrecord:::1
+
+# [KEYWORD] _image
+<b>e.g. </b>_image:::EXLBL:::1.jpg
+
+# [KEYWORD] _editchapternote
+<b>e.g. </b>_editchapternote:::
+
+# [KEYWORD] _editversenote
+<b>e.g. </b>_editversenote:::
+
+# [KEYWORD] _openchapternote
+<b>e.g. </b>_openchapternote:::43.3
+
+# [KEYWORD] _openversenote
+<b>e.g. </b>_openversenote:::43.3.16
+
+# [KEYWORD] _openfile
+<b>e.g. </b>_openfile:::1
+
+# [KEYWORD] _editfile
+<b>e.g. </b>_editfile:::1
+
+# [KEYWORD] _website
+<b>e.g. </b>_website:::https://marvel.bible
+
+# [KEYWORD] _uba
+<b>e.g. </b>_uba:::file://notes.uba
+<b>e.g. </b>_uba:::file://note_editor_key_combo.uba
+
+# [KEYWORD] _biblenote
+<b>e.g. </b>_biblenote:::1.1.1.[1]
+
+# [KEYWORD] _lxxword
+<b>e.g. </b>_lxxword:::LXX1:::l1
+
+# [KEYWORD] _paste
+<b>e.g. </b>_paste:::
