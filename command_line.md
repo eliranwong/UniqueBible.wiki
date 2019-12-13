@@ -16,7 +16,7 @@ These remarks apply to all supported commands described below.
 <b>Feature - </b>Open a bible chapter or multiples verses on main or study view.<br>
 <b>Usage - </b>BIBLE:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
 <b>Remarks:</b><br>
-1) The bible version currently active on main view is opened by default if "[BIBLE_VERSION]:::" or "BIBLE:::[BIBLE_VERSION]:::" is omitted.<br>
+1) The bible version last opened on main view is opened by default if "[BIBLE_VERSION]:::" or "BIBLE:::[BIBLE_VERSION]:::" is omitted.<br>
 2) If "BIBLE:::" command is called from manual entry via command field or a link within the content on main view, bible text is opened on main view.<br>
 3) If "BIBLE:::" command is called from a link within the content on study view and "Bible Display on Study View" is enabled, bible text is opened on study view.<br>
 4) If "BIBLE:::" command is called from a link within the content on study view and "Bible Display on Study View" is disabled, bible text is opened on main view.<br>
@@ -33,7 +33,7 @@ These remarks apply to all supported commands described below.
 <b>Feature - </b>Open a bible chapter or multiples verses on main view.<br>
 <b>Usage - </b>MAIN:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
 <b>Remarks:</b><br>
-1) The bible version currently active on main view is opened by default if "[BIBLE_VERSION]:::" or "MAIN:::[BIBLE_VERSION]:::" is omitted.<br>
+1) The bible version last opened on main view is opened by default if "[BIBLE_VERSION]:::" or "MAIN:::[BIBLE_VERSION]:::" is omitted.<br>
 2) Common abbreviations of bible references are supported.<br>
 <br>
 <b>e.g. </b>John 3:16<br>
@@ -47,7 +47,7 @@ These remarks apply to all supported commands described below.
 <b>Feature - </b>Open a bible chapter or multiples verses on study / main view.<br>
 <b>Usage - </b>STUDY:::[BIBLE_VERSION]:::[BIBLE_REFERENCE(S)]<br>
 <b>Remarks:</b><br>
-1) The bible version currently active on study view is opened by default if "[BIBLE_VERSION]:::" is omitted.<br>
+1) The bible version last opened on study view is opened by default if "[BIBLE_VERSION]:::" is omitted.<br>
 2) If "Bible Display on Study View" is enabled, bible text is opened on study view.<br>
 3) If "Bible Display on Study View" is disabled, bible text is opened on main view.<br>
 4) Common abbreviations of bible references are supported.<br>
@@ -58,7 +58,7 @@ These remarks apply to all supported commands described below.
 <b>e.g. </b>STUDY:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4<br>
 
 # [KEYWORD] TEXT
-<b>Feature - </b>Change the bible version of the currently active passage on main view.<br>
+<b>Feature - </b>Change the bible version of the last opened passage on main view.<br>
 <b>Usage - </b>TEXT:::[BIBLE_VERSION]<br>
 <br>
 <b>e.g. </b>TEXT:::KJV<br>
@@ -111,7 +111,7 @@ These remarks apply to all supported commands described below.
 1) Multiple bible versions for comparison are separated by "_".<br>
 2) If a single reference is entered and bible versions for comparison are specified, verses of the same chapter of the entered reference are opened.<br>
 3) Muliple verse references are supported for comparison.<br>
-4) Only the bible version currently active on main view is opened if "[BIBLE_VERSION(S)]:::" is omitted.<br>
+4) Only the bible version last opened on main view is opened if "[BIBLE_VERSION(S)]:::" is omitted.<br>
 <br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16<br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16; Rm 5:8<br>
