@@ -38,3 +38,9 @@ UniqueBible.app supports a set of command lines for quick navigation to bible pa
 
 For details, read:<br>
 [https://github.com/eliranwong/UniqueBible/wiki/command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
+
+# Context Menu
+
+You can open a context menu by selecting a word and right-clicking on it.  It provides quick access to our featured tools.
+
+![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_context_menu.png)
