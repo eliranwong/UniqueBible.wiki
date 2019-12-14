@@ -10,8 +10,12 @@ From top to bottom:
 
 # User Manual
 
-Use our text editor to open the file "notes.uba" located in UniqueBible folder.
+We wrote a brief user manual.
+
+Use our text editor to open the file "notes.uba" located in UniqueBible folder, like our screenshot above.
 
 # Keyboard Shortcuts
+
+We wrote a brief description on available keyboard shortcuts.
 
 Use our text editor to open the file "note_editor_key_combo.uba" located in UniqueBible folder.
