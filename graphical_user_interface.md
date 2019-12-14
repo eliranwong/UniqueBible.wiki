@@ -36,6 +36,5 @@ UniqueBible.app supports a set of command lines for quick navigation to bible pa
 
 ![screenshot_command_line](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_command_line.png)
 
-For details, read:
-
+For details, read:<br>
 [https://github.com/eliranwong/UniqueBible/wiki/command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
