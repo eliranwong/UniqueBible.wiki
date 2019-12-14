@@ -1,4 +1,16 @@
-... pending update ...
+# Guide on Graphical User Interface
+
+We use [Qt (version 5)](https://en.wikipedia.org/wiki/Qt_(software)) to build the graphical interface of our desktop version.  We have tested our graphical user interface on various platforms.  Currently, we support running the desktop version on the following platforms:
+
+* Windows
+* Windows Subsystem for Linux (version 2)
+* macOS
+* Linux
+* Chrome OS via Crostini
+
+[_**Remarks:**_ For iOS / Android, read [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile)]
+
+# Layout
 
 ![screenshot_top](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_top.png)
 
@@ -8,3 +20,12 @@ From top to bottom:
 * Study View Toolbar - Toolbar with buttons working on "Study View".
 
 ![screenshot_views](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_views.png)
+
+From left to right:
+* Main View Sidebar - Sidebar with buttons working on "Main View".
+* Main View - Bible texts are displayed here.  A tab bar is located at the top for organising content in different tabs.
+* Study View - Additional bible texts and content of bible tools are displayed here.  A tab bar is located at the top for organising content in different tabs. 
+* Study View Sidebar - Sidebar with buttons working on "Study View".
+
+At the bottom:
+* Bottom view - Information is displayed here when users hover on verse numbers, linked references or words, with a mouse cursor.
