@@ -17,3 +17,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 * [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
+
+# Code
+
+Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/UniqueBible)
