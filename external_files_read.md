@@ -2,7 +2,7 @@
 
 UniqueBible.app supports reading external files like this Word Document.
 
-Currently, we support opening the following file formats on "Study View"
+Currently, we support opening files of the following formats on "Study View"
 
 * UniqueBible.app File (*.uba) - created with our built-in note editor.
 * HTML File (*.htm / *.html)
