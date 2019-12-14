@@ -2,11 +2,18 @@
 
 Welcome to the UniqueBible wiki!
 
+UniqueBible.app is a cross-platform bible application.
+
+This wiki describes the desktop version, running on Windows / macOS / Linux / Chrome OS.
+
+For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
+
 # Documentation
 
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
 * [application_shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
-
 * [graphical_user_interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
 * [command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
+* [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
+* [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
