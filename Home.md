@@ -21,6 +21,8 @@ Version 5.9
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 * [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
+* [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
+* [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
 
 # Code
 
