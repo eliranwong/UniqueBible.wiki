@@ -46,3 +46,11 @@ You can open a context menu by selecting a word and right-clicking on it.  It pr
 ![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_context_menu.png)
 
 # Text Editor
+
+We have built a text editor for users to write chapter / verse notes, books or training course materials.
+
+![screenshot_text_editor](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_text_editor.png)
+
+Read more at:
+
+[https://github.com/eliranwong/UniqueBible/wiki/text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
