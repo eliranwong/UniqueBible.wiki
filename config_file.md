@@ -1,10 +1,10 @@
 # File "config.py"
 
-This document describes items of configuration file "config.py".
+"config.py" is a plain text file, containing configuration settings of UniqueBible.app.  This file is generated when the app is launched in the first time.
 
-You may change some of them according to your needs.
+This document describes items of configuration file "config.py".  You may change some of them according to your needs, with a text editor.
 
-You can always restore to default settings, by:
+You can always restore to all default settings, by:
 
 1) close the app.
 2) delete file "config.py"
@@ -16,224 +16,232 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> config.version = 5.7
+> version = 5.7
 
 # Personal google api key
 
 You can enter your personal google api key here.  It removes the water mark "... development ..." of google maps when you access "Exhaustive Library of Bible Locations".
 
-> config.myGoogleApiKey = ""
+> myGoogleApiKey = ""
 
 # Options to use ibus as input method: True / False
 
 This option may be useful on some Linux systems, where qt4 and qt5 applications use different input method variables.
 
-> config.ibus = False
+> ibus = False
 
 # Options to use built-in virtual keyboards: True / False
 
 This option may be useful for touch-screen users who want to enter non-English characters for commands or notes.
 
-> config.virtualKeyboard = False
+> virtualKeyboard = False
 
 # Specify the folder path of resources
 
 Either a path relative to the UniqueBible folder or a full path is accepted.
 
-> config.marvelData = "marvelData"
+> marvelData = "marvelData"
 
 # Specify the number of tabs for bible reading and workspace
 
 Remarks: More tabs may make slower the app to run.  Please use a reasonable number here.
 
-> config.numberOfTab = 5
+> numberOfTab = 5
 
 # Options to convert all bible book abbreviations to standard ones: YES / NO
 
-> config.parserStandarisation = "NO"
+> parserStandarisation = "NO"
 
 # Options of language of book abbreviations: ENG / TC / SC
 
-> config.standardAbbreviation = "ENG"
+> standardAbbreviation = "ENG"
 
 # Options to use landscape mode: True / False
 
-> config.landscapeMode = True
+> landscapeMode = True
 
 # Options for NOT displaying any toolbars on startup: True / False
 
-> config.noToolBar = False
+> noToolBar = False
 
 # Options for displaying a single toolbar only: True / False
 
-> config.singleToolBar = False
+> singleToolBar = False
 
 # Options to use large sets of icons: True / False
 
-> config.toolBarIconFullSize = False
+> toolBarIconFullSize = False
 
 # Options on parallel mode: 0, 1, 2, 3
 
-> config.parallelMode = 1
+> parallelMode = 1
 
 # Options to display the window showing instant information: 0, 1
 
-> config.instantMode = 1
+> instantMode = 1
 
 # Options to trigger instant information: True / False
 
-> config.instantInformationEnabled = True
+> instantInformationEnabled = True
+
+# Default font
+
+> font = ''
+
+You may change the default font here to your favourite font installed on your system, e.g. 
+
+> font = 'Calibri'
 
 # Default font size of content in main window and workspace
 
-> config.fontSize = 120
+> fontSize = 120
 
 # Default font size of content in note editor
 
-> config.noteEditorFontSize = 14
+> noteEditorFontSize = 14
 
 # Options to display bibles in formatted layout or paragraphs: True / False
 
 # "False" here means displaying bible verse in plain format, with each one on a single line.
 
-> config.readFormattedBibles = True
+> readFormattedBibles = True
 
 # Options to add sub-headings when "readFormattedBibles" is set to "False": True / False
 
-> config.addTitleToPlainChapter = True
+> addTitleToPlainChapter = True
 
 # Options to hide lexical entries or Strong's numbers: True / False
 
-> config.hideLexicalEntryInBible = False
+> hideLexicalEntryInBible = False
 
 # Import setting - add a line break after each verse: True / False
 
-> config.importAddVerseLinebreak = False
+> importAddVerseLinebreak = False
 
 # Import setting - keep Strong's number for search: True / False
 
-> config.importDoNotStripStrongNo = False
+> importDoNotStripStrongNo = False
 
 # Import setting - keep morphology codes for search: True / False
 
-> config.importDoNotStripMorphCode = False
+> importDoNotStripMorphCode = False
 
 # Import setting - import text in right-to-left direction: True / False
 
-> config.importRtlOT = False
+> importRtlOT = False
 
 # List of modules, which contains Hebrew / Greek texts
 
-> config.originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']
+> originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']
 
 # List of modules, which contains right-to-left texts on old testament
 
-> config.rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]
+> rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]
 
 # Open bible references on main window instead of workspace: Ture / False
 
-> config.openBibleInMainViewOnly = False
+> openBibleInMainViewOnly = False
 
 # Last-opened bible version and passage to be displayed on main window
 
-> config.mainText = "KJV"
+> mainText = "KJV"
 
-> config.mainB = 1
+> mainB = 1
 
-> config.mainC = 1
+> mainC = 1
 
-> config.mainV = 1
+> mainV = 1
 
 # Last-opened bible version and passage to be displayed on workspace
 
-> config.studyText = "NET"
+> studyText = "NET"
 
-> config.studyB = 43
+> studyB = 43
 
-> config.studyC = 3
+> studyC = 3
 
-> config.studyV = 16
+> studyV = 16
 
 # Additional version displayed in search results
 
 # This version is displayed in parallel with the version being searched.
 
-> config.iSearchVersion = "OHGB"
+> iSearchVersion = "OHGB"
 
 # Options to display multiple verses using both main text version and "iSearchVersion" in parallel format: True / False
 
-> config.extractParallel = False
+> extractParallel = False
 
 # Last-opened commentary text and passage
 
-> config.commentaryText = "CBSC"
+> commentaryText = "CBSC"
 
-> config.commentaryB = 43
+> commentaryB = 43
 
-> config.commentaryC = 3
+> commentaryC = 3
 
-> config.commentaryV = 16
+> commentaryV = 16
 
 # Last-opened module for topical studies
 
-> config.topic = "EXLBT"
+> topic = "EXLBT"
 
 # Last-opened dictionary module
 
-> config.dictionary = "EAS"
+> dictionary = "EAS"
 
 # Last-opened encyclopedia module
 
-> config.encyclopedia = "ISB"
+> encyclopedia = "ISB"
 
 # Last-opened book module
 
-> config.book = "Timelines"
+> book = "Timelines"
 
 # Last string entered for searching book
 
-> config.bookSearchString = ""
+> bookSearchString = ""
 
 # Last string entered for searching note
 
-> config.noteSearchString = ""
+> noteSearchString = ""
 
 # Last-opened third-party dictionary
 
-> config.thirdDictionary = "webster"
+> thirdDictionary = "webster"
 
 # Default Hebrew lexicon
 
-> config.defaultLexiconStrongH = "TBESH"
+> defaultLexiconStrongH = "TBESH"
 
 # Default Greek lexicon
 
-> config.defaultLexiconStrongG = "TBESG"
+> defaultLexiconStrongG = "TBESG"
 
 # Default lexicon based on ETCBC data
 
-> config.defaultLexiconETCBC = "ConcordanceMorphology"
+> defaultLexiconETCBC = "ConcordanceMorphology"
 
 # Default lexicon on LXX words
 
-> config.defaultLexiconLXX = "LXX"
+> defaultLexiconLXX = "LXX"
 
 # Default lexicon on GK entries
 
-> config.defaultLexiconGK = "MCGED"
+> defaultLexiconGK = "MCGED"
 
 # Default lexicon on LN entries
 
-> config.defaultLexiconLN = "LN"
+> defaultLexiconLN = "LN"
 
 # Maximum number of history records allowed to be stored
 
-> config.historyRecordAllowed = 50
+> historyRecordAllowed = 50
 
 # Indexes of last-opened records
 
-> config.currentRecord = {"main": 0, "study": 0}
+> currentRecord = {"main": 0, "study": 0}
 
-# History records are kept in > config.history
+# History records are kept in > history
 
-> config.history = {"external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]}
+> history = {"external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]}
