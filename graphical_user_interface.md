@@ -29,3 +29,13 @@ From left to right:
 
 At the bottom:
 * Bottom view - Information is displayed here when users hover on verse numbers, linked references or words, with a mouse cursor.
+
+# Command Line Field
+
+UniqueBible.app supports a set of command lines for quick navigation to bible passages or tools.
+
+![screenshot_command_line](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_command_line.png)
+
+For details, read:
+
+[https://github.com/eliranwong/UniqueBible/wiki/command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
