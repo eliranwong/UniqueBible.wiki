@@ -1,1 +1,3 @@
 ... pending update ...
+
+![screenshot](https://github.com/eliranwong/UniqueBible/blob/master/screenshot.png)
