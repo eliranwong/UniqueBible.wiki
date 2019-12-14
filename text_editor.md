@@ -12,7 +12,7 @@ From top to bottom:
 
 We wrote a brief user manual.
 
-Use our text editor to open the file "notes.uba" located in UniqueBible folder, like our screenshot above.
+Use our text editor to open the file "note_editor.uba" located in UniqueBible folder, like our screenshot above.
 
 # Keyboard Shortcuts
 
