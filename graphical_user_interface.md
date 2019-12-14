@@ -16,16 +16,16 @@ We use [Qt (version 5)](https://en.wikipedia.org/wiki/Qt_(software)) to build th
 
 From top to bottom:
 * Menu Bar - Menus on layout, features and information, etc.  Keyboard shortcuts are available for selected items.
-* Main View Toolbar - Toolbar with buttons working on "Main View".
-* Study View Toolbar - Toolbar with buttons working on "Study View".
+* Main View Toolbar - Toolbar with buttons working on "Main View".  You can read a tooltip for each button by hovering on it.
+* Study View Toolbar - Toolbar with buttons working on "Study View".  You can read a tooltip for each button by hovering on it.
 
 ![screenshot_views](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_views.png)
 
 From left to right:
-* Main View Sidebar - Sidebar with buttons working on "Main View".
+* Main View Sidebar - Sidebar with buttons working on "Main View".  You can read a tooltip for each button by hovering on it.
 * Main View - Bible texts are displayed here.  A tab bar is located at the top for organising content in different tabs.
 * Study View - Additional bible texts and content of bible tools are displayed here.  A tab bar is located at the top for organising content in different tabs. 
-* Study View Sidebar - Sidebar with buttons working on "Study View".
+* Study View Sidebar - Sidebar with buttons working on "Study View".  You can read a tooltip for each button by hovering on it.
 
 At the bottom:
 * Bottom view - Information is displayed here when users hover on verse numbers, linked references or words, with a mouse cursor.
@@ -44,3 +44,5 @@ For details, read:<br>
 You can open a context menu by selecting a word and right-clicking on it.  It provides quick access to our featured tools.
 
 ![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_context_menu.png)
+
+# Text Editor
