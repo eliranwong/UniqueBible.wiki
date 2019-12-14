@@ -122,6 +122,7 @@ These remarks apply to all supported commands described below.
 
 # [KEYWORD] SEARCH
 <b>e.g. </b>SEARCH:::KJV:::love<br>
+<b>e.g. </b>SEARCH:::KJV_WEB:::love<br>
 
 # [KEYWORD] SHOWSEARCH
 <b>e.g. </b>SHOWSEARCH:::KJV:::love<br>
@@ -139,6 +140,7 @@ alias of, <b>e.g. </b>ADVANCEDSEARCH:::KJV:::Scripture LIKE "%love%" OR Scriptur
 
 # [KEYWORD] iSEARCH
 <b>e.g. </b>iSEARCH:::KJV:::love<br>
+<b>e.g. </b>iSEARCH:::KJV_WEB:::love<br>
 
 # [KEYWORD] SHOWISEARCH
 <b>e.g. </b>SHOWISEARCH:::KJV:::love<br>
