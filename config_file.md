@@ -16,7 +16,7 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> version = 5.7
+> version = 5.9
 
 # Personal google api key
 
