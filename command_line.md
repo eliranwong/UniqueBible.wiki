@@ -234,7 +234,6 @@ alias of <b>e.g. </b>MORPHOLOGY:::LexicalEntry LIKE '%E70002,%' AND (Morphology 
 <b>e.g. </b>SEARCHTOOL:::EXLBT:::faith<br>
 <b>e.g. </b>SEARCHTOOL:::EAS:::faith<br>
 <b>e.g. </b>SEARCHTOOL:::ISB:::faith<br>
-<b>e.g. </b>SEARCHBOOK:::OT_History1:::Abraham<br>
 <b>e.g. </b>SEARCHTOOL:::mETCBC:::prep<br>
 
 # [KEYWORD] EXLB
@@ -257,7 +256,13 @@ alias of <b>e.g. </b>MORPHOLOGY:::LexicalEntry LIKE '%E70002,%' AND (Morphology 
 <b>e.g. </b>BOOK:::Timelines:::2210-2090_BCE<br>
 
 # [KEYWORD] SEARCHBOOK
-<b>e.g. </b>SEARCHBOOK:::faith<br>
+To search the last opened book module<br>
+<b>e.g. </b>SEARCHBOOK:::Abraham<br>
+To search a particular book module<br>
+<b>e.g. </b>SEARCHBOOK:::OT_History1:::Abraham<br>
+To search mutliple books, separate book modules with a comma ",".<br>
+<b>e.g. </b>OT_History1,OT_History2:::Abraham<br>
+<i>Remarks: </i>Module creator should avoid comma for naming a book module.<br>
 
 # [KEYWORD] SEARCHCHAPTERNOTE
 <b>e.g. </b>SEARCHCHAPTERNOTE:::faith<br>
