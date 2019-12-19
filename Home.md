@@ -10,7 +10,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 # Latest Version
 
-Version 6.2
+Version 6.3
 
 # Documentation
 
