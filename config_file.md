@@ -16,7 +16,7 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> version = 6.2
+> version = 6.3
 
 # Personal google api key
 
@@ -24,11 +24,11 @@ You can enter your personal google api key here.  It removes the water mark "...
 
 > myGoogleApiKey = ""
 
-# Options to use remote commander: True / False
+# Options to use remote control: True / False
 
-This feature is created for use in church settings.  Users can use an additional command field, in a separate window, to control the content being displayed, even the main window of UniqueBible.app is displayed on extended screen.
+This feature is created for use in church settings.  If True, users can use an additional command field, in an additional window, to control the content being displayed, even the main window of UniqueBible.app is displayed on extended screen.
 
-> remoteCommander = False
+> remoteControl = False
 
 # Options to use ibus as input method: True / False
 
