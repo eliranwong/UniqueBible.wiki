@@ -20,7 +20,7 @@ There are different ways to complete the installation.  Below are some examples:
 
 # Windows Subsystem for Linux (Version 2)
 
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_wsl2.md">READ HERE</a>
+<a href="https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md">READ HERE</a>
 
 # macOS
 
