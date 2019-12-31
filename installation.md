@@ -36,4 +36,4 @@ There are different ways to complete the installation.  Below are some examples:
 
 # Linux / Chrome OS
 
-<a href="https://github.com/eliranwong/Chrome-OS-Linux/blob/master/unique-bible-app/desktop.md">READ HERE</a>
+<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/chrome_os.md">READ HERE</a>
