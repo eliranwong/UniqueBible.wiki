@@ -16,7 +16,7 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> version = 6.9
+> version = 7.2
 
 # Personal google api key
 
@@ -251,3 +251,7 @@ You may change the default font here to your favourite font installed on your sy
 # History records are kept in > history
 
 > history = {"external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]}
+
+# History records of installing modules
+
+<b>Do NOT change it!  This entry is used for checking availability of new versions.</b>
