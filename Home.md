@@ -12,6 +12,8 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 Version 7.3
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_selectively.png" />
+
 # Documentation
 
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
