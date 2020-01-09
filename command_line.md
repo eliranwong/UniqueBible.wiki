@@ -339,8 +339,11 @@ To search mutliple books, separate book modules with a comma ",".<br>
 # [KEYWORD] _biblenote
 <b>e.g. </b>_biblenote:::1.1.1.[1]
 
-# [KEYWORD] _lxxword
-<b>e.g. </b>_lxxword:::LXX1:::l1
+# [KEYWORD] _wordnote
+<b>e.g. </b>_wordnote:::LXX1:::l1
+
+# [KEYWORD] _searchword
+<b>e.g. </b>_searchword:::1:::1
 
 # [KEYWORD] _paste
 <b>e.g. </b>_paste:::
