@@ -45,6 +45,14 @@ You can open a context menu by selecting a word and right-clicking on it.  It pr
 
 ![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_context_menu.png)
 
+# Hover / Click a Verse Number
+
+Hover a verse to read interlinear on bottom view.
+
+Click to select a verse.  You can then access features specific on the selected verse.  In the following screenshot, John 3:16 is selected.  Content of cross-references relates to John 3:16 only.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_click_hover_verse_no.png" />
+
 # Text Editor
 
 We have built a text editor for users to write chapter / verse notes, books or training course materials.
