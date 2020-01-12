@@ -94,13 +94,6 @@ These remarks apply to all supported commands described below.
 <b>e.g. </b>DIFF:::Joh 3:16<br>
 <b>e.g. </b>DIFF:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
 
-# [KEYWORD] DIFFERENT
-<b>Feature - </b>same as [KEYWORD] DIFF<br>
-<b>Usage - </b>DIFFERENT:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
-<br>
-<b>e.g. </b>DIFFERENT:::Joh 3:16<br>
-<b>e.g. </b>DIFFERENT:::KJV_ASV_WEB:::Joh 3:16; Rm 5:8
-
 # [KEYWORD] DIFFERENCE
 <b>Feature - </b>same as [KEYWORD] DIFF<br>
 <b>Usage - </b>DIFFERENCE:::[BIBLE_VERSION(S)]:::[BIBLE_REFERENCE(S)]<br>
@@ -119,6 +112,19 @@ These remarks apply to all supported commands described below.
 <br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16<br>
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16; Rm 5:8<br>
+
+# [KEYWORD] PASSAGES
+<b>Feature - </b>Display bible versions of the same chapter in parallel columns.<br>
+<b>Usage - </b>PARALLEL:::[BIBLE_VERSION]:::[BIBLE_REFERENCE]<br>
+<b>Remarks:</b><br>
+1) Only the bible version last opened on main view is opened if "[BIBLE_VERSION(S)]:::" is omitted.<br>
+2) Only the first bible version specified in the command is taken, even multiple bible versions are entered and separated by "_".<br>
+3) Users can read an additional version by setting config.extractParallel as True.<br>
+4) Book abbreviations and ranges of verses are supported for bible references.<br>
+5) If a chapter reference is entered, only verse 1 of the chapter specified is displayed.<br>
+<br>
+<b>e.g. </b>PASSAGES:::Mat 3:13-17; Mark 1:9-11; Luk 3:21-23<br>
+<b>e.g. </b>PASSAGES:::KJV:::Mat 3:13-17; Mark 1:9-11; Luk 3:21-23<br>
 
 # [KEYWORD] SEARCH
 <b>e.g. </b>SEARCH:::KJV:::love<br>
