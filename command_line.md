@@ -114,7 +114,7 @@ These remarks apply to all supported commands described below.
 <b>e.g. </b>PARALLEL:::NIV_CCB_CEB:::John 3:16; Rm 5:8<br>
 
 # [KEYWORD] PASSAGES
-<b>Feature - </b>Display bible versions of the same chapter in parallel columns.<br>
+<b>Feature - </b>Display different bible passages of the same bible version.  It is created for studying similar passages.<br>
 <b>Usage - </b>PARALLEL:::[BIBLE_VERSION]:::[BIBLE_REFERENCE]<br>
 <b>Remarks:</b><br>
 1) Only the bible version last opened on main view is opened if "[BIBLE_VERSION(S)]:::" is omitted.<br>
