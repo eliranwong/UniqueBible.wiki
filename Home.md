@@ -10,7 +10,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 # Latest Version
 
-Version 7.3
+Version 8.0
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_selectively.png" />
 
