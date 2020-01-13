@@ -16,7 +16,7 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> version = 7.3
+> version = 8.0
 
 # Personal google api key
 
@@ -168,15 +168,13 @@ You may change the default font here to your favourite font installed on your sy
 
 > studyV = 16
 
-# Additional version displayed in search results
+# Set your favourite version here.
 
-# This version is displayed in parallel with the version being searched.
+> favouriteVersion = "OHGB"
 
-> iSearchVersion = "OHGB"
+# Options to display "favouriteVersion" together with the main version for reading multiple references: True / False
 
-# Options to display multiple verses using both main text version and "iSearchVersion" in parallel format: True / False
-
-> extractParallel = False
+> addFavouriteToMultiRef = False
 
 # Last-opened commentary text and passage
 
