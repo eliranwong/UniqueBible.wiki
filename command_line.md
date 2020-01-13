@@ -144,24 +144,6 @@ alias of, <b>e.g. </b>ADVANCEDSEARCH:::KJV:::Scripture LIKE "%love%" AND Scriptu
 <b>e.g. </b>ORSEARCH:::KJV:::love|Jesus<br>
 alias of, <b>e.g. </b>ADVANCEDSEARCH:::KJV:::Scripture LIKE "%love%" OR Scripture LIKE "%Jesus%"<br>
 
-# [KEYWORD] iSEARCH
-<b>e.g. </b>iSEARCH:::KJV:::love<br>
-<b>e.g. </b>iSEARCH:::KJV_WEB:::love<br>
-
-# [KEYWORD] SHOWISEARCH
-<b>e.g. </b>SHOWISEARCH:::KJV:::love<br>
-
-# [KEYWORD] ADVANCEDISEARCH
-<b>e.g. </b>ADVANCEDISEARCH:::KJV:::Book = 1 AND Scripture LIKE '%love%'<br>
-
-# [KEYWORD] ANDISEARCH
-<b>e.g. </b>ANDISEARCH:::KJV:::love|Jesus<br>
-alias of, <b>e.g. </b>ADVANCEDISEARCH:::KJV:::Scripture LIKE "%love%" AND Scripture LIKE "%Jesus%"<br>
-
-# [KEYWORD] ORISEARCH
-<b>e.g. </b>ORISEARCH:::KJV:::love|Jesus<br>
-alias of, <b>e.g. </b>ADVANCEDISEARCH:::KJV:::Scripture LIKE "%love%" OR Scripture LIKE "%Jesus%"<br>
-
 # [KEYWORD] INDEX
 <b>e.g. </b>INDEX:::Gen 1:1<br>
 
