@@ -9,7 +9,7 @@ https://github.com/eliranwong/UniqueBible/archive/master.zip
 Below are general steps for the installation:
 
 * Install a python distribution<br>
-* Install dependencies / packages<br>
+* <a href="https://github.com/eliranwong/UniqueBible/blob/master/README.md#install-dependencies">Install dependencies / packages</a><br>
 * Download a copy of "UniqueBible" repository
 
 There are different ways to complete the installation.  Below are some examples:
