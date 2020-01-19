@@ -35,7 +35,3 @@ A dialog box comes up when the translation is finished.  You then need a restart
 You can easlity toogle the translation between the default English one and your language.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_4.png">
-
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_3.png">
-
