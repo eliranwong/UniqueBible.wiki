@@ -16,10 +16,12 @@ Recent additions:
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/search_morphology">Re-formatted Hebrew & Greek Bibles to Support Double-click for Morphology Search</a>
 * Updated multiple bible modules.
+* Improved Features on Favourite Bible Version
 * Added Databases and Interfaces of Bible Promises, Harmonies and Parallels
-* Detailed Visual Comparison of Bible Versions on Individual Verses
+* Added Detailed Visual Comparison of Bible Versions on Individual Verses
 * Added SBLGNT Study Set with Linguistic Annotations
 * Added graphical interface to configure fonts and search multiple bibles
+* Multiple Fixes
 
 # Documentation
 
