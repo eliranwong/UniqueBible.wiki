@@ -15,7 +15,7 @@ Recent additions:
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface">Support Translation of Program Interface into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/search_morphology">Re-formatted Hebrew & Greek Bibles to Support Double-click for Morphology Search</a>
-* Updated multiple bible modules.
+* Updated multiple bible module files.  They are "CUV.bible", "CUVs.bible", "ULT.bible", "UST.bible", "SBLGNT.bible", "SBLGNTl.bible", "LXX1.bible", "LXX2.bible", "LXX1i.bible", "LXX2i.bible", "MOB.bible", "MPB.bible", "MIB.bible", "MAB.bible", "MTB.bible"
 * Improved Features on Favourite Bible Version
 * Added Databases and Interfaces of Bible Promises, Harmonies and Parallels
 * Added Detailed Visual Comparison of Bible Versions on Individual Verses
