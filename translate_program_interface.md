@@ -38,6 +38,10 @@ You can easlity toogle the translation between the default English one and your 
 
 # [OPTIONAL] Customise  / Improve Interface Translation
 
-You can edit the values of dictionary "translation" located in file "config.py", to improve or shape the translation as you like.
+You can use a text editor to edit the values of dictionary "translation" located in file "config.py", to improve or shape the translation as you like.
 
 Remarks: Do not edit file "config.py" when the application is running.  Close the application first before you edit the file.
+
+In the following example, we edited the value of "menu1_setChineseFont":
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_customise.png">
