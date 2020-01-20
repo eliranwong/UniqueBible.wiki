@@ -40,7 +40,9 @@ You can easlity toogle the translation between the default English one and your 
 
 You can use a text editor to edit the values of dictionary "translation" located in file "config.py", to improve or shape the translation as you like.
 
-Remarks: Do not edit file "config.py" when the application is running.  Close the application first before you edit the file.
+<b>Remarks: Do not edit file "config.py" when the application is running.  Close the application first before you edit the file.</b>
+
+<b>AFTER</b> editing and saving file "config.py", open the app again to view the changes.
 
 In the following example, we edited the value of "menu1_setChineseFont":
 
