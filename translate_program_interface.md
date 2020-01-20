@@ -35,3 +35,9 @@ A dialog box comes up when the translation is finished.  You then need a restart
 You can easlity toogle the translation between the default English one and your language.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_4.png">
+
+# [OPTIONAL] Customise  / Improve Interface Translation
+
+You can edit the values of dictionary "translation" located in file "config.py", to improve or shape the translation as you like.
+
+Remarks: Do not edit file "config.py" when the application is running.  Close the application first before you edit the file.
