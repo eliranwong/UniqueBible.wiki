@@ -16,7 +16,7 @@ The first line is the version number.  It helps to check if a newer version is a
 
 <b>Do NOT change it!</b>
 
-> version = 9.6
+> version = 9.9
 
 # Personal google api key
 
@@ -70,9 +70,9 @@ Remarks: More tabs may make slower the app to run.  Please use a reasonable numb
 
 > noToolBar = False
 
-# Options for displaying a single toolbar only: True / False
+# Options to display the top toolbar only, with all other toolbars hidden: True / False
 
-> singleToolBar = False
+> topToolBarOnly = False
 
 # Options to use large sets of icons: True / False
 
