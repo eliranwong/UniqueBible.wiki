@@ -100,7 +100,7 @@ You may change the default font here to your favourite font installed on your sy
 
 # Default font size of content in main window and workspace
 
-> fontSize = 120
+> fontSize = 17
 
 # Default font size of content in note editor
 
