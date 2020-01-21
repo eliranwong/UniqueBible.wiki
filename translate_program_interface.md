@@ -47,3 +47,7 @@ You can use a text editor to edit the values of dictionary "translation" located
 In the following example, we edited the value of "menu1_setChineseFont":
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_customise.png">
+
+# How to add new interface items available after translation feature is run?
+
+Don't worry.  New items, if available, will be automatically translated and added when the application starts.
