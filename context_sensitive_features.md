@@ -4,6 +4,8 @@
 
 2. Select one of the following features:
 
+(They are accessible via main menu and right sidebar.)
+
 *  "Smart Indexes",
 *  "Bible Commentary",
 *  "Translations",
