@@ -17,12 +17,18 @@
 
 3. Results are based on the selected verse only.
 
+# Hovering over Bible Verse Reference
+
+Hovering over a verse number on bible modules to read instant interlinear data.
+
+Hovering over a bible verse reference on a non-bible module to read the verse's content on bottom window.
+
 # Word-sensitive Features
 
 Our formatted Hebrew & Greek bibles are tagged to work with word-sensitive features, like word lookup, morphology search, etc.
 
 Three kinds of actions can trigger those features:
 
-* hovering
-* single-click
-* double-click
+* hovering > instant word data
+* single-click > detailed word data
+* double-click > search morphology / lexical entry
