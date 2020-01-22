@@ -249,7 +249,9 @@ To search the last opened book module<br>
 To search a particular book module<br>
 <b>e.g. </b>SEARCHBOOK:::OT_History1:::Abraham<br>
 To search mutliple books, separate book modules with a comma ",".<br>
-<b>e.g. </b>OT_History1,OT_History2:::Abraham<br>
+<b>e.g. </b>SEARCHBOOK:::OT_History1,OT_History2:::Abraham<br>
+To search all installed book modules:<br>
+<b>e.g. </b>SEARCHBOOK:::ALL:::Abraham<br>
 <i>Remarks: </i>Module creator should avoid comma for naming a book module.<br>
 
 # [KEYWORD] SEARCHCHAPTERNOTE
