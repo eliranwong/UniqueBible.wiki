@@ -28,6 +28,7 @@ Recent additions:
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
 * [application_shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
 * [graphical_user_interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
+* [context_sensitive_features] (https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
 * [command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 * [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
