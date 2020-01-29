@@ -29,3 +29,8 @@
     - Select from menu "Resources > YouTube -> mp3"
     - Enter a link, e.g. https://www.youtube.com/watch?v=CDdvReNKKuk
     - Select "OK"
+
+# "music" Folder
+
+All mp3 files converted are stored in "music" folder inside "UniqueBible.app" application folder.
+
