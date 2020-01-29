@@ -8,20 +8,16 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 10.6
+# Latest Version - Version 10.9
 
 Recent additions:
 
+* Add book-related features: book introduction, timelines, book entries in dictionary & encyclopedia
+* Add chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/download_youtube_mp3">Support use of youtube-dl to download YouTube videos and convert to mp3 files.</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface">Support Translation of Program Interface into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/search_morphology">Re-formatted Hebrew & Greek Bibles to Support Double-click for Morphology Search</a>
-* Updated multiple bible module files.  They are "CUV.bible", "CUVs.bible", "ULT.bible", "UST.bible", "SBLGNT.bible", "SBLGNTl.bible", "LXX1.bible", "LXX2.bible", "LXX1i.bible", "LXX2i.bible", "MOB.bible", "MPB.bible", "MIB.bible", "MAB.bible", "MTB.bible"
-* Improved Features on Favourite Bible Version
-* Added Databases and Interfaces of Bible Promises, Harmonies and Parallels
-* Added Detailed Visual Comparison of Bible Versions on Individual Verses
-* Added SBLGNT Study Set with Linguistic Annotations
-* Added graphical interface to configure fonts and search multiple bibles
-* Multiple Fixes
 
 # Documentation
 
