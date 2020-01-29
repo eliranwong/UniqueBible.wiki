@@ -12,8 +12,8 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 Highlights of recent additions:
 
-* Add book-related features: book introduction, timelines, book entries in dictionary & encyclopedia
-* Add chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Book-related features: book introduction, timelines, book entries in dictionary & encyclopedia</a>
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/download_youtube_mp3">Support use of youtube-dl to download YouTube videos and convert to mp3 files.</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface">Support Translation of Program Interface into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
