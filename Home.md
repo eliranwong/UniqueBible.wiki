@@ -35,6 +35,7 @@ Highlights of recent additions:
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
+* [download_youtube_mp3](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_mp3)
 
 # Code
 
