@@ -10,7 +10,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 # Latest Version - Version 10.9
 
-Recent additions:
+Highlights of recent additions:
 
 * Add book-related features: book introduction, timelines, book entries in dictionary & encyclopedia
 * Add chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary
