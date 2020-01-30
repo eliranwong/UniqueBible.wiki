@@ -27,7 +27,7 @@ UniqueBible.app supports use of "youtube-dl" to allow users:
     > brew install youtube-dl<br>
     > brew install ffmpeg<br>
 
-# Update to the latest youtube-dl
+# Upgrade youtube-dl
 
 You may need to update the "youtube-dl" package regularly to keep it working.  There are several ways to upgrade "youtube-dl".  It depends on how you first installed "youtube-dl"
 
