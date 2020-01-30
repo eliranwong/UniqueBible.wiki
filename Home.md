@@ -8,13 +8,17 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 10.9
+# Latest Version - Version 11.1
+
+Latest screenshot:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
 Highlights of recent additions:
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Book-related features: book introduction, timelines, book entries in dictionary & encyclopedia</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary</a>
-* <a href="https://github.com/eliranwong/UniqueBible/wiki/download_youtube_mp3">Support use of youtube-dl to download YouTube videos and convert to mp3 files.</a>
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video">Support use of youtube-dl to download YouTube videos and convert to mp3 files.</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface">Support Translation of Program Interface into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/search_morphology">Re-formatted Hebrew & Greek Bibles to Support Double-click for Morphology Search</a>
@@ -35,7 +39,7 @@ Highlights of recent additions:
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
-* [download_youtube_mp3](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_mp3)
+* [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 
 # Code
 
