@@ -27,7 +27,19 @@ UniqueBible.app supports use of "youtube-dl" to allow users:
     > brew install youtube-dl<br>
     > brew install ffmpeg<br>
 
-* Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading youtube-dl
+# Update to the latest youtube-dl
+
+You may need to update the "youtube-dl" package regularly to keep it working.
+
+> youtube-dl -U
+
+> pip3 install --upgrade youtube_dl
+
+> choco upgrade youtube-dl
+
+> brew upgrade youtube-dl
+
+* Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading and updating youtube-dl
 
 # Built-in YouTube Browser
 
