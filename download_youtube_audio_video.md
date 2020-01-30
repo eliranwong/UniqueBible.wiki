@@ -29,14 +29,18 @@ UniqueBible.app supports use of "youtube-dl" to allow users:
 
 # Update to the latest youtube-dl
 
-You may need to update the "youtube-dl" package regularly to keep it working.
+You may need to update the "youtube-dl" package regularly to keep it working.  There are several ways to upgrade "youtube-dl".  It depends on how you first installed "youtube-dl"
 
+If you used "curl" to install "youtube-dl", run the following line to do the update:<br>
 > youtube-dl -U
 
+If you used "pip3" to install "youtube-dl", run the following line to do the update:<br>
 > pip3 install --upgrade youtube_dl
 
+If you used "choco" to install "youtube-dl", run the following line to do the update:<br>
 > choco upgrade youtube-dl
 
+If you used "brew" to install "youtube-dl", run the following line to do the update:<br>
 > brew upgrade youtube-dl
 
 * Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading and updating youtube-dl
