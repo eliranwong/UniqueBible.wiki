@@ -43,7 +43,7 @@ If you used "choco" to install "youtube-dl", run the following line to do the up
 If you used "brew" to install "youtube-dl", run the following line to do the update:<br>
 > brew upgrade youtube-dl
 
-* Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading and updating youtube-dl
+Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading and updating youtube-dl
 
 # Built-in YouTube Browser
 
