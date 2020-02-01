@@ -29,3 +29,4 @@ Run in terminal:
 
 > rm *.zip
 
+Open the folder "UniqueBible_Books", select you books you want and move them to folder "marvelData/books" inside UniqueBible.app application folder.
