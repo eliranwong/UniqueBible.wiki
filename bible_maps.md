@@ -56,3 +56,6 @@ Do not enter a name for search of bible locations to list all locations availabl
 
 # Open a bible map with the default application to open a .png image on your system
 
+Open a bible map with either left or right upper button in a new window.  At the bottom, click the link to open the image with an external application.
+
+<img srcc="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_open_in_default_app.png">
