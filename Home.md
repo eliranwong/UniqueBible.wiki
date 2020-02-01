@@ -27,6 +27,7 @@ Highlights of recent additions:
 
 # Documentation
 
+* [install_dependencies](https://github.com/eliranwong/UniqueBible/wiki/install_dependencies)
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
 * [optional_configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
 * [virtual_keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
