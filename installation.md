@@ -4,13 +4,11 @@ You can download a copy from this link:
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
 
-# Installation
+# Install Dependecies First
 
-Below are general steps for the installation:
+READ https://github.com/eliranwong/UniqueBible/wiki/install_dependencies
 
-* Install a python distribution<br>
-* <a href="https://github.com/eliranwong/UniqueBible/blob/master/README.md#install-dependencies">Install dependencies / packages</a><br>
-* Download a copy of "UniqueBible" repository
+# Installation of UniqueBible.app
 
 There are different ways to complete the installation.  Below are some examples:
 
