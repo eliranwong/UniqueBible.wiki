@@ -15,7 +15,11 @@ https://github.com/darrelwright/UniqueBible_Books
 3) <b>UNZIP</b> the downloaded book file.
 4) <b>MOVE</b> the unzip book file to folder "marvelData/books" inside UniqueBible.app application folder.
 
-# To Download All Books in One Go
+# To Download All Books in a Single Zip File
+
+
+
+# To Download All Books in One Go with Git Command
 
 You need to install "git" and "unzip" command first.
 
