@@ -28,21 +28,28 @@ Highlights of recent additions:
 # Documentation
 
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
+* [optional_configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
+* [virtual_keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
 * [application_shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
-* [graphical_user_interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
-* [context_sensitive_features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
-* [command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
-* [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
+* [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
+
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
-* [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
-* [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
+* [download_more_books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
+
+* [graphical_user_interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
+* [command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
+
+* [context_sensitive_features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
 * [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
-* [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
 * [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
-* [download_more_books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
+
+* [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
+* [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
+* [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
+
 
 # Code
 
