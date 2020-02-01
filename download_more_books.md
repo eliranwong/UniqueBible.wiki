@@ -17,7 +17,7 @@ https://github.com/darrelwright/UniqueBible_Books
 
 # To Download All Books in a Single Zip File
 
-
+https://github.com/darrelwright/UniqueBible_Books/archive/master.zip
 
 # To Download All Books in One Go with Git Command
 
