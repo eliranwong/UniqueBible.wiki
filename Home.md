@@ -27,6 +27,8 @@ Highlights of recent additions:
 
 # Documentation
 
+Below are available documents.  Updating in progress ...
+
 # Setup
 
 * [install_dependencies](https://github.com/eliranwong/UniqueBible/wiki/install_dependencies)
