@@ -52,10 +52,10 @@ Do not enter a name for search of bible locations to list all locations availabl
 2. Open a bible map, which is larger both in size and scale, on a new window.
 3. Open a live google map in a web browser.  Internet is required for this feature.
 4. The bible map displayed above the description.  It is a static google map by default.  For those who owns a google api key, they can enter their keys in config.py, to display an embedded live google map instead of a static map.  Remarks: Embedded maps require internet connection to be displayed.
-5. An article to give information on the bible location for further study.
+5. A dictionary / encyclopedia entry on the bible location being selected.
 
 # Open a bible map with the default application to open a .png image on your system
 
 Open a bible map with either left or right upper button in a new window.  At the bottom, click the link to open the image with an external application.
 
-<img srcc="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_open_in_default_app.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_open_in_default_app.png">
