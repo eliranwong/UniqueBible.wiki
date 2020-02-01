@@ -27,19 +27,28 @@ Highlights of recent additions:
 
 # Documentation
 
+# Setup
+
 * [install_dependencies](https://github.com/eliranwong/UniqueBible/wiki/install_dependencies)
 * [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
 * [optional_configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
 * [virtual_keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
 * [application_shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
 * [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
+* [where_are_database_files](https://github.com/eliranwong/UniqueBible/wiki/where_are_database_files)
 * [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
+
+# Third-Party Resources
 
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
 * [download_more_books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
 
+# User Interface
+
 * [graphical_user_interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
 * [command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
+
+# Features [selective]
 
 * [context_sensitive_features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
 * [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
@@ -47,10 +56,15 @@ Highlights of recent additions:
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
 * [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 
+# Text Editor & External Files
+
 * [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
 * [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
 * [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
 
+# Mobile Versions: Android / iOS
+
+* [android_ios_version](https://github.com/eliranwong/UniqueBible/wiki/android_ios_version)
 
 # Code
 
