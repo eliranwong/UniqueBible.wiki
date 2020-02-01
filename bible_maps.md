@@ -15,8 +15,8 @@ Enhancement on top of the original database:
 
 # To launch a search for bible locations from menu bar
 
-1. Select Search > Bible Locations from menu.
-2. Enter the bible location to be searched in command line field.
+1. Select Search > Bible Locations from menu to insert search keywords for bible locations "SEARCHTOOL:::EXLBL:::" into the command line field.
+2. Enter a bible location after the keywords to perform a search, e.g. SEARCHTOOL:::EXLBL:::Jerusalem.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_menu_search.png">
 
@@ -40,10 +40,18 @@ e.g. search for "Beth"
 
 # To list all topics
 
-Do not enter a name for search of bible locations to list all locations available.
+Do not enter a name for search of bible locations to list all locations available, i.e. simply enter "SEARCHTOOL:::EXLBL:::"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_list_all_topics.png">
 
 # Content
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_content.png">
+
+1. Open a bible map, which is smaller in size but larger in scale, on a new window.
+2. Open a bible map, which is larger both in size and scale, on a new window.
+3. Open a live google map in a web browser.  Internet is required for this feature.
+4. The bible map displayed above the description.  It is a static google map by default.  For those who owns a google api key, they can enter their keys in config.py, to display an embedded live google map instead of a static map.  Remarks: Embedded maps require internet connection to be displayed.
+5. An article to give information on the bible location for further study.
+
+# Open a bible map with defult a
