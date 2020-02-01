@@ -8,7 +8,7 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 11.1
+# Latest Version - Version 11.8
 
 Latest screenshot:
 
@@ -16,6 +16,7 @@ Latest screenshot:
 
 Highlights of recent additions:
 
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/bible_maps">Enhanced Bible Maps Library with a Total of 3441 Offline Google Maps</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Book-related features: book introduction, timelines, book entries in dictionary & encyclopedia</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video">Support use of youtube-dl to download YouTube videos and convert to mp3 files.</a>
@@ -36,6 +37,7 @@ Highlights of recent additions:
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
 * [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
 * [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
+* [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
