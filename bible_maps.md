@@ -54,4 +54,5 @@ Do not enter a name for search of bible locations to list all locations availabl
 4. The bible map displayed above the description.  It is a static google map by default.  For those who owns a google api key, they can enter their keys in config.py, to display an embedded live google map instead of a static map.  Remarks: Embedded maps require internet connection to be displayed.
 5. An article to give information on the bible location for further study.
 
-# Open a bible map with defult a
+# Open a bible map with the default application to open a .png image on your system
+
