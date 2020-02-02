@@ -71,3 +71,9 @@ Below are available documents.  Updating in progress ...
 # Code
 
 Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/UniqueBible)
+
+# Technical Support / Join our Development
+
+You are welcome to join our channel:
+
+<a href="https://join.slack.com/t/marvelbible/shared_invite/enQtNDYyMTAxNTMwNTY2LWU4YzUyMzUxYWQxNDNiNDhjMmYwMjdjZTQ0ZWQyODg3NTA1MWZmZmM1ZThmOWFlMGUzZWUxNTllNmMxNTgzYTU">Click here for an invitation link</a>
