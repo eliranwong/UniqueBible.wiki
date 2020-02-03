@@ -54,12 +54,6 @@ Below are available documents.  Updating in progress ...
 # Features [selective]
 
 * [context_sensitive_features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
-* [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
-* [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
-* [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
-* [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
-* search bibles (update in progress)
-* search bible tools (update in progress)
 * [book_related_features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
 * [chapter_related_features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
 * verse-related features (update in progress)
@@ -67,6 +61,12 @@ Below are available documents.  Updating in progress ...
 * hovering features (update in progress)
 * context menu (update in progress)
 * Hebrew & Greek resources
+* [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
+* search bibles (update in progress)
+* search bible tools (update in progress)
+* [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
+* [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
+* [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 * more ...
 
 # Text Editor & External Files
