@@ -16,7 +16,7 @@ Latest screenshot:
 
 Highlights of recent additions:
 
-* <a href="https://github.com/eliranwong/UniqueBible/wiki/third_party_resources">Added support to import MySword Book Modules</a>
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/third_party_resources">Support import of MySword Book Modules</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/bible_maps">Enhanced Bible Maps Library with a Total of 3441 Offline Google Maps</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Book-related features: book introduction, timelines, book entries in dictionary & encyclopedia</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary</a>
