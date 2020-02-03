@@ -23,4 +23,4 @@ Their functions are briefly described below:
 
 # An example - Launch a Timeline on Book of John
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_chapter_features2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_chapter_features4.png">
