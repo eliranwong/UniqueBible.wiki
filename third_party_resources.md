@@ -11,6 +11,8 @@ The built-in converter supports import of the following third-party modules:<br>
 
 * MySword Dictionary Modules (<a href="https://mysword.info/download-mysword/dictionaries">https://mysword.info/download-mysword/dictionaries</a>)
 
+* MySword Book Modules (<a href="https://mysword.info/download-mysword/books">https://mysword.info/download-mysword/books</a>)
+
 * e-Sword Bible Modules [Apple / macOS / iOS (*.bbli)] (<a href="https://www.e-sword.net">https://www.e-sword.net</a>)
 
 * e-Sword Commentary Modules [Apple / macOS / iOS (*.cmti)] (<a href="https://www.e-sword.net">https://www.e-sword.net</a>)
@@ -44,9 +46,15 @@ In this example, we are importing a MySword book module "Gesenius Hebrew Grammar
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile1.png">
 
+Frome menu, select "Resources > Import 3rd Party Module"
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile2.png">
 
+Select your file type and your file.
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile3.png">
+
+Wait for the process to be completed.  You can see from the following screenshot, bible links work as expected.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile4.png">
 
