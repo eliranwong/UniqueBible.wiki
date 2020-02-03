@@ -8,7 +8,7 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 11.8
+# Latest Version - Version 12.0
 
 Latest screenshot:
 
@@ -16,6 +16,7 @@ Latest screenshot:
 
 Highlights of recent additions:
 
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/third_party_resources">Added support to import MySword Book Modules</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/bible_maps">Enhanced Bible Maps Library with a Total of 3441 Offline Google Maps</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Book-related features: book introduction, timelines, book entries in dictionary & encyclopedia</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features">Chapter-related features: sub-headings, harmonies & parallels, bible promises, chapter summary, chapter commentary</a>
