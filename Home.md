@@ -66,6 +66,7 @@ Below are available documents.  Updating in progress ...
 * word-related features (update in progress)
 * hovering features (update in progress)
 * context menu (update in progress)
+* Hebrew & Greek resources
 * more ...
 
 # Text Editor & External Files
