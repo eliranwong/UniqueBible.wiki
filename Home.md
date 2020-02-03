@@ -60,7 +60,7 @@ Below are available documents.  Updating in progress ...
 * [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 * search bibles (update in progress)
 * search bible tools (update in progress)
-* book-related features (update in progress)
+* [book_related_features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
 * [chapter_related_features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
 * verse-related features (update in progress)
 * word-related features (update in progress)
