@@ -15,3 +15,12 @@ A menu is opened, where you can find a section on book selection & features, as 
 Next to the selected chapter, you can find four buttons.
 
 Their functions are briefly described below:
+
+* Introduction - open an introduction on the selected book
+* Timelines - open a bible timeline related to the selected book
+* Bible Dictionary - open the entry of selected book in the last opened dictionary 
+* Bible Encyclopedia - open the entry of selected book in the last opened encyclopedia
+
+# An example - Launch a Timeline on Book of John
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_chapter_features2.png">
