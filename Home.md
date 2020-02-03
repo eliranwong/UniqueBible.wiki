@@ -61,7 +61,7 @@ Below are available documents.  Updating in progress ...
 * search bibles (update in progress)
 * search bible tools (update in progress)
 * book-related features (update in progress)
-* chapter-related features (update in progress)
+* [chapter_related_features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
 * verse-related features (update in progress)
 * word-related features (update in progress)
 * hovering features (update in progress)
