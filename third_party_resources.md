@@ -37,3 +37,23 @@ Put 3rd party modules, which you want to import, in a folder.<br>
 Go to menu "Resources" > "Import Supported 3rd Party Modules in a Folder"
 
 <b>Disclaimer</b>: All third-party modules are created by third parties. UniqueBible.app does not endorse any particular theological views or individual content of these 3rd-party modules. Please contact individual module creators or parties if you have issues with their content. UniqueBible.app is NOT responsible for any third-party modules in terms of their quality or content. Users should only use these third-party modules with their own judgment and at their own risks.
+
+# An Example
+
+In this example, we are importing a MySword book module "Gesenius Hebrew Grammar".
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile1.png">
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile2.png">
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile3.png">
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile4.png">
+
+# Import Multiple 3rd-Party Files in One Go
+
+1) Place all 3rd-party modules you want to convert in a single folder.
+2) Select from menu "Resources > Import Multiple 3rd Party Modules".
+3) Select the folder containing 3rd-party module files and wait for the conversion to be completed.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile5.png">
