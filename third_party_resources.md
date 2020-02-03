@@ -54,7 +54,7 @@ Select your file type and your file.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile3.png">
 
-Wait for the process to be completed.  You can see from the following screenshot, bible links work as expected.
+Wait for the process to be completed.  You can see from the following screenshot, hovering and clicking on bible links work as expected.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile4.png">
 
