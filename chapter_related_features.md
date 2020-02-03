@@ -21,6 +21,6 @@ Their functions are briefly described below:
 * Summary - Open chapter summary on the selected chapter.
 * Bible Commentary - Open bible commentary on the selected chapter.
 
-# An example - Launching "Harmonies & Parallels" from chapter overview of John 3
+# An example - Launch "Harmonies & Parallels" from chapter overview of John 3
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_chapter_features3.png">
