@@ -58,6 +58,15 @@ Below are available documents.  Updating in progress ...
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
 * [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
+* search bibles (update in progress)
+* search bible tools (update in progress)
+* book-related features (update in progress)
+* chapter-related features (update in progress)
+* verse-related features (update in progress)
+* word-related features (update in progress)
+* hovering features (update in progress)
+* context menu (update in progress)
+* more ...
 
 # Text Editor & External Files
 
