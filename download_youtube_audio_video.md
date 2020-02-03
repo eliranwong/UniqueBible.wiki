@@ -4,6 +4,8 @@ UniqueBible.app supports use of "youtube-dl" to allow users:
 * to download YouTube video files into mp4 format
 * to download YouTube video files and convert them into a mp3 audio files
 
+This feature is created for downloading sermons, worship songs, traning classes, etc.
+
 # Setup
 
 * Users need to install youtube-dl and ffmpeg before they can run this feature.
