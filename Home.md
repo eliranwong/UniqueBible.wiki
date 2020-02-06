@@ -8,7 +8,7 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 12.9
+# Latest Version - Version 13.0
 
 Latest screenshot:
 
