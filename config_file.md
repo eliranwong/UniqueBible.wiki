@@ -1,36 +1,81 @@
 # File "config.py"
 
-"config.py" is a plain text file, containing configuration settings of UniqueBible.app.  This file is generated when the app is launched in the first time.
+"config.py" is a plain text file, containing configuration settings of UniqueBible.app.  This file is generated first time the app is launched and closed.
 
-This document describes items of configuration file "config.py".  You may change some of them according to your needs, with a text editor.
+This document describes items of configuration file "config.py".  You may use a text editor to change some of them according to your needs.
 
-You can always restore to all default settings, by:
+# Restore All Default Settings
+
+Before changing config.py, you may want to know how to restore all default values in case something may go wrong with your editing.  You can always restore to all default settings, by:
 
 1) close the app.
 2) delete file "config.py"
 3) open the app again and close properly.
 
-# Version number
+# Items
 
-The first line is the version number.  It helps to check if a newer version is available.
+Below are description of available items in config.py
 
-<b>Do NOT change it!</b>
+# testing: True / False
 
-> version = 9.9
+Please ignore this one.  This item is created for internal testing only.
 
 # Personal google api key
 
-You can enter your personal google api key here.  It removes the water mark "... development ..." of google maps when you access "Exhaustive Library of Bible Locations".
+You can enter your personal google api key here.  Live google maps are embedded in opened articles of "Exhaustive Library of Bible Locations" provided that:
+
+* internet connection is available
+* The next item, "alwaysDisplayStaticMaps", is set to "False".
+
+Default string is empty.  Please either leave it empty or enter a VALID google api key.  After you enter you key, pay attention to console's message, you may need to set permission to use your key on your side.
 
 > myGoogleApiKey = ""
 
+# Option to always display google static maps: True / False
+
+If this item is set to be "True", item "myGoogleApiKey" is ignored.  That means "Exhaustive Library of Bible Locations" always displays static goolge maps even a valid google api key is entered.
+
+> alwaysDisplayStaticMaps = False
+
 # Options to use remote control: True / False
 
-This feature is created for use in church settings.  If True, users can use an additional command field, in an additional window, to control the content being displayed, even the main window of UniqueBible.app is displayed on extended screen.
+This feature is created for use in church settings.  Please ignore this item if you use on your personal computer.  If it is set to "True", users can use an additional command field, in an additional window, to control the content being displayed, even the main window of UniqueBible.app is displayed on a extended screen / monitor.
 
 > remoteControl = False
 
-# Options to use ibus as input method: True / False
+# openWindows
+
+Windows' command used to open file / application
+
+> openWindows = 'start'
+
+# openMacos
+
+macOS's command used to open file / application
+
+> openMacos = 'open'
+
+# openLinux
+
+Linux's command used to open file / application
+
+> openLinux = 'xdg-open'
+
+# openLinuxPdf
+
+Linux's command used to open pdf files
+
+> openLinuxPdf = 'xdg-open'
+
+# Linux-only options to launch the app with full screen on startup
+
+> linuxStartFullScreen = False
+
+# Linux-only options to show text-to-speech feature on right-click context menu on Linux platform
+
+> showTtsOnLinux = False
+
+# Linux-only-options to use ibus as input method: True / False
 
 This option may be useful on some Linux systems, where qt4 and qt5 applications use different input method variables.
 
@@ -48,6 +93,18 @@ Either a path relative to the UniqueBible folder or a full path is accepted.
 
 > marvelData = "marvelData"
 
+# musicFolder
+
+To specify the path of music folder.
+
+> musicFolder = "music"
+
+# videoFolder
+
+To specify the path of video folder.
+
+> videoFolder = "video"
+
 # Specify the number of tabs for bible reading and workspace
 
 Remarks: More tabs may make slower the app to run.  Please use a reasonable number here.
@@ -59,6 +116,8 @@ Remarks: More tabs may make slower the app to run.  Please use a reasonable numb
 > parserStandarisation = "NO"
 
 # Options of language of book abbreviations: ENG / TC / SC
+
+ENG = English; TC = Traditional Chinese; SC = Simplified Chinese
 
 > standardAbbreviation = "ENG"
 
