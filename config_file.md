@@ -365,4 +365,20 @@ you may change to, e.g.
 
 # History records of installing modules
 
-<b>Do NOT change it!  This entry is used for checking availability of new versions.</b>
+<b>Do NOT change it!  This entry is used for checking availability of newer datasets / modules.</b>
+
+> installHistory = {...}
+
+# translationLanguage
+
+This item is written only after users choose from menu "Transfer Program Interface into my Language".
+
+> translationLanguage = 'Chinese (Traditional)'
+
+# translation
+
+This item is written only after users choose from menu "Transfer Program Interface into my Language".
+
+Advanced users can refine their translations by editing this item.
+
+> translation = {...}
