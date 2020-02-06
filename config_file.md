@@ -121,6 +121,48 @@ ENG = English; TC = Traditional Chinese; SC = Simplified Chinese
 
 > standardAbbreviation = "ENG"
 
+# userLanguage
+
+To specify the destination language of Google Translate.  It also define the user interface's language if "userLanguageInterface" is set to True.  To avoid errors, use the app's gui dialog to set this option.
+
+> userLanguage = 'English'
+
+# userLanguageInterface: True / False
+
+If True, user interface of user-defined language, i.e. "userLanguage" above, is used.
+
+> userLanguageInterface = False
+
+# showGoogleTranslateChineseOptions: True / False
+
+This item is created for Chiense users only.  If True, options to Google translate into Chinese are displayed on context menu.
+
+> showGoogleTranslateChineseOptions = False
+
+# autoCopyGoogleTranslateOutput: True / False
+
+If True, result of Google Translate is automatically copied to clipboard.
+
+> autoCopyGoogleTranslateOutput = True
+
+# autoCopyChinesePinyinOutput: True / False
+
+If True, result of Chinese pinyin conversion is automatically copied to clipboard.
+
+> autoCopyChinesePinyinOutput = True
+
+# showVerseNumbersInRange: True / False
+
+If True, verse numbers are displayed when a reference of verse range is opened.
+
+> showVerseNumbersInRange = True
+
+# openBibleNoteAfterSave: True / False
+
+If Ture, latest note is displayed on Study Window after edited notes are saved in "Note Editor".
+
+> openBibleNoteAfterSave = False
+
 # Options to use landscape mode: True / False
 
 > landscapeMode = True
