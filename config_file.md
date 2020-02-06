@@ -175,11 +175,13 @@ If Ture, latest note is displayed on Study Window after edited notes are saved i
 
 > topToolBarOnly = False
 
-# Options to use large sets of icons: True / False
+# Options to use button icons in their original sizes: True / False
 
 > toolBarIconFullSize = False
 
 # Options on parallel mode: 0, 1, 2, 3
+
+0 = hidden; 1 = 25% of main window; 2 = 50% of main window; 3 = 75% of main window 
 
 > parallelMode = 1
 
@@ -191,6 +193,10 @@ If Ture, latest note is displayed on Study Window after edited notes are saved i
 
 > instantInformationEnabled = True
 
+# Default font size of content in main window and workspace
+
+> fontSize = 17
+
 # Default font
 
 > font = ''
@@ -199,9 +205,15 @@ You may change the default font here to your favourite font installed on your sy
 
 > font = 'Calibri'
 
-# Default font size of content in main window and workspace
+# Font for Chinese bibles
 
-> fontSize = 17
+default:
+
+> fontChinese = ''
+
+you may change to, e.g.
+
+> fontChinese = 'NSimSun'
 
 # Default font size of content in note editor
 
@@ -209,7 +221,7 @@ You may change the default font here to your favourite font installed on your sy
 
 # Options to display bibles in formatted layout or paragraphs: True / False
 
-# "False" here means displaying bible verse in plain format, with each one on a single line.
+"False" here means displaying bible verse in plain format, with each one on a single line.
 
 > readFormattedBibles = True
 
