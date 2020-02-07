@@ -163,6 +163,18 @@ If Ture, latest note is displayed on Study Window after edited notes are saved i
 
 > openBibleNoteAfterSave = False
 
+# exportEmbeddedImages: True / False
+
+Images in some book modules are encoded with base64 and embedded within the content.  If this option is set to Ture, those images are decoded and exported as normal image files, when they are loaded on Study Window.
+
+> exportEmbeddedImages = False
+
+# clickToOpenImage: True / False
+
+If Ture, a single-click on an image displayed on Study Window opens its image file with external application.
+
+> clickToOpenImage = False
+
 # Options to use landscape mode: True / False
 
 > landscapeMode = True
