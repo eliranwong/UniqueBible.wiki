@@ -12,6 +12,12 @@ Before changing config.py, you may want to know how to restore all default value
 2) delete file "config.py"
 3) open the app again and close properly.
 
+# Try GUI First
+
+Before you manually edit the file "config.py", please try to configure your settings through the menu first.  Many common items are available to configure through the menu.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_config_gui.png">
+
 # Items
 
 Below are description of available items in config.py
