@@ -171,7 +171,7 @@ Images in some book modules are encoded with base64 and embedded within the cont
 
 # clickToOpenImage: True / False
 
-If Ture, a single-click on an image displayed on Study Window opens its image file with external application.
+If Ture, a single-click on an image displayed on Study Window opens its image file with an external application.  For embedded images to work with this feature, also set "exportEmbeddedImages" to True.
 
 > clickToOpenImage = False
 
