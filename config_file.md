@@ -139,9 +139,15 @@ If True, user interface of user-defined language, i.e. "userLanguage" above, is 
 
 > userLanguageInterface = False
 
+# showGoogleTranslateEnglishOptions: True / False
+
+If True, option to Google translate into English is displayed on context menu.
+
+> showGoogleTranslateEnglishOptions = False
+
 # showGoogleTranslateChineseOptions: True / False
 
-This item is created for Chiense users only.  If True, options to Google translate into Chinese are displayed on context menu.
+This item is created for Chiense users only.  If True, options to Google translate into Traditional Chinese and Simplified Chinese are displayed on context menu.
 
 > showGoogleTranslateChineseOptions = False
 
