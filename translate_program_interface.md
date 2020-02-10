@@ -38,11 +38,7 @@ You can easlity toogle the translation between the default English one and your 
 
 # [OPTIONAL] Customise  / Improve Interface Translation
 
-You can use a text editor to edit the values of dictionary "translation" located in file "config.py", to improve or shape the translation as you like.
-
-<b>Remarks: Do not edit file "config.py" when the application is running.  Close the application first before you edit the file.</b>
-
-<b>AFTER</b> editing and saving file "config.py", open the app again to view the changes.
+You can use a text editor to edit the values of dictionary "translation" located in file "myTranslation.py", to improve or shape the translation as you like.
 
 In the following example, we edited the value of "menu1_setChineseFont":
 
@@ -50,4 +46,4 @@ In the following example, we edited the value of "menu1_setChineseFont":
 
 # How to add new interface items available after translation feature is run?
 
-Don't worry.  New items, if available, will be automatically translated and added when the application starts.
+Don't worry.  New items, if available, will be automatically translated with Google Translation and added when the application starts.  If Google Translation is not accessible on your device due to internet connection or other issues, default English translation are used for missing items.
