@@ -25,9 +25,6 @@ or [on some Linux distro]:<br>
 (Install it to enable google-translate of any texts displayed on UniqueBible.app.)<br>
 (It is also essentail for translating program interface into user's language.)
 
-> pip3 install OpenCC<br>
-(Install it to enable conversion of Chinese texts in command field between traditional and simplified characters.)
-
 > pip3 install pypinyin<br>
 (Install it to enable translating Chinese characters into Mandarin pinyin.)
 
