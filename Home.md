@@ -10,7 +10,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 # Developer
 
-<a href="https://github.com/eliranwong">Eliran Wong</a>
+<a href="https://github.com/eliranwong">Eliran Wong</a> is a full-time christian minister, serving a local church in London (UK).
 
 # Latest Version - Version 14.3
 
