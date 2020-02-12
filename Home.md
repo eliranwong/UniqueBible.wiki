@@ -104,7 +104,7 @@ You are welcome to join our channel:
 
 <a href="https://join.slack.com/t/marvelbible/shared_invite/enQtNDYyMTAxNTMwNTY2LWU4YzUyMzUxYWQxNDNiNDhjMmYwMjdjZTQ0ZWQyODg3NTA1MWZmZmM1ZThmOWFlMGUzZWUxNTllNmMxNTgzYTU">Click here for an invitation link</a>
 
-# Donations:
+# Donation
 
 Please consider a donation via our PayPal account:
 <a href="https://www.paypal.me/MarvelBible">https://www.paypal.me/MarvelBible</a>
