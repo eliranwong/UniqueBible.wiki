@@ -18,6 +18,8 @@ Latest screenshot:
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
+# Recent Additions
+
 Highlights of recent additions [<a href="https://raw.githubusercontent.com/eliranwong/UniqueBible/master/latest_changes.txt">click HERE to read more</a>]:
 
 * Support book module creation from images / html files / UniqueBible.app note files.
