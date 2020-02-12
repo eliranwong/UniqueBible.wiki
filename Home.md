@@ -32,7 +32,7 @@ Highlights of recent additions:
 
 # Feature List
 
-<a href="https://raw.githubusercontent.com/eliranwong/UniqueBible/master/UniqueBibleApp_FeatureList.docx">A Feature list written by an UniqueBible.app user Darrel Wright [updated on Feb 9th 2020]</a>
+<a href="https://raw.githubusercontent.com/eliranwong/UniqueBible/master/UniqueBibleApp_FeatureList.docx">Click here to download a word document on UniqueBible.app's features, written by an UniqueBible.app user Darrel Wright [updated on Feb 9th 2020]</a>
 
 # Documentation
 
