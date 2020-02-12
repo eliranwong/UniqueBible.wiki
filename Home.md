@@ -8,7 +8,11 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Latest Version - Version 13.0
+# Developer
+
+<a href="https://github.com/eliranwong">Eliran Wong</a>
+
+# Latest Version - Version 14.3
 
 Latest screenshot:
 
@@ -25,6 +29,10 @@ Highlights of recent additions:
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/use_google_translate">Integration of Google Translate to Translate Text on UniqueBible into 104 Languages</a>
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/search_morphology">Re-formatted Hebrew & Greek Bibles to Support Double-click for Morphology Search</a>
 * Enhanced search of multiple bibles & books
+
+# Feature List
+
+<a href="https://github.com/eliranwong/UniqueBible/blob/master/UniqueBibleApp_FeatureList.docx">A Feature list written by an UniqueBible.app user Darrel Wright</a>
 
 # Documentation
 
