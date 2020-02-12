@@ -45,7 +45,7 @@ If this item is set to be "True", item "myGoogleApiKey" is ignored.  That means 
 
 # Options to use remote control: True / False
 
-This feature is created for use in church settings.  Please ignore this item if you use on your personal computer.  If it is set to "True", users can use an additional command field, in an additional window, to control the content being displayed, even the main window of UniqueBible.app is displayed on a extended screen / monitor.
+This feature is created for use in church settings.  Please ignore this item if you use the application on your personal computer.  If it is set to "True", users can use an additional command field, in an additional window, to control the content being displayed, even the main window of UniqueBible.app is displayed on a extended screen / monitor.
 
 > remoteControl = False
 
@@ -395,14 +395,8 @@ you may change to, e.g.
 
 # translationLanguage
 
-This item is written only after users choose from menu "Transfer Program Interface into my Language".
+By default, this item is missing from file "config.py".  This item is written only after users choose from menu "Transfer Program Interface into my Language" and official interface translation is available in the selected language.
+
+For example,
 
 > translationLanguage = 'Chinese (Traditional)'
-
-# translation
-
-This item is written only after users choose from menu "Transfer Program Interface into my Language".
-
-Advanced users can refine their translations by editing this item.
-
-> translation = {...}
