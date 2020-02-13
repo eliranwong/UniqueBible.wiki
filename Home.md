@@ -90,6 +90,13 @@ Below are available documents.  Updating in progress ...
 * [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
 * [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
 
+# Create your Reference Book Modules
+
+* Create from an image collection (update in progress)
+* Create from HTML files (update in progress)
+* [create_book_from_notes_files](https://github.com/eliranwong/UniqueBible/wiki/create_book_from_notes_files)
+* Create from an .epub book file (update in progress)
+
 # Mobile Versions: Android / iOS
 
 * [android_ios_version](https://github.com/eliranwong/UniqueBible/wiki/android_ios_version)
