@@ -57,7 +57,6 @@ Below are available documents.  Updating in progress ...
 
 * [download_3rd_party_modules](https://github.com/eliranwong/UniqueBible/wiki/download_3rd_party_modules)
 * [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
-* [download_3rd_party_modules](https://github.com/eliranwong/UniqueBible/wiki/download_3rd_party_modules)
 * [download_more_books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
 
 # User Interface
