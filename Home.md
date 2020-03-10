@@ -12,7 +12,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 <a href="https://github.com/eliranwong">Eliran Wong</a> is a full-time christian minister, serving a local church in London (UK).
 
-# Latest Version - Version 14.3
+# Latest Version - Version 17.9
 
 Latest screenshot:
 
