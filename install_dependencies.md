@@ -28,6 +28,9 @@ or [on some Linux distro]:<br>
 > pip3 install pypinyin<br>
 (Install it to enable translating Chinese characters into Mandarin pinyin.)
 
+> pip3 install langdetect
+<br>(langdetect is required for detecting language for text-to-speech features running on Hebrew / Greek / Chinese texts.)
+
 If you use use <a href='https://www.anaconda.com/'>Anaconda python distribution</a>, use the following commands instead to install dependencies [<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/mac.md">Click here for an example of installation using Anaconda</a>]:
 
 conda install -c conda-forge pyside2<br>
