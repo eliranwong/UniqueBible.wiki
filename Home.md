@@ -93,7 +93,7 @@ Below are available documents.  Updating in progress ...
 
 [Bible Database](Bible-Database)
 
-[Lexicon Dataase](Lexicon-Database)
+[Lexicon Database](Lexicon-Database)
 
 [Reference Book Module](Reference-Book-Module)
 
