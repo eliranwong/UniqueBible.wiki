@@ -12,7 +12,7 @@ INSERT INTO Lexicon VALUES ('info', 'My Custom Lexicon')
 ## Insert lexicon information
 
 ```
-INSERT INTO Lexicon VALUES ('G40', 'My lexicon entry for Stong's G40')"
+INSERT INTO Lexicon VALUES ('G40', 'My lexicon entry for Strong's G40')"
 ```
 
 The first letter in the Topic column defines the type of data.
