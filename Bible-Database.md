@@ -32,7 +32,10 @@ The Book column contains the book number (eg, Genesis is 1, Matthew is 40).
 
 In the Bible table, formatting for each verse is like:
 ```
-<verse><vid id="v40.1.1" onclick="luV(1)">1</vid> The book of the generation of Jesus Christ, the son of David, the son of Abraham.</verse> <verse>
+<verse>
+<vid id="v40.1.1" onclick="luV(1)">1</vid>
+The book of the generation of Jesus Christ, the son of David, the son of Abraham.
+</verse>
 ```
 
 In the Verses table, there is no formatting required:
