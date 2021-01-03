@@ -7,10 +7,10 @@ In the Remote Control window, the command bar at the top allows entering any UBA
 Press any Old/New Testament to prefill with a book of the Bible.  Then enter the reference and hit enter to view the verse.  If the verse is omitted, it will go to the first verse.  If the chapter is omitted, it will go to the first chapter.  
 
 Examples:
-Gen
-Psalms 119
-heb 11
-1cor 13:13
+* Gen
+* Psalms 119
+* heb 11
+* 1cor 13:13
 
 Pressing any of the Bibles buttons will automatically open the translation in the Main view.
 
