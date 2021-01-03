@@ -74,6 +74,7 @@ Below are available documents.  Updating in progress ...
 * hovering features (update in progress)
 * context menu (update in progress)
 * Hebrew & Greek resources
+* [Remote Control](Remote-Control)
 * [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * search bibles (update in progress)
 * search bible tools (update in progress)
