@@ -1,10 +1,10 @@
-The Remote Control is a way to quickly open books of the Bible, versions of the Bible, Commentaries, and Lexicons.
+The Remote Control (RC) is a way to quickly open books of the Bible, translations of the Bible, Commentaries, Lexicons, and Dictionaries.
 
 It can be accessed from the menu bar in UniqueBible/Open Close Remote Control.  It can also be toggled with the Control-O (Command-O) shortcut.
 
-In the Remote Control window, the command bar at the top allows entering any UBA command.  Enter the command and press the enter key to execute it.
+In the RC window, the command bar at the top allows entering any UBA command.  Enter the command and press the enter key on the keyboard or hit the Enter button to execute it.  Number buttons are below the command bar for the typing impaired.
 
-Press any Old/New Testament to prefill with a book of the Bible.  Then enter the reference and hit enter to view the verse.  If the verse is omitted, it will go to the first verse.  If the chapter is omitted, it will go to the first chapter.  
+Press any Old/New Testament book button to prefill with a book of the Bible.  Then enter the reference and hit enter to view the verse.  If the verse is omitted, it will go to the first verse.  If the chapter is omitted, it will go to the first chapter.  
 
 Examples:
 * Gen
@@ -12,6 +12,7 @@ Examples:
 * heb 11
 * 1cor 13:13
 
-Pressing any of the Bibles buttons will automatically open the translation in the Main view.
+Pressing any of the Translations buttons will automatically open the translation in the Main view.
 
-Pressing the Commentary or Lexicon will open in the Study view.
+Pressing the Commentaries, Lexicons, or Dictionaries buttons will open in the Study view.
+
