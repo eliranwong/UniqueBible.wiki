@@ -6,7 +6,7 @@ In Hybrid version, interlinear modules are always ends with "i", e.g. "OHGBi.bib
 
 Therefore, if your module is not an interlinear module, please do not name it with small letter "i" at the end of its filename.
 
-Clarification: If your module is not an interlinear module, you can name it at the end with capital letter "I", but not small letter "i".
+<b>Clarification:</b> If your module is not an interlinear module, you can name it at the end with capital letter "I", but not small letter "i".
 
 Below is a screenshot on interlinear module in our upcoming hybrid version.
 
