@@ -10,6 +10,6 @@ Below is a screenshot on interlinear module in our upcoming hybrid version.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/naming_bible_module_0.png">
 
-Additional screenshot below shows the different in display between the non-interlinear KJV module and the interlinear OHGBi module.
+Additional screenshot below shows the difference in display between the non-interlinear KJV module and the interlinear OHGBi module.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/naming_bible_module_1.png">
