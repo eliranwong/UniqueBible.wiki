@@ -1,0 +1,15 @@
+In our upcoming Hybrid version (https://github.com/eliranwong/UniqueBibleAppHybrid), users can use same bible modules as they use in desktop versions.
+
+To make your modules work for both versions, here are some notes about naming bible modules.
+
+In Hybrid version, interlinear modules are always ends with "i", e.g. "OHGBi.bible".  Our app displays interlinear verse content different from non-"i" modules.
+
+Therefore, if your module is not an interlinear module, please do not name it with ending "i".
+
+Below is a screenshot on interlinear module in our upcoming hybrid version.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/naming_bible_module_0.png">
+
+Additional screenshot below shows the non-"i" KJV module is displayed different from the "i" OHGBi module.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/naming_bible_module_1.png">
