@@ -4,7 +4,9 @@ To make your modules work for both versions, here are some notes about naming bi
 
 In Hybrid version, interlinear modules are always ends with "i", e.g. "OHGBi.bible".  Our app displays interlinear verse content different from non-"i" modules.
 
-Therefore, if your module is not an interlinear module, please do not name it with "i" at the end of its filename.
+Therefore, if your module is not an interlinear module, please do not name it with small letter "i" at the end of its filename.
+
+Clarification: If your module is not an interlinear module, you can name it at the end with capital letter "I", but not small letter "i".
 
 Below is a screenshot on interlinear module in our upcoming hybrid version.
 
