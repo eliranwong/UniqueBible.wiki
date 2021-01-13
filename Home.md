@@ -8,11 +8,13 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Developer
+# Development Teaam
 
 <a href="https://github.com/eliranwong">Eliran Wong</a> is a full-time christian minister, serving a local church in London (UK).
 
-# Latest Version - Version 17.9
+[Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
+
+# Latest Version - Version 19.4
 
 Latest screenshot:
 
