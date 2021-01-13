@@ -8,7 +8,7 @@ This wiki describes the desktop version, running on Windows / macOS / Linux / Ch
 
 For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
 
-# Development Teaam
+# Development Team
 
 <a href="https://github.com/eliranwong">Eliran Wong</a> is a full-time christian minister, serving a local church in London (UK).
 
