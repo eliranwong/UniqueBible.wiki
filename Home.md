@@ -14,7 +14,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 19.4
+# Latest Version - Version 20.2
 
 Latest screenshot:
 
@@ -84,6 +84,7 @@ Below are available documents.  Updating in progress ...
 * [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
 * [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 * Create book modules (update in progress)
+* [Macros](Macros)
 * more ...
 
 # Text Editor & External Files
