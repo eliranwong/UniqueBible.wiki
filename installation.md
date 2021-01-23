@@ -42,4 +42,7 @@ There are different ways to complete the installation.  Below are some examples:
 
 # Linux / Chrome OS
 
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/chrome_os.md">READ HERE</a>
+We updated our latest instructions on installing Unique Bible App on Chrome OS at:
+
+https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md
+
