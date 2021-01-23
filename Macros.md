@@ -1,5 +1,3 @@
-# Macros
-
 Macros are files with commands in it that can be run as a single step.  This is useful for running commonly used commands.
 
 Macros are enabled with the enableMacros flag.
