@@ -10,13 +10,14 @@ The macro files will show up in the Macros menu item.  When you select one, it w
 
 Lines that start with # are comments.
 
-A line that starts with . are interpreted as a method in MainWindow.py.  Format is ". <method> <param1>, <param2>".
+A line that starts with . are interpreted as a method in MainWindow.py.  Format is ". method_name param_1, param_2".
 
 Examples:
 ```
 . openBrowser https://marvel.bible
 . bottomHalfScreenHeight
 . displayMessage January verses to study
+. moveWindow .2, .2
 ```
 
 Everything else is interpreted as a command that can be entered in the command bar.
