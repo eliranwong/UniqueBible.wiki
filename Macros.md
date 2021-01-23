@@ -23,14 +23,14 @@ Everything else is interpreted as a command that can be entered in the command b
 
 Examples:
 ```
-BIBLE:::AMP:::John 1:1, Acts 1:1, Rev 1:1
+BIBLE:::MPB:::John 1:1, Acts 1:1, Rev 1:1
 Number 6:24
 ```
 Example macro file (/macros/Example.txt):
 ```
 # Study for January
 
-BIBLE:::AMP:::John 1:1, Acts 1:1, Rev 1:1
+BIBLE:::MPB:::John 1:1, Acts 1:1, Rev 1:1
 
 . fullsizeWindow
 . displayMessage January verses to study
