@@ -1,6 +1,6 @@
-# Config option: preferRemoteControlForCommandLineEntry
+# preferRemoteControlForCommandLineEntry
 
-We add this feature as a enhancement in general and a workaround addressed to a Chrome OS issue.
+This is a configuration option to tell the Unique Bible App desktop version that you prefer to use "Remote Control" window to enter command line.  We add this feature as a enhancement in general and a workaround addressed to a Chrome OS issue.
 
 # Original issue:
 
