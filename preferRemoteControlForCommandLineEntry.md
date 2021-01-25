@@ -6,6 +6,8 @@ This is a configuration option to tell the Unique Bible App desktop version that
 
 https://github.com/eliranwong/UniqueBible/issues/71
 
+https://github.com/eliranwong/UniqueBible/issues/68
+
 # Where to turn ON / OFF this option?
 
 You can access and change this option via menu bar:
