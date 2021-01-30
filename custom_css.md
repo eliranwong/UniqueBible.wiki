@@ -16,6 +16,8 @@ After you upgraded to version 21.06 or install a version later than 21.05, you s
 
 > [unique_bible_app_folder] > htmlResources > css > custom.css
 
+From version 21.07, this file is automatically created for you if you don't have one in place.
+
 Initially, it is an empty file.  You need to edit this file and save it.  To make the changes effective, you need to restart UniqueBible.app.
 
 Everything you entered into this file takes priority.  That's mean if you assign a style in this file that is already assigned in the theme you selected.  Your entries will overwirte the selected theme for display.  This gives you flexibility that you can modify only part of the theme you selected rather than building a whole new theme.  Of course, you can also overwrite all values to set you own new theme.  It is all up to your choice.  In addition, you can add styles to support better display of your customised content.
