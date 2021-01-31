@@ -1,5 +1,3 @@
-# Guide on Graphical User Interface
-
 We use [Qt (version 5)](https://en.wikipedia.org/wiki/Qt_(software)) to build the graphical interface of our desktop version.  We have tested our graphical user interface on various platforms.  Currently, we support running the desktop version on the following platforms:
 
 * Windows
