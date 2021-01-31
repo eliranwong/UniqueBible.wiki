@@ -1,5 +1,3 @@
-# Where are the Database Files?
-
 All codes for running the app is shared in this repository.
 
 Github has restrictions on upload size.  For this reason, full set of database files is not able to be uploaded here.
