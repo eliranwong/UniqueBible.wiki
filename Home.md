@@ -27,7 +27,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 Optional Configuration
 
-* [Optional configuration](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
+* [Optional configuration](https://github.com/eliranwong/UniqueBible/wiki/Optional-Configurations)
 * [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 
 Third-Party Resources
