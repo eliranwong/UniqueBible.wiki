@@ -1,7 +1,3 @@
-# Optional Configurations
-
-Some of the optional configurations are list below.
-
 # Customise Configurations [optional]
 
 Read: https://github.com/eliranwong/UniqueBible/wiki/config_file
