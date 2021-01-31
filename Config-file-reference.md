@@ -400,3 +400,26 @@ By default, this item is missing from file "config.py".  This item is written on
 For example,
 
 > translationLanguage = 'Chinese (Traditional)'
+
+# forceGenerateHtml
+
+By default is set to "False".  Enable this to force UBA to create a htmlResources/main.html file when displaying content the main window.  Used during development to inspect generated HTML.
+
+# logCommands
+
+By default is set to "False".  Enable this to log all commands to uba.log.  Used during development for debugging commands.
+
+# enableCopyHtmlCommand
+
+By default is set to "False".  Enable this to show "Copy HTML" in context menu.  Used during development for debugging generated HTML.
+
+# enableVerseHighlighting
+
+Turns on/off viewing and setting verse highlighting.
+
+
+
+
+
+
+
