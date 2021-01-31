@@ -1,5 +1,3 @@
-# Editing External Files
-
 Currently, we support editing files of the following formats, with our built-in note editor.
 
 * UniqueBible.app File (*.uba) - created with our built-in note editor.
