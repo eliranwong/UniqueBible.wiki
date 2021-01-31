@@ -30,50 +30,71 @@ Optional Configuration
 * [Optional configuration](https://github.com/eliranwong/UniqueBible/wiki/Optional-Configurations)
 * [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference)
 
-Third-Party Resources
+# Features
+
+## UI
+
+* [GUI Layout](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
+* [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
+* [Control Panel](Control-Panel)
+* [Themes](Themes)
+
+## Command/Searching
+
+* [Command line](https://github.com/eliranwong/UniqueBible/wiki/Command-line)
+* [Book related features](https://github.com/eliranwong/UniqueBible/wiki/Book-related-features)
+* [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/Chapter-related-features)
+* [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
+* [Macros](Macros)
+
+## Translation/Languages
+
+* Marvel resources
+* Hebrew & Greek resources
+
+## Annotations
+
+* [Text editor](https://github.com/eliranwong/UniqueBible/wiki/Text-editor)
+* Notes
+* Verse highlighting
+* [External files read](https://github.com/eliranwong/UniqueBible/wiki/External-files-read)
+* [External files edit](https://github.com/eliranwong/UniqueBible/wiki/External-files-edit)
+
+## Built-in Resources
+
+* Commentaries
+* Dictionary
+* Lexicon
+* Cross References
+* Bible Encyclopedia
+* Treasury of Scripture Knowledge
+* Discourse Analysis
+* Harmonies and Parallels
+* Bible Promises
+* Timelines
+* Bible Characters and Locations
+
+## Third-Party Resources
+
+UBA can import modules from other formats such as e-Sword, MySword, MyBible, and Zefania.
 
 * [Download 3rd party modules](https://github.com/eliranwong/UniqueBible/wiki/Download-3rd-party-modules)
 * [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources)
 * [Download more books](https://github.com/eliranwong/UniqueBible/wiki/Download-more-books)
 
-# Features
+## Audio/Visual/Media
 
-* [Graphical User Interface](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
-* [Command line](https://github.com/eliranwong/UniqueBible/wiki/Command-line)
-* [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
-* [Book related features](https://github.com/eliranwong/UniqueBible/wiki/Book-related-features)
-* [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/Chapter-related-features)
-* [Control Panel](Control-Panel)
-* [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
 * [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/Bible-maps)
 * [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/Translate-program-interface)
 * [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/Download-Youtube-audio-video)
 * [Google Translate](https://github.com/eliranwong/UniqueBible/wiki/Use-Google-translate)
-* [Themes](Themes)
-* [Macros](Macros)
-* Hebrew & Greek resources
-* search bibles (update in progress)
-* search bible tools (update in progress)
-* verse-related features (update in progress)
-* word-related features (update in progress)
-* hovering features (update in progress)
-* context menu (update in progress)
-* Create book modules (update in progress)
-* more ...
 
-# Text Editor & External Files
 
-* [Text editor](https://github.com/eliranwong/UniqueBible/wiki/Text-editor)
-* [External files read](https://github.com/eliranwong/UniqueBible/wiki/External-files-read)
-* [External files edit](https://github.com/eliranwong/UniqueBible/wiki/External-files-edit)
+## Create your own data
 
-# Create your own data
-
-[Bible Database](Bible-Database)
-
-[Lexicon Database](Lexicon-Database)
-
-[Reference Book Module](Reference-Book-Module)
+* [Bible Database](Bible-Database)
+* [Lexicon Database](Lexicon-Database)
+* [Reference Book Module](Reference-Book-Module)
 
 # Mobile Versions: Android / iOS
 
