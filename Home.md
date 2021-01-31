@@ -36,8 +36,9 @@ Optional Configuration
 
 * [GUI Layout](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
 * [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
-* [Control Panel](Control-Panel)
-* [Themes](Themes)
+* [Control Panel](https://github.com/eliranwong/UniqueBible/wiki/Control-Panel)
+* [Themes](https://github.com/eliranwong/UniqueBible/wiki/Themes)
+* [Menu Layout](https://github.com/eliranwong/UniqueBible/wiki/Menu-Layout)
 
 ## Command/Searching
 
@@ -45,7 +46,7 @@ Optional Configuration
 * [Book related features](https://github.com/eliranwong/UniqueBible/wiki/Book-related-features)
 * [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/Chapter-related-features)
 * [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
-* [Macros](Macros)
+* [Macros](https://github.com/eliranwong/UniqueBible/wiki/Macros)
 
 ## Translation/Languages
 
@@ -92,9 +93,9 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 
 ## Create your own data
 
-* [Bible Database](Bible-Database)
-* [Lexicon Database](Lexicon-Database)
-* [Reference Book Module](Reference-Book-Module)
+* [Bible Database](https://github.com/eliranwong/UniqueBible/wiki/Bible-Database)
+* [Lexicon Database](https://github.com/eliranwong/UniqueBible/wiki/Lexicon-Database)
+* [Reference Book Module](https://github.com/eliranwong/UniqueBible/wiki/Reference-Book-Module)
 
 # Mobile Versions: Android / iOS
 
