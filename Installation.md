@@ -24,29 +24,15 @@ We also recommend <a href='https://www.anaconda.com/'>Anaconda python distributi
 
 There are different ways to complete the installation:
 
-## Windows
+* [Windows](https://github.com/eliranwong/UniqueBible/blob/master/installation/windows.md)
 
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/windows.md">READ HERE</a>
+* [Windows Subsystem with Anaconda 3](https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_anaconda3.md)
 
-## Windows Subsystem with Anaconda 3
+* [Windows Subsystem for Linux (Version 2)](https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md)
 
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_anaconda3.md">READ HERE</a>
+* [macOS with Anaconda 3](https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_anaconda3.md)
 
-## Windows Subsystem for Linux (Version 2)
+* [macOS / Linux](https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_linux.md)
 
-<a href="https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md">READ HERE</a>
-
-## macOS with Anaconda 3
-
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_anaconda3.md">READ HERE</a>
-
-## macOS / Linux
-
-<a href="https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_linux.md">READ HERE</a>
-
-## Linux / Chrome OS
-
-We updated our latest instructions on installing Unique Bible App on Chrome OS at:
-
-https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md
+* [Linux / Chrome OS](https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md)
 
