@@ -4,7 +4,7 @@ You can download a copy from this link:
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
 
-# Install a Python Distribution FIRST
+# Install a Python Distribution
 
 The "desktop" version of "UniqueBible.app" is programmed with python library.  Users have to install python library first in order to run "UniqueBible.app" on your desktop OS.
 
@@ -12,9 +12,9 @@ Go to <a href="https://www.python.org">https://www.python.org</a> for instructio
 
 We also recommend <a href='https://www.anaconda.com/'>Anaconda python distribution</a>.  It may be easier to be installed.
 
-# Install Dependecies FIRST
+# Install Dependencies
 
-READ https://github.com/eliranwong/UniqueBible/wiki/install_dependencies
+  `pip install -r requirements.txt`
 
 # Installation of UniqueBible.app
 
