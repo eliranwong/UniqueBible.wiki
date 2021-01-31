@@ -417,6 +417,14 @@ By default is set to "False".  Enable this to show "Copy HTML" in context menu. 
 
 Turns on/off viewing and setting verse highlighting.
 
+# enableMacros
+
+Turns on/off macro functionality.
+
+# useFastVerseParsing
+
+By default is set to "False".  See [Verse parsing](https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing)
+
 
 
 
