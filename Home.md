@@ -18,6 +18,8 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
+## Latest changes
+
 [Latest changes](https://raw.githubusercontent.com/eliranwong/UniqueBible/master/latest_changes.txt)
 
 # Installation
@@ -28,9 +30,9 @@ Configuration
 
 * [Application shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
 * [Optional configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
-* [Virtual keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
 * [Config file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 * [Use Google Translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
+* [Virtual keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
 * [Where are the database files](https://github.com/eliranwong/UniqueBible/wiki/where_are_database_files)
 
 Third-Party Resources
