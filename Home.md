@@ -28,7 +28,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 Optional Configuration
 
 * [Optional configuration](https://github.com/eliranwong/UniqueBible/wiki/Optional-Configurations)
-* [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/config_file)
+* [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference)
 
 Third-Party Resources
 
@@ -38,7 +38,7 @@ Third-Party Resources
 
 # Features
 
-* [Graphical User Interface](https://github.com/eliranwong/UniqueBible/wiki/graphical_user_interface)
+* [Graphical User Interface](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
 * [Command line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
 * [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
 * [Book related features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
