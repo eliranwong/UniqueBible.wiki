@@ -32,8 +32,8 @@ Optional Configuration
 
 Third-Party Resources
 
-* [Download 3rd party modules](https://github.com/eliranwong/UniqueBible/wiki/download_3rd_party_modules)
-* [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
+* [Download 3rd party modules](https://github.com/eliranwong/UniqueBible/wiki/Download-3rd-party-modules)
+* [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/Third_party_resources)
 * [Download more books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
 
 # Features
