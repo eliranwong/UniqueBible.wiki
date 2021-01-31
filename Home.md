@@ -109,9 +109,11 @@ Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/
 
 [Frequently Asked Questions](https://github.com/eliranwong/UniqueBible/wiki/FAQ)
 
-# Technical Support 
+# Support 
 
-If you have an issue with UBA, please [create a ticket](https://github.com/eliranwong/UniqueBible/issues).
+If you have a general question, [post in the discussions](https://github.com/eliranwong/UniqueBible/discussions).
+
+If you have a feature request or found a bug in UBA, [create a ticket](https://github.com/eliranwong/UniqueBible/issues).
 
 # Donation
 
