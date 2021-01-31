@@ -1,13 +1,11 @@
-# Customise Configurations [optional]
+# Config file configuration
 
 See [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference)
 
-# Change Default Font [optional]
+# Other optional configuration
 
-You can change the default font to your favourite font installed on your system.
+[Virtual keyboard](https://github.com/eliranwong/UniqueBible/wiki/Virtual-keyboard)
 
-Read: [Default font](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference#default-font)
+[Default Font](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference#default-font)
 
-# Customise the location of "marvelData" [optional]
-
-Read this example: https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_wsl2.md#shared-marveldata-folder-in-windows-drive-c-optional
+[Location of "marvelData"](https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_wsl2.md#shared-marveldata-folder-in-windows-drive-c-optional)
