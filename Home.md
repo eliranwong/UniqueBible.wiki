@@ -23,7 +23,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 # Installation
 
 * [Installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
-* [Application shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
+* [Application shortcut](https://github.com/eliranwong/UniqueBible/wiki/Application-shortcut)
 
 Optional Configuration
 
