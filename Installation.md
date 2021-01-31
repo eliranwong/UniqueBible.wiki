@@ -36,3 +36,5 @@ There are different ways to complete the installation:
 
 * [Linux / Chrome OS](https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md)
 
+[More info](https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md)
+
