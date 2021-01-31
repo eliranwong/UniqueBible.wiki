@@ -1,12 +1,12 @@
 # Customise Configurations [optional]
 
-Read: https://github.com/eliranwong/UniqueBible/wiki/config_file
+See [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference)
 
 # Change Default Font [optional]
 
 You can change the default font to your favourite font installed on your system.
 
-Read: https://github.com/eliranwong/UniqueBible/wiki/config_file#default-font
+Read: [Default font](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference#default-font)
 
 # Customise the location of "marvelData" [optional]
 
