@@ -9,8 +9,7 @@ Press any Old/New Testament book button to prefill with a book of the Bible.  Th
 Examples:
 * Gen
 * Psalms 119
-* heb 11
-* 1cor 13:13
+* Heb 11
 
 Pressing any of the Translations buttons will automatically open the translation in the Main view.
 
