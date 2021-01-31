@@ -1,7 +1,3 @@
-# Context-sensitive Features
-
-We have resources and features focus on studying individual books, chapters, verses and words.
-
 # Book-related Features
 
 * Book Introduction
