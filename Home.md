@@ -104,11 +104,13 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 
 Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/UniqueBible)
 
-# Technical Support / Join our Development
+# FAQ
 
-You are welcome to join our channel:
+[Frequently Asked Questions](https://github.com/eliranwong/UniqueBible/wiki/FAQ)
 
-<a href="https://join.slack.com/t/marvelbible/shared_invite/enQtNDYyMTAxNTMwNTY2LWU4YzUyMzUxYWQxNDNiNDhjMmYwMjdjZTQ0ZWQyODg3NTA1MWZmZmM1ZThmOWFlMGUzZWUxNTllNmMxNTgzYTU">Click here for an invitation link</a>
+# Technical Support 
+
+If you have an issue with UBA, please [create a ticket](https://github.com/eliranwong/UniqueBible/issues).
 
 # Donation
 
