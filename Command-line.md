@@ -1,5 +1,3 @@
-# Command Line
-
 UniqueBible.app supports a set of command lines for quick navigation to bible passages or tools.
 
 ![screenshot_command_line](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_command_line.png)
