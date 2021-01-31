@@ -1,6 +1,4 @@
-All codes for running the app is shared in this repository.
-
-Github has restrictions on upload size.  For this reason, full set of database files is not able to be uploaded here.
+Github has restrictions on upload size.  For this reason, full set of database files is not able to be uploaded to Github, but are located in Google drive.
 
 To run UniqueBible.app and its features, several database files are required.  To help you about installing particular datasets, <b>"Download Helper"</b> comes up automatically, when a database file is needed for a particular feature.
 
