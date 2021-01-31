@@ -39,15 +39,15 @@ Third-Party Resources
 # Features
 
 * [Graphical User Interface](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
-* [Command line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
-* [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
-* [Book related features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
-* [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
+* [Command line](https://github.com/eliranwong/UniqueBible/wiki/Command-line)
+* [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
+* [Book related features](https://github.com/eliranwong/UniqueBible/wiki/Book-related-features)
+* [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/Chapter-related-features)
 * [Control Panel](Control-Panel)
-* [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
-* [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
-* [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
-* [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
+* [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
+* [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/Bible-maps)
+* [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/Translate-program-interface)
+* [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/Download-Youtube-audio-video)
 * [Macros](Macros)
 * Hebrew & Greek resources
 * search bibles (update in progress)
@@ -61,9 +61,9 @@ Third-Party Resources
 
 # Text Editor & External Files
 
-* [Text editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
-* [External files read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
-* [External files edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
+* [Text editor](https://github.com/eliranwong/UniqueBible/wiki/Text-editor)
+* [External files read](https://github.com/eliranwong/UniqueBible/wiki/External-files-read)
+* [External files edit](https://github.com/eliranwong/UniqueBible/wiki/External-files-edit)
 
 # Create your own data
 
@@ -75,7 +75,7 @@ Third-Party Resources
 
 # Mobile Versions: Android / iOS
 
-* [Android iOS version](https://github.com/eliranwong/UniqueBible/wiki/android_ios_version)
+* [Android iOS version](https://github.com/eliranwong/UniqueBible/wiki/Android-iOS-Version)
 
 # Code
 
