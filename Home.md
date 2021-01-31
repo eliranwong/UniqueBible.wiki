@@ -25,10 +25,10 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 # Installation
 
 * [Installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
-
-Configuration
-
 * [Application shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
+
+Optional Configuration
+
 * [Optional configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
 * [Config file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 * [Use Google Translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
