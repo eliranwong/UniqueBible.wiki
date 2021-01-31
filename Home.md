@@ -49,7 +49,7 @@ Third-Party Resources
 * [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/Translate-program-interface)
 * [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/Download-Youtube-audio-video)
 * [Google Translate](https://github.com/eliranwong/UniqueBible/wiki/Use-Google-translate)
-* [Themes](themes)
+* [Themes](Themes)
 * [Macros](Macros)
 * Hebrew & Greek resources
 * search bibles (update in progress)
