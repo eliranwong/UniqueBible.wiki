@@ -1,8 +1,6 @@
 # Welcome
 
-Welcome to the UniqueBible wiki!
-
-UniqueBible.app is a cross-platform bible application.
+UniqueBible.app is a free cross-platform Bible study application that has extensive features for serious study of the Bible.
 
 This wiki describes the desktop version, running on Windows / macOS / Linux / Chrome OS.
 
@@ -29,11 +27,8 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 Optional Configuration
 
-* [Optional configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
-* [Config file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
-* [Use Google Translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
-* [Virtual keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
-* [Where are the database files](https://github.com/eliranwong/UniqueBible/wiki/where_are_database_files)
+* [Optional configuration](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
+* [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/config_file)
 
 Third-Party Resources
 
