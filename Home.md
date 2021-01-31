@@ -46,7 +46,7 @@ Third-Party Resources
 * [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
 * [Book related features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
 * [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
-* [Remote Control](Remote-Control)
+* [Control Panel](Control-Panel)
 * [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
 * [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
