@@ -14,7 +14,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 20.2
+# Latest Version - Version 21.07
 
 Latest screenshot:
 
@@ -46,20 +46,23 @@ Below are available documents.  Updating in progress ...
 
 # Setup
 
-* [install_dependencies](https://github.com/eliranwong/UniqueBible/wiki/install_dependencies)
-* [installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
-* [optional_configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
-* [virtual_keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
-* [application_shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
-* [config_file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
-* [where_are_database_files](https://github.com/eliranwong/UniqueBible/wiki/where_are_database_files)
-* [use_google_translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
+* [Install dependencies](https://github.com/eliranwong/UniqueBible/wiki/install_dependencies)
+* [Installation](https://github.com/eliranwong/UniqueBible/wiki/installation)
+
+## Optional configuration
+
+* [Optional configurations](https://github.com/eliranwong/UniqueBible/wiki/optional_configurations)
+* [Virtual keyboard](https://github.com/eliranwong/UniqueBible/wiki/virtual_keyboard)
+* [Application shortcut](https://github.com/eliranwong/UniqueBible/wiki/application_shortcut)
+* [Config file](https://github.com/eliranwong/UniqueBible/wiki/config_file)
+* [Where are the database files](https://github.com/eliranwong/UniqueBible/wiki/where_are_database_files)
+* [Use Google Translate](https://github.com/eliranwong/UniqueBible/wiki/use_google_translate)
 
 # Third-Party Resources
 
-* [download_3rd_party_modules](https://github.com/eliranwong/UniqueBible/wiki/download_3rd_party_modules)
-* [third_party_resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
-* [download_more_books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
+* [Download 3rd party modules](https://github.com/eliranwong/UniqueBible/wiki/download_3rd_party_modules)
+* [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/third_party_resources)
+* [Download more books](https://github.com/eliranwong/UniqueBible/wiki/download_more_books)
 
 # User Interface
 
@@ -68,30 +71,30 @@ Below are available documents.  Updating in progress ...
 
 # Features [selective]
 
-* [context_sensitive_features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
-* [book_related_features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
-* [chapter_related_features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
+* [Context sensitive features](https://github.com/eliranwong/UniqueBible/wiki/context_sensitive_features)
+* [Book related features](https://github.com/eliranwong/UniqueBible/wiki/book_related_features)
+* [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/chapter_related_features)
 * verse-related features (update in progress)
 * word-related features (update in progress)
 * hovering features (update in progress)
 * context menu (update in progress)
 * Hebrew & Greek resources
 * [Remote Control](Remote-Control)
-* [search_morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
+* [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/search_morphology)
 * search bibles (update in progress)
 * search bible tools (update in progress)
-* [bible_maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
-* [translate_program_interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
-* [download_youtube_audio_video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
+* [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/bible_maps)
+* [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/translate_program_interface)
+* [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/download_youtube_audio_video)
 * Create book modules (update in progress)
 * [Macros](Macros)
 * more ...
 
 # Text Editor & External Files
 
-* [text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
-* [external_files_read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
-* [external_files_edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
+* [Text editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
+* [External files read](https://github.com/eliranwong/UniqueBible/wiki/external_files_read)
+* [External files edit](https://github.com/eliranwong/UniqueBible/wiki/external_files_edit)
 
 # Create your own data
 
@@ -103,7 +106,7 @@ Below are available documents.  Updating in progress ...
 
 # Mobile Versions: Android / iOS
 
-* [android_ios_version](https://github.com/eliranwong/UniqueBible/wiki/android_ios_version)
+* [Android iOS version](https://github.com/eliranwong/UniqueBible/wiki/android_ios_version)
 
 # Code
 
