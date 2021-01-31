@@ -1,6 +1,10 @@
+# Bible data files
+
+[Where are the Bible data files?](https://github.com/eliranwong/UniqueBible/wiki/Where-are-database-files)
+
 # Config file configuration
 
-See [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference)
+To fine-tune UBA, you can configure the config file directly.  See [Config file reference](https://github.com/eliranwong/UniqueBible/wiki/Config-file-reference).
 
 # Other optional configuration
 
