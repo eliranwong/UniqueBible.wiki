@@ -259,36 +259,61 @@ To search all installed book modules:<br>
 <b>e.g. </b>SEARCHVERSENOTE:::faith<br>
 
 # [KEYWORD] CMD
-Feature - Run an os command
+Feature - Run an os command<br>
 Warning! Make sure you know what you are running before you use this keyword.  The running command may affect data outside UniqueBible folder.  Use at your own risk!
 
-Examples on Windows:
-<b>e.g. </b>cmd:::notepad
+Examples on Windows:<br>
+<b>e.g. </b>cmd:::notepad<br>
 <b>e.g. </b>cmd:::start latest_changes.txt
 
-Examples on macOS:
-<b>e.g. </b>cmd:::open latest_changes.txt
+Examples on macOS:<br>
+<b>e.g. </b>cmd:::open latest_changes.txt<br>
 <b>e.g. </b>cmd:::open "~/Applications/Visual Studio Code.app"/
 
-Examples on Linux:
-<b>e.g. </b>cmd:::firefox
-<b>e.g. </b>cmd:::mkdir -p myNotes; cd myNotes; gedit test.txt
-<b>e.g. </b>cmd:::rm -rf myNotes
+Examples on Linux:<br>
+<b>e.g. </b>cmd:::firefox<br>
+<b>e.g. </b>cmd:::mkdir -p myNotes; cd myNotes; gedit test.txt<br>
+<b>e.g. </b>cmd:::rm -rf myNotes<br>
 <b>e.g. </b>cmd:::google-chrome https://uniquebible.app
 
 # [KEYWORD] SPEAK
 <b>Usage - </b>SPEAK:::[TEXT]<br>
 <b>Usage - </b>SPEAK:::[LANGUAGE]:::[TEXT]<br>
-Feature: run text-to-speech function
+Feature: run text-to-speech function<br>
 If language is not specified, config.ttsDefaultLanguage is applied.
 
-<b>e.g. </b>SPEAK:::All Scripture is inspired by God
-<b>e.g. </b>SPEAK:::en-gb:::All Scripture is inspired by God
-<b>e.g. </b>SPEAK:::zh-cn:::聖經都是上帝所默示的
+<b>e.g. </b>SPEAK:::All Scripture is inspired by God<br>
+<b>e.g. </b>SPEAK:::en-gb:::All Scripture is inspired by God<br>
+<b>e.g. </b>SPEAK:::zh-cn:::聖經都是上帝所默示的<br>
 <b>e.g. </b>SPEAK:::zh-tw:::聖經都是上帝所默示的
 
+# [KEYWORD] MP3
+Feature: run youtube-dl to download mp3 from youtube, provided that youtube-dl is installed on user's system<br>
+Usage - MP3:::[youtube_link]<br>
+
+# [KEYWORD] MP4
+Usage - MP4:::[youtube_link]<br>
+
+# [KEYWORD] _open
+open a file inside marvelData folder<br>
+e.g. _open:::.<br>
+e.g. _open:::bibles<br>
+
+# [KEYWORD] open
+e.g. open:::.<br>
+
+# [KEYWORD] TRANSLATE
+Feature - Use google translate to entered text<br>
+Usage - TRANSLATE:::[language code]:::[text to be translated]<br>
+Language code of config.userLanguage is used by default if language code is not provided.  If config.userLanguage is not defined, "en" is used.<br>
+Users may check supported language codes in file Languages.py<br>
+e.g. TRANSLATE:::測試<br>
+e.g. TRANSLATE:::en:::測試<br>
+e.g. TRANSLATE:::zh-CN:::test<br>
+e.g. TRANSLATE:::ja:::test<br>
+
 # [KEYWORD] _imv
-<b>e.g. </b>_imv:::1.1.1
+<b>e.g. </b>_imv:::1.1.1<br>
 <b>e.g. </b>_imv:::43.3.16
 
 # [KEYWORD] _instantverse
@@ -350,7 +375,7 @@ If language is not specified, config.ttsDefaultLanguage is applied.
 <b>e.g. </b>_website:::https://marvel.bible
 
 # [KEYWORD] _uba
-<b>e.g. </b>_uba:::file://notes.uba
+<b>e.g. </b>_uba:::file://notes.uba<br>
 <b>e.g. </b>_uba:::file://note_editor_key_combo.uba
 
 # [KEYWORD] _biblenote
