@@ -258,6 +258,35 @@ To search all installed book modules:<br>
 # [KEYWORD] SEARCHVERSENOTE
 <b>e.g. </b>SEARCHVERSENOTE:::faith<br>
 
+# [KEYWORD] CMD
+Feature - Run an os command
+Warning! Make sure you know what you are running before you use this keyword.  The running command may affect data outside UniqueBible folder.  Use at your own risk!
+
+Examples on Windows:
+<b>e.g. </b>cmd:::notepad
+<b>e.g. </b>cmd:::start latest_changes.txt
+
+Examples on macOS:
+<b>e.g. </b>cmd:::open latest_changes.txt
+<b>e.g. </b>cmd:::open "~/Applications/Visual Studio Code.app"/
+
+Examples on Linux:
+<b>e.g. </b>cmd:::firefox
+<b>e.g. </b>cmd:::mkdir -p myNotes; cd myNotes; gedit test.txt
+<b>e.g. </b>cmd:::rm -rf myNotes
+<b>e.g. </b>cmd:::google-chrome https://uniquebible.app
+
+# [KEYWORD] SPEAK
+<b>Usage - </b>SPEAK:::[TEXT]<br>
+<b>Usage - </b>SPEAK:::[LANGUAGE]:::[TEXT]<br>
+Feature: run text-to-speech function
+If language is not specified, config.ttsDefaultLanguage is applied.
+
+<b>e.g. </b>SPEAK:::All Scripture is inspired by God
+<b>e.g. </b>SPEAK:::en-gb:::All Scripture is inspired by God
+<b>e.g. </b>SPEAK:::zh-cn:::聖經都是上帝所默示的
+<b>e.g. </b>SPEAK:::zh-tw:::聖經都是上帝所默示的
+
 # [KEYWORD] _imv
 <b>e.g. </b>_imv:::1.1.1
 <b>e.g. </b>_imv:::43.3.16
