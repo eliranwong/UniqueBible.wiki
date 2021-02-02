@@ -81,6 +81,12 @@ Linux's command used to open pdf files
 
 > showTtsOnLinux = False
 
+# Linux-only-options to use fcitx as input method: True / False
+
+This option may be useful on some Linux systems, where qt4 and qt5 applications use different input method variables.
+
+> fcitx = False
+
 # Linux-only-options to use ibus as input method: True / False
 
 This option may be useful on some Linux systems, where qt4 and qt5 applications use different input method variables.
