@@ -425,7 +425,22 @@ Turns on/off macro functionality.
 
 By default is set to "False".  See [Verse parsing](https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing)
 
+# ttsDefaultLanguage
+Use it to specify the default language for text-to-speech feature<br>
+If language is not specified with entered command, e.g. "SPEAK:::testing", ttsDefaultLanguage is applied by default.<br>
+ttsDefaultLanguage is set to "en" by default, users can change its value through control panel or file config.py.
 
+# ttsEnglishAlwaysUS
+            always speak US English when detected/specified language is en or en-gb
+
+# ttsEnglishAlwaysUK
+            always speak UK English when detected/specified language is en or en-gb
+
+# ttsChineseAlwaysMandarin
+            always speak Mandarin when detected/specified language is zh-cn or zh-tw
+
+# ttsChineseAlwaysCantonese
+            always speak Cantonese when detected/specified language is zh-cn or zh-tw
 
 
 
