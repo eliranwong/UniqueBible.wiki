@@ -425,6 +425,10 @@ Turns on/off macro functionality.
 
 By default is set to "False".  See [Verse parsing](https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing)
 
+# espeak
+
+This option is available to Linux users who prefer to use espeak to run text-to-speech feature instead of built-in qt text-to-speech engine.
+
 # ttsDefaultLanguage
 Use it to specify the default language for text-to-speech feature<br>
 If language is not specified with entered command, e.g. "SPEAK:::testing", ttsDefaultLanguage is applied by default.<br>
@@ -442,7 +446,10 @@ ttsDefaultLanguage is set to "en" by default, users can change its value through
 # ttsChineseAlwaysCantonese
             always speak Cantonese when detected/specified language is zh-cn or zh-tw
 
+# preferRemoteControlForCommandLineEntry
 
+If True, command line field on main window is hidden.  Control panel is opened when a command prefix is entered programmatically.
 
+# closeControlPanelAfterRunningCommand
 
-
+If True, control panel is closed after running a command.
