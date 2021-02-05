@@ -18,7 +18,7 @@ We also recommend <a href='https://www.anaconda.com/'>Anaconda python distributi
 
 # Install Dependencies
 
-`pip install -r requirements.txt`
+`pip3 install -r requirements.txt`
 
 # Setup
 
