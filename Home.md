@@ -56,7 +56,7 @@ Optional Configuration
 ## Annotations
 
 * [Text editor](https://github.com/eliranwong/UniqueBible/wiki/Text-editor)
-* Notes
+* [Notes](https://github.com/eliranwong/UniqueBible/wiki/Notes)
 * Verse highlighting
 * [External files read](https://github.com/eliranwong/UniqueBible/wiki/External-files-read)
 * [External files edit](https://github.com/eliranwong/UniqueBible/wiki/External-files-edit)
