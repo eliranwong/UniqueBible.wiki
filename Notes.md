@@ -8,9 +8,13 @@ A custom note is a free form note that is not associated with any Bible chapter 
 
 Notes that contain a verse reference are automatically converted into links.
 
-## A Screenshot
+# Screenshots
 
-## Bible notes synching
+![open_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/open_note.jpg)
+
+![edit_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/edit_note.jpg)
+
+# Bible notes synching
 
 It is possible to sync Bible notes made on different computers.  See [Gist synching](Gist-synching).
 
