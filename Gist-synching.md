@@ -12,7 +12,7 @@ You can view your gists at [gist.github.com](https://gist.github.com/).
 
 Since enabling the gist sync will cause all notes to be loaded and saved to Github, it will cause opening and saving notes to be slower than normal.
 
-Your Bible Gists are publicly viewable.
+Bible Gists are publicly viewable.  In the future, will add the ability to view and comment on Bible notes of others.
 
 ## Commands
 
