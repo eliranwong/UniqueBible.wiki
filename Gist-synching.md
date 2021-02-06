@@ -12,6 +12,20 @@ You can view your gists at [gist.github.com](https://gist.github.com/).
 
 Since enabling the gist sync will cause all notes to be loaded and saved to Github, it will cause opening and saving notes to be slower than normal.
 
+Your Bible Gists are publicly viewable.
+
+## Commands
+
+Print how many notes are in database:
+NOTES:::COUNT
+
+Run sync of Bibles notes:
+SYNC:::NOTES 
+
+Delete all Bibles notes in Github:
+GIST:::DELETE:::NOTES
+
+
 
 
 
