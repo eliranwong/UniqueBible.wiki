@@ -8,6 +8,8 @@ You will also need to generate a [Github personal access token](https://docs.git
 
 In the UBA, open the Gist menu item (under Notes in the classic menu and under Annotation in the aleph menu).  Enter the Gist access token.  Press the "Test Connection" button.  It should then say it is connected to your account.  Press the Synch Bibles Notes button.  Depending on how many notes you have, it will take some time to sync.
 
+You can view your gists at [gist.github.com](https://gist.github.com/).
+
 Since enabling the gist sync will cause all notes to be loaded and saved to Github, it will cause opening and saving notes to be slower than normal.
 
 
