@@ -1,3 +1,9 @@
+# A note to current users
+
+To enable this feature, please install module 'pygithub' first, by running the following command via terminal:
+
+> pip3 install pygithub
+
 **Feature is experimental.  Please regularly backup your notes.sqlite database to avoid data loss.**
 
 Gist synching allows Bible chapter and verse notes to be synced between different computers.  When gist synching is turned on, the Bible notes are stored on your computer and also on Github as a gist file.
