@@ -12,7 +12,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 21.07
+# Latest Version - Version 21.25
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
