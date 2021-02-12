@@ -1,6 +1,6 @@
 UBA can be run as a telnet server and accessed via command line.
 
-Start up UBS as a Remote CLI server by:
+Start up UBA as a Remote CLI server by:
 
 `python main.py cli <port>`
 
