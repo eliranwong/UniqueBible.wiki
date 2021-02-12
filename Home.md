@@ -97,6 +97,10 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 * [Lexicon Database](https://github.com/eliranwong/UniqueBible/wiki/Lexicon-Database)
 * [Reference Book Module](https://github.com/eliranwong/UniqueBible/wiki/Reference-Book-Module)
 
+## Remote Command Line Interface
+
+* [Remote CLI](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
+
 # Mobile Versions: Android / iOS
 
 * [Android iOS version](https://github.com/eliranwong/UniqueBible/wiki/Android-iOS-Version)
