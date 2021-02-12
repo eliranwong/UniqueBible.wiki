@@ -13,6 +13,7 @@ You can access the server by a telnet client.
 You can access it from any computer that is on the same network as the UBA server.
 
 The following commands are available on the client:
+```
 help
 quit
 BIBLE:::KJV:::John 3:16
@@ -21,4 +22,5 @@ PARALLEL:::NIV_KJV:::John 3:16
 SHOWSEARCH:::KJV:::omnipotent
 ADVANCEDSEARCH:::KJV_WEB:::Book = 1 AND Scripture LIKE '%love%'
 WORDS:::Gen 1:1
+```
 
