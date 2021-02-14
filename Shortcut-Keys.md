@@ -2,9 +2,11 @@ Pressing the Tab key will focus on the text command line for manually entering a
 
 Pressing the Esc key will toggle the visibility of the toolbars.
 
+Pressing Ctrl-Z will close the Master Control panel.
+
 All other shortcut key strokes are displayed next to the menu items.
 
-Shortcut keys can either be a 1-stroke or 2-stroke shortcut.  1-stroke shortcuts requires pressing the Ctrl key (or Cmd key on Macs) and shortcut key simultaneously.  2-stroke shortcuts require pressing the pressing the Ctrl key and first shortcut key simultaneously, then letting go of both keys.  Then pressing the second key.
+Shortcut keys can either be a 1-stroke or 2-stroke shortcut.  1-stroke shortcuts requires pressing the Ctrl key (or Cmd key on Macs) and shortcut key simultaneously.  2-stroke shortcuts require pressing the Ctrl key and first shortcut key simultaneously, then letting go of both keys, then pressing the second key.
 
 There are currently two defined sets of shortcut key definitions: brachys and syntemno.
 
