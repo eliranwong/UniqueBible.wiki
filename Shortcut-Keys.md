@@ -18,6 +18,8 @@ If you edit shortcut_myshortcuts.py, delete the existing shortcut.py in order fo
 
 Do not delete any lines from your shortcut file, otherwise the app will not start.
 
+If you want to unassign a shortcut, set the value to None.
+
 When defining a custom shortcut, make sure you do not set a 2-stroke shortcut that starts with a 1-stroke shortcut.  Otherwise the 2-stroke shortcuts will not work.  For example, if "Ctrl-F" is defined, then "Crtl-F, 1" will not work.
 
 Currently, you can only modify a shortcut key definition.  It is not possible to add a new definition unless the code also changes.  Contact the developers if you want to add a new shortcut key assignment.
