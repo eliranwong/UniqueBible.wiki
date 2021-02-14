@@ -39,6 +39,7 @@ Optional Configuration
 * [Control Panel](https://github.com/eliranwong/UniqueBible/wiki/Control-Panel)
 * [Themes](https://github.com/eliranwong/UniqueBible/wiki/Themes)
 * [Menu Layout](https://github.com/eliranwong/UniqueBible/wiki/Menu-Layout)
+* [Shortcut Keys](https://github.com/eliranwong/UniqueBible/wiki/Shortcut-Keys)
 
 ## Command/Searching
 
