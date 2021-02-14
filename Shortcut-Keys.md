@@ -16,9 +16,7 @@ You can define your own sets of shortcut key definitions.  Copy shortcut.py and 
 
 If you edit shortcut_myshortcuts.py, delete the existing shortcut.py in order for UBA to load the new shortcut_myshortcuts.py settings.  Every time UBA starts, it checks the shortcut.py file.  If it missing or blank or has an incorrect number of lines, it will regenerate shortcut.py based on hardcoded settings for brachys/syntemno or regenerate it based on the custom shortcut file.  If shortcut.py has the correct number of lines, it will not regenerate the file.  So, even if shortcut_myshortcuts.py file has changed, it will not pick up the changes from shortcut_myshortcuts.py unless you delete shortcut.py or reselect it as a shortcut in the menu.
 
-Do not delete any lines from your shortcut file, otherwise the app will not start.
-
-If you want to unassign a shortcut, set the value to None.
+Do not delete any lines from your shortcut file, otherwise the app will not start.  If you want to unassign a shortcut, set the value to None.
 
 When defining a custom shortcut, make sure you do not set a 2-stroke shortcut that starts with a 1-stroke shortcut.  Otherwise the 2-stroke shortcuts will not work.  For example, if "Ctrl-F" is defined, then "Crtl-F, 1" will not work.
 
