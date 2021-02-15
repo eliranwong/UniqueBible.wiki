@@ -8,7 +8,7 @@ All other shortcut key strokes are displayed next to the menu items.
 
 Shortcut keys can either be a 1-stroke or 2-stroke shortcut.  1-stroke shortcuts requires pressing the Ctrl key (or Cmd key on Macs) and shortcut key simultaneously.  2-stroke shortcuts require pressing the Ctrl key and first shortcut key simultaneously, then letting go of both keys, then pressing the second key.
 
-There are currently two defined sets of shortcut key definitions: brachys and syntemno.
+There are currently three defined sets of shortcut key definitions: brachys, micron, and syntemno.
 
 ## Custom shortcut key definitions
 
