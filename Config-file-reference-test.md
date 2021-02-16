@@ -387,17 +387,17 @@ you may change to, e.g.
 
 # Indexes of last-opened records
 
-> currentRecord = {"main": 0, "study": 0}
+> `currentRecord = {"main": 0, "study": 0}`
 
 # History records are kept in > history
 
-> history = {"external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]}
+> `history = {"external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]}`
 
 # History records of installing modules
 
 <b>Do NOT change it!  This entry is used for checking availability of newer datasets / modules.</b>
 
-> installHistory = {...}
+> `installHistory = {...}`
 
 # translationLanguage
 
