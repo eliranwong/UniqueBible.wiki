@@ -281,11 +281,11 @@ you may change to, e.g.
 
 # List of modules, which contains Hebrew / Greek texts
 
-> `originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']`
+> `originalTexts = 'original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i'`
 
 # List of modules, which contains right-to-left texts on old testament
 
-> `rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]`
+> `rtlTexts = "original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"`
 
 # Open bible references on main window instead of workspace: Ture / False
 
@@ -429,7 +429,7 @@ Turns on/off macro functionality.
 
 # useFastVerseParsing
 
-By default is set to "False".  See [Verse parsing](https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing)
+By default is set to "False".  See Verse parsing(https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing)
 
 # espeak
 
