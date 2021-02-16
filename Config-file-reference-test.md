@@ -281,11 +281,11 @@ you may change to, e.g.
 
 # List of modules, which contains Hebrew / Greek texts
 
-> originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']
+> `originalTexts = ['original', 'MOB', 'MAB', 'MTB', 'MIB', 'MPB', 'OHGB', 'OHGBi', 'LXX', 'LXX1', 'LXX1i', 'LXX2', 'LXX2i']`
 
 # List of modules, which contains right-to-left texts on old testament
 
-> rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]
+> `rtlTexts = ["original", "MOB", "MAB", "MIB", "MPB", "OHGB", "OHGBi"]`
 
 # Open bible references on main window instead of workspace: Ture / False
 
@@ -391,7 +391,7 @@ you may change to, e.g.
 
 # History records are kept in > history
 
-> `history = "external": ["notes.uba"], "main": ["BIBLE:::KJV:::Genesis 1:1"], "study": ["BIBLE:::NET:::John 3:16"]`
+> `history = `
 
 # History records of installing modules
 
