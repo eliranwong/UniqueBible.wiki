@@ -1,4 +1,4 @@
-# Custom CSS
+# Custom Javascript
 
 UBA supports both custom css and custom javascript.
 
