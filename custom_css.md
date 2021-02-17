@@ -12,7 +12,7 @@ This feature enables you to:
 
 This feature is available from version 21.06.  
 
-After you upgraded to version 21.06 or install a version later than 21.05, you should have am empty file in your UniqueBible.app installation folder:
+After you upgraded to version 21.06 or install a version later than 21.05, you should have the following file in your UniqueBible.app installation folder:
 
 > [unique_bible_app_folder] > htmlResources > css > custom.css
 
