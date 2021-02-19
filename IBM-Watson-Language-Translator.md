@@ -1,0 +1,17 @@
+# IBM-Watson Language Translator
+
+To enable IBM-Watson Language Trans:
+1) Register an IBM CLoud account (there are several types, the Lite one is FREE)
+   You can find a registration link at https://www.ibm.com/cloud/watson-language-translator/pricing
+2) After registration, go to login page https://cloud.ibm.com/login to login into your IBM cloud account.
+3) Go to Menu > Resource list > Service > Language Translator
+4) Copy the "API key" and "URL"
+5) You are about to edit UBA file config.py, so make sure you are not running UBA while editing this file.
+   Close UBA first if it is running.
+6) Use a simple text editor to open config.py
+7) Paste your apikey to INSIDE the pair of quotation marks of myIBMWatsonApikey = ''
+8) Paste your URL to INSIDE the pair of quotation marks of myIBMWatsonUrl = ''
+9) Save the file config.py
+10) Start UBA
+11) To test, run a command on main window command field, TRANSLATE:::en-zh:::testing
+12) Or, select a word from a bible chapter, right click and select "Translate into my language"
