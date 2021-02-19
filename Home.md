@@ -118,7 +118,7 @@ Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/
 
 If you have a general question, [post in the discussions](https://github.com/eliranwong/UniqueBible/discussions).
 
-If you have a feature request or found a bug in UBA, [create a ticket](https://github.com/eliranwong/UniqueBible/issues).
+If you have a feature request or found a bug in UBA, [create a ticket](https://github.com/eliranwong/UniqueBible/issues).  For defects, please also [provide debugging info](https://github.com/eliranwong/UniqueBible/wiki/Printing-debug-info) to help diagnose your issue.
 
 # Donation
 
