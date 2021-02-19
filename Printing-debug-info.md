@@ -1,4 +1,4 @@
-To help diagnose issues, please also provide debugging info so the developers can help diagnose the problem.
+To help diagnose issues, please also provide debugging info so the developers can help resolve the problem.
 
 Run:
 `python debug.py`
