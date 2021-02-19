@@ -15,3 +15,5 @@ To enable IBM-Watson Language Trans:
 10) Start UBA
 11) To test, run a command on main window command field, TRANSLATE:::en-zh:::testing
 12) Or, select a word from a bible chapter, right click and select "Translate into my language"
+13) Config flag, 'autoCopyTranslateResult' is turned on for you by default.
+Therefore after a translation is done, you can paste the result whereever you like.
