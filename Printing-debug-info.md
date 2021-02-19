@@ -1,6 +1,9 @@
 To help diagnose issues, please also provide debugging info so the developers can help diagnose the problem.
 
-Run `python debug.py`.  It will produce a report similar to:
+Run:
+`python debug.py`
+
+It will produce a report similar to:
 
 ```
 ==============================================================
