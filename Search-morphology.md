@@ -16,6 +16,8 @@ If none is selected, all morphology items are included by default.
 
 From version 21.53, you can further limit the scope of search by selecting corresponding interlinear translations that you look you.
 
+You can select interlinear translation from the drop-down menu right under morphology items on the dialog window appeared by double-clicking a Hebrew / Greek word.
+
 If none is selected, all translations are include by default.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_translation.png">
