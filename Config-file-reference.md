@@ -459,3 +459,8 @@ If True, command line field on main window is hidden.  Control panel is opened w
 # closeControlPanelAfterRunningCommand
 
 If True, control panel is closed after running a command.
+
+# disableModulesUpdateCheck 
+
+By default, set to False.  If set to True, UBA will not check if newer files are available for download.
+
