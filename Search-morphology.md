@@ -1,3 +1,39 @@
-Open our formatted Hebrew & Greek Bibles on UniqueBible.app.  You can double-click any Hebrew or Greek words to search morphology.
+# Search Morphology
+
+Open our formatted Hebrew & Greek Bibles (e.g. MOB, MIB, MTB, MPB, MAB, OHGB, OHGBi) on UniqueBible.app.
+
+To search for morphology, double click a Hebrew / Greek word
+
+You can limit the scope of your search by selecting morphology items that you look for.
+
+# Specify Morphology Item(s)
+
+If none is selected, all morphology items are included by default.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_search_morphology.png">
+
+# Specify Corresponding Interlinear Translation
+
+From version 21.53, you can further limit the scope of search by selecting corresponding interlinear translations that you look you.
+
+If none is selected, all translations are include by default.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_translation.png">
+
+# Search with single-line command
+
+You can use MORPHOLOGY::: keyword to search for morphology, for examples:
+
+> MORPHOLOGY:::LexicalEntry LIKE '%G746,%' AND Morphology LIKE '%Singular%' AND (Interlinear LIKE '%rule%' OR Interlinear LIKE '%ruler%')
+
+If you simply want to search a Strong's number together with a particular translation without selecting morphology, e.g.
+
+> MORPHOLOGY:::LexicalEntry LIKE '%G746,%' AND (Interlinear LIKE '%rule%' OR Interlinear LIKE '%ruler%')
+
+If you want to search for dynamic translation [the last item in MIB] rather than interlinear translation [the second-to-last item in MIB], e.g.
+
+> MORPHOLOGY:::LexicalEntry LIKE '%G746,%' AND Morphology LIKE '%Singular%' AND (Translation LIKE '%rule%' OR Translation LIKE '%ruler%')
+
+> MORPHOLOGY:::LexicalEntry LIKE '%G746,%' AND (Translation LIKE '%rule%' OR Translation LIKE '%ruler%')
+
+<b>Remarks:</b> Interlinear translations is more reliable for dynamic translations in terms of mapping their corresponding Hebrew / Greek words.
