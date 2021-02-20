@@ -54,6 +54,12 @@ To have an overview of distinct dynamic translation, use DISTINCTTRANSLATION::: 
 
 # Search from Master Control panel
 
-You can also search our formatted Concordance modules accessed from Master Control panel "Search" tab:
+You can also search our formatted Concordance modules accessed from Master Control panel "Search" tab (keyboard shortcut: Ctrl+F):
+
+1) Enter a lexical entry in the search field as illustrated with screenshot below
+
+2) Select from dropdown menu "ConcordanceBook" or "ConcordanceMorphology"
+
+3) Press the button "Hebrew / Greek Lexicon" to perform a search.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/Screenshot_20210220_212116.png">
