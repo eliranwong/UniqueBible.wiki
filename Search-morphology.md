@@ -4,9 +4,9 @@ Open our formatted Hebrew & Greek Bibles (e.g. MOB, MIB, MTB, MPB, MAB, OHGB, OH
 
 To search for morphology, double click a Hebrew / Greek word
 
-You can limit the scope of your search by selecting morphology items that you look for.
-
 # Specify Morphology Item(s)
+
+You can limit the scope of your search by selecting morphology items that you look for.
 
 If none is selected, all morphology items are included by default.
 
@@ -52,4 +52,8 @@ To have an overview of distinct dynamic translation, use DISTINCTTRANSLATION::: 
 
 > DISTINCTTRANSLATION:::G746
 
+# Search from Master Control panel
 
+You can also search our formatted Concordance modules accessed from Master Control panel "Search" tab:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/Screenshot_20210220_212116.png">
