@@ -39,3 +39,17 @@ If you want to search for dynamic translation [the last item in MIB] rather than
 > MORPHOLOGY:::LexicalEntry LIKE '%G746,%' AND (Translation LIKE '%rule%' OR Translation LIKE '%ruler%')
 
 <b>Remarks:</b> Interlinear translations is more reliable for dynamic translations in terms of mapping their corresponding Hebrew / Greek words.
+
+# Distinct Translation
+
+To use command line for search, you may want to know what interlinear translations or dynamic translations are available for search.
+
+To have an overview of distinct interlinear translation, use DISTINCTINTERLINEAR::: keyword, e.g. 
+
+> DISTINCTINTERLINEAR:::G746
+
+To have an overview of distinct dynamic translation, use DISTINCTTRANSLATION::: keyword, e.g. 
+
+> DISTINCTTRANSLATION:::G746
+
+
