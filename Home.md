@@ -35,6 +35,7 @@ Optional Configuration
 ## UI
 
 * [GUI Layout](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
+* [GUI Languages](https://github.com/eliranwong/UniqueBible/wiki/GUI-languages)
 * [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
 * [Control Panel](https://github.com/eliranwong/UniqueBible/wiki/Control-Panel)
 * [Themes](https://github.com/eliranwong/UniqueBible/wiki/Themes)
