@@ -14,4 +14,10 @@ Example to create Greek language file:
 
 `python -m util.LanguageUtil createNewLanguageFile "el"`
 
+Modify `Languages.py`
+
+Add entry to `code`
+
+Example:  `"Greek Νέα Ελληνικά": "el",`
+
 # How to add a new text string into all language interface files
