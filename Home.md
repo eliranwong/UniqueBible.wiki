@@ -1,6 +1,6 @@
 # Welcome
 
-UniqueBible.app is a free cross-platform Bible study application that has extensive features for serious study of the Bible.
+UniqueBible.app is a free cross-platform, multi-lingual Bible study application that has extensive features for serious study of the Bible.
 
 This wiki describes the desktop version, running on Windows / macOS / Linux / Chrome OS.
 
