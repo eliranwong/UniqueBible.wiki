@@ -46,6 +46,8 @@ This will add "textKey" to all the language files with the translation of "Engli
 
 # Update a language file if it has missing keys
 
+Update the Greek language file:
+
 `python -m util.LanguageUtil updateLanguageFile "el"`
 
 
