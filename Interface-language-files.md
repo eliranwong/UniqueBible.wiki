@@ -40,9 +40,13 @@ This will add "textKey" to all the language files with the translation of "Engli
 
 `python -m util.LanguageUtil printCodesSupportedLanguages`
 
+# Validate all language files have the same number of keys
 
+`python -m util.LanguageUtil validateLanguageFileSizes`
 
+# Update a language file if it has missing keys
 
+`python -m util.LanguageUtil updateLanguageFile "el"`
 
 
 
