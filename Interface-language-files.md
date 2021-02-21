@@ -8,6 +8,8 @@ UBA currently uses [IBM Watson](https://github.com/eliranwong/UniqueBible/wiki/I
 
 1. Run: `python -m util.LanguageUtil createNewLanguageFile <2 letter language code>`
 
+This will take several minutes to create the language file.
+
 Example to create Greek language file:
 
 `python -m util.LanguageUtil createNewLanguageFile "el"`
@@ -26,7 +28,7 @@ Compare English and Greek files:
 
 `python -m util.LanguageUtil compareLanguageFiles "en_US" "el"`
 
-# Add a new text string
+# Add a new text string to all files
 
 `python -m util.LanguageUtil addLanguageStringToAllFiles "textKey" "English text"`
 
