@@ -4,7 +4,7 @@ Language interface files are located in the `lang` folder. They are in the patte
 
 UBA currently uses [IBM Watson](https://github.com/eliranwong/UniqueBible/wiki/IBM-Watson-Language-Translator) for translation services.
 
-# How to create new language interface file
+# Create new language interface file
 
 1. Run: `python -m util.LanguageUtil createNewLanguageFile <2 letter language code>`
 
@@ -20,6 +20,14 @@ Add entry to `code`
 
 Example:  `"Greek Νέα Ελληνικά": "el",`
 
-# How to add a new text string
+# Verify translation file
+
+Compare English and Greek files:
+
+`python -m util.LanguageUtil compareLanguageFiles "en_US" "el"`
+
+# Add a new text string
+
+
 
 
