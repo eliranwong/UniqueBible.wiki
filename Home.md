@@ -12,7 +12,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 21.25
+# Latest Version - Version 21.53
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
@@ -109,6 +109,10 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 # Code
 
 Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/UniqueBible)
+
+# Development Notes
+
+[Creating/modifying interface language file](https://github.com/eliranwong/UniqueBible/wiki/Interface-language-files)
 
 # FAQ
 
