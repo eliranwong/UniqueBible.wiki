@@ -22,7 +22,7 @@ Notes that contain a verse reference are automatically converted into links.
 
 # Screenshots
 
-![open_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/open_note.jpg)
+![open_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/open_note.png)
 
 ![edit_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/edit_note.jpg)
 
