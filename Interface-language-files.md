@@ -34,6 +34,12 @@ Compare English and Greek files:
 
 This will add "textKey" to all the language files with the translation of "English text".
 
+# Update an existing text string to all files
+
+`python -m util.LanguageUtil updateLanguageStringToAllFiles "textKey" "English text"`
+
+This will update "textKey" to all the language files with the translation of "English text".
+
 # Print the names of all the languages UBA supports
 
 `python -m util.LanguageUtil printNamesSupportedLanguages`
