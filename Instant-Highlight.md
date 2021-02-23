@@ -2,6 +2,8 @@
 
 Highlight a word / words on Main Window content
 
+This feature is available from version 21.59.
+
 # How to use?
 
 1) Select a word / words on Main Window
