@@ -37,3 +37,53 @@ To enable IBM-Watson Language Trans:
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_1.png">
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_2.png">
+
+# Select "Target Language for Translation"
+
+To specify your preferred language for translation, on Focus menu layout, open language selection dialog from:
+
+UniqueBible > Language Settings > Watson Translator > Target Language for Translation
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_select_target_language.png">
+
+# Use Watson Translator service in UBA
+
+Watson translator service is integrated in single-line command, right-click context menu, note editor.
+
+# Command keyword TRANSLATE:::
+
+Usage - TRANSLATE:::[text to be translated]
+
+Usage - TRANSLATE:::[source_language_code]-[target_language_code]:::[text to be translated]
+
+You can skip specifying language codes.  By doing this the app uses the "Target Language for Translation" you select (read description above)
+
+> TRANSLATE:::測試
+
+> TRANSLATE:::en-zh:::test
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_command.png">
+
+# Right-click Context Menu
+
+First, specify a target language for translation (read description above).
+
+1) Select a word or words on Main Window / Study Window
+
+2) Right-click and select "Translate into [your_language]"
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_context_menu.png">
+
+# Note Editor
+
+You can access Watson translator service from Text Utility toolbar on Note Editor.
+
+1) Select a word / words
+
+2) Select source language.  Default source language is "Auto", which means automatically detects the language of selected text
+
+3) Select target language.
+
+4) Press the button "Translate into"
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_note_editor.png">
