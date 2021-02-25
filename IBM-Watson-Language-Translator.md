@@ -62,6 +62,8 @@ You can skip specifying language codes.  By doing this the app uses the "Target 
 
 > TRANSLATE:::en-zh:::test
 
+If you have config flag "autoCopyTranslationResult" enabled (it is enabled by default), translation result is automatically copy to clipboard so that you can paste where you like.
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_command.png">
 
 # Right-click Context Menu
