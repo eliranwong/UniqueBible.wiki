@@ -8,7 +8,7 @@ UniqueBible.app desktop version integrates IBM-Watson Language Translator servic
 
 IBM Cloud Lite account is FREE to use.  IBM Cloud Lite account allows you translate "1,000,000 characters per month at no cost".  You may find a registration link at: https://www.ibm.com/cloud/watson-language-translator/pricing
 
-# Enter Credentials
+# Check your Credentials
 
 To use IBM-Watson with UBA, you need to enter your own credentials.
 
@@ -31,6 +31,18 @@ To enable IBM-Watson Language Trans:
 12) Or, select a word from a bible chapter, right click and select "Translate into my language"
 13) Config flag, 'autoCopyTranslateResult' is turned on for you by default.
 <br>Therefore after a translation is done, you can paste the result whereever you like.
+
+# Enter your Credentials
+
+Open a dialog window to enter your credentials via Focus menu layout > UniqueBible > Language Settings > Enter Credentials
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials1.png">
+
+After the dialog is opened, you can enter your API key and URL.  You can even edit "Version" if you use a different one.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials2.png">
+
+Select "OK" after you enter your credentials.
 
 # Screenshot on locating your credentials
 
