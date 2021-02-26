@@ -21,3 +21,12 @@ Default Text-to-Speech Language applies to "Speak" feature from right-click cont
 Default text-to-speech language is configurable via Focus menu layout: UniqueBible > Language Settings > Text-to-Speech Language
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/defat_text-to-speech_language.png">
+
+# espeak for Linux users
+
+Qt text-to-speech engine is used for running text-to-speech feature in UBA.  Linux users can have an extra option to use espeak.
+
+You may read the following link about setup of espeak (some languages, e.g. Chinese & Russian, need an extra step for installation):
+
+https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
+
