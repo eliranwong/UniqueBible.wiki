@@ -1,6 +1,6 @@
 # Text-to-Speech Feature
 
-UBA users can access text-to-speech from right-click context menu "Speak" feature, Master Control "Miscellaneous" tab and Note Editor
+UBA users can access text-to-speech through right-click context menu "Speak" feature, Master Control "Miscellaneous" tab and Note Editor "Text Utility" toolbar.
 
 # Config flags
 
