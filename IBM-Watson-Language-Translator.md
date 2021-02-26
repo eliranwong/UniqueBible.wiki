@@ -14,6 +14,11 @@ To use IBM-Watson with UBA, you need to enter your own credentials.
 
 <b>Remarks: </b>UBA does NOT collect your credentials.  Your credentials are stored on your local device only for communicating with IBM-Watson Language Translator service.
 
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_1.png">
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_2.png">
+
 To enable IBM-Watson Language Trans:
 1) Register an IBM Cloud account (there are several types, the Lite one is FREE)
    You can find a registration link at https://www.ibm.com/cloud/watson-language-translator/pricing
@@ -43,12 +48,6 @@ After the dialog is opened, you can enter your API key and URL.  You can even ed
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials2.png">
 
 Select "OK" after you enter your credentials.
-
-# Screenshot on locating your credentials
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_1.png">
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_2.png">
 
 # Select "Target Language for Translation"
 
