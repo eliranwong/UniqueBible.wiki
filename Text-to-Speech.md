@@ -30,3 +30,9 @@ You may read the following link about setup of espeak (some languages, e.g. Chin
 
 https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
 
+# Changing Text-to-Speech Language on Miscellaneous Tab
+
+From version 21.78, changing text-to-speech language on Master Control Miscellaneous tab changes default text-to-speech language.
+
+Therefore, users can allow quickly change the default text-to-speech language by calling Miscellaneous tab with keyboard shortcut Ctrl+M.
+
