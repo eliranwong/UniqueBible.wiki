@@ -31,7 +31,7 @@ Open a dialog window to enter your credentials via Focus menu layout > UniqueBib
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials1.png">
 
-After the dialog is opened, you can enter your API key and URL.  You can even edit "Version" if you use a different one.
+After the dialog is opened, you can PASTE your API key and URL into corresponding fields.  You can even edit "Version" if you use a different one.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials2.png">
 
