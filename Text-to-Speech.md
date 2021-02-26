@@ -36,3 +36,16 @@ From version 21.78, changing text-to-speech language on Master Control Miscellan
 
 Therefore, users can allow quickly change the default text-to-speech language by calling Miscellaneous tab with keyboard shortcut Ctrl+M.
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/tts_miscellaneous_tab.png">
+
+# Adjust speed
+
+You can adjust speed via Master Control Miscellaneous tab.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/tts_adjust_speed.png">
+
+# Multi-line Editing
+
+You can make use of multi-line editor in note editor and text-to-speech features together.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/tts_note_editor.png">
