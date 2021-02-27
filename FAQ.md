@@ -1,6 +1,10 @@
 ## How to get UBA running if it doesn't start after a recent update?
 
-See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Resolving-update-issues)
+See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Resolving-update-issues).
+
+## I have my own Bible in my non-English language.  How can I view it with the right font?
+
+See [Using custom fonts with Bibles](https://github.com/eliranwong/UniqueBible/wiki/Using-custom-fonts-with-Bibles).
 
 ## How can I report a bug/issue in the UniqueBibleApp?
 
