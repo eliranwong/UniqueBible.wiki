@@ -12,9 +12,11 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 21.53
+# Latest Version - Version 21.91
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
+<img width="750" src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot.png">
+
+[More screenshots](https://github.com/eliranwong/UniqueBible/wiki/Screenshots)
 
 ## Latest changes
 
@@ -36,11 +38,11 @@ Optional Configuration
 
 * [GUI Layout](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
 * [GUI Languages](https://github.com/eliranwong/UniqueBible/wiki/GUI-languages)
-* [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
 * [Control Panel](https://github.com/eliranwong/UniqueBible/wiki/Control-Panel)
 * [Themes](https://github.com/eliranwong/UniqueBible/wiki/Themes)
 * [Menu Layout](https://github.com/eliranwong/UniqueBible/wiki/Menu-Layout)
 * [Shortcut Keys](https://github.com/eliranwong/UniqueBible/wiki/Shortcut-Keys)
+* [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
 
 ## Command/Searching
 
