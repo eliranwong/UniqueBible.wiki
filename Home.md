@@ -50,11 +50,6 @@ Optional Configuration
 * [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
 * [Macros](https://github.com/eliranwong/UniqueBible/wiki/Macros)
 
-## Translation/Languages
-
-* Marvel resources
-* Hebrew & Greek resources
-
 ## Annotations
 
 * [Text editor](https://github.com/eliranwong/UniqueBible/wiki/Text-editor)
@@ -65,6 +60,8 @@ Optional Configuration
 
 ## Built-in Resources
 
+* [Marvel resources](https://marvel.bible/)
+* Hebrew & Greek resources
 * Commentaries
 * Dictionary
 * Lexicon
@@ -91,7 +88,6 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 * [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/Translate-program-interface)
 * [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/Download-Youtube-audio-video)
 * [Google Translate](https://github.com/eliranwong/UniqueBible/wiki/Use-Google-translate)
-
 
 ## Create your own data
 
