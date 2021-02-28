@@ -2,7 +2,7 @@ UBA supports fonts for specific Bibles. You can either use a built-in font or a 
 
 ## Using a built-in font
 
-Create an empty file in the htmlResources/fonts folder with the name of the font with ".builtin" extension
+Create an empty file in the htmlResources/fonts folder with the name of the font with ".builtin" extension.
 
 For example, if you want to use the "Edwardian Script ITC" font, create an empty file with the filename "Edwardian Script ITC.builtin" in the fonts folder.
 
@@ -20,7 +20,9 @@ Place your ttf font in the htmlResources/fonts folder.
 
 In UBA menu, select "Modify Database".  Select the Bible you want and then select the font.
 
-Now when you view that Bible, it will use that custom font.
+Now when you view that Bible, it will use that font.
+
+Currently, fonts only apply to reading a Bible and not to verse comparisons across multiple Bibles.
 
 ## Font size
 
