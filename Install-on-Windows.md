@@ -96,6 +96,12 @@ UBA should look like this screenshot below the first time you run it:
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_1st_screen.png">
 
+# Run from Power Shell
+
+You can run UBA from Power Shell by entering either full or relative path of file "uba.py"
+
+> UniqueBible\uba.py
+
 # Desktop Application Shortcut
 
 An application shortcut "UniqueBibleApp.bat" is generated for you automatically the first time you run UBA.
