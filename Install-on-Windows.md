@@ -1,0 +1,97 @@
+# Set up "Unique Bible App" on Windows
+
+Basically, you simply need to download UBA and run it if you have Python and git in place.
+
+Steps to set up for a fresh installation:
+
+1) Install Python and git
+
+2) Download UBA
+
+3) Run UBA
+
+# Prepare for Installation
+
+UBA is a python-based application, so you need to have Python installed to run UBA.
+
+Minimum Python verion for running UBA: 3.7
+
+There are several different ways to install Python, read more information at: https://www.python.org/downloads/
+
+We found that it is pretty easy to install python and git ready with Chocolatey, so we will talk about chocolatey setup first.
+
+<b>Get Chocolatey ready!</b>
+
+1) Right-click Windows Icon, located at left lower corner
+
+2) Select and open "Windows PowerShell (Admin)"
+
+3) Enter the following command (copied from https://chocolatey.org/install):
+
+> Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+
+<b>Get python ready!</b>
+
+1) Right-click Windows Icon, located at left lower corner
+
+2) Select and open "Windows PowerShell (Admin)"
+
+3) Enter the following command:
+
+> choco install python
+
+> refreshenv
+
+<b>Get git ready! [optional]</b>
+
+There are different ways to download UBA, we use git in the following example.
+
+To install git,
+
+1) Right-click Windows Icon, located at left lower corner
+
+2) Select and open "Windows PowerShell (Admin)"
+
+3) Enter the following command:
+
+> choco install git
+
+> refreshenv
+
+Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
+
+https://github.com/eliranwong/UniqueBible/archive/master.zip
+
+# Download UBA & Run
+
+You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
+
+<b>FOR THE REST BELOW: Use "Windows PowerShell" instead of "Windows PowerShell (Admin)"!!!</b>
+
+1) Right-click Windows Icon, located at left lower corner
+
+2) Select and open "Windows PowerShell"
+
+<b>To download:</b>
+
+> git clone https://github.com/eliranwong/UniqueBible
+
+<b>To run:</b>
+
+> python3 UniqueBible/uba.py
+
+A screenshot is provided here, so you may know what to expect during the first-time setup:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/download_and_run.png">
+
+UBA should look like this screenshot below the first time you run it:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/fresh_install_1st_screen.png">
+
+# Desktop Application Shortcut
+
+An application shortcut "UniqueBibleApp.bat" is generated for you automatically the first time you run UBA.
+
+You can simply double-click it to run UBA.
+
+This file is located in your "UniqueBible" folder, but you can move this file to anywhere you like.
