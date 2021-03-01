@@ -28,13 +28,13 @@ Clone with git:
 
 If you don't have git yet, [download and install Git](https://git-scm.com/downloads).
 
-## Run UBA
+## Install and run UBA
 
-In the folder above UniqueBible, run:
+`cd UniqueBible-master` (if downloaded zip) or `cd UniqueBible` (if used git) 
 
-`python3 UniqueBible/uba.py`
+`python3 uba.py` 
 
-This will do the following:
+uba.py will perform the following:
 
 1) Set up a virtual environment to run UBA, so to avoid any potential conflict with other python-based software / projects on your device.
 
@@ -46,9 +46,9 @@ This will do the following:
 
 5) Special tweaks for particular platform, e.g. Chrome OS
 
-One-off automatic setup is done the first time you run UBA.
+One-off automatic setup is performed the first time you run UBA.
 
-You don't need to worry about downloading lots of packages yourself.
+After you have run `python3 uba.py` to start up UBA the first time, you can use `python3 main.py` afterwards for a little faster startup time.
 
 ## Download resources
 
