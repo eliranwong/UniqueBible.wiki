@@ -1,4 +1,4 @@
-# Set up "Unique Bible App" on macOS / Linux
+# Set up "Unique Bible App" on macOS
 
 Basically, you simply need to download UBA and run it if you have Python and git in place.
 
