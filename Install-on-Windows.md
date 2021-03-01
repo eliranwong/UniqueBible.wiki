@@ -78,7 +78,7 @@ You simply need to download and run.  Everything else will be set up for you aut
 
 <b>To run:</b>
 
-> python3 UniqueBible/uba.py
+> python3 .\UniqueBible\uba.py
 
 A screenshot is provided here, so you may know what to expect during the first-time setup:
 
@@ -94,4 +94,29 @@ An application shortcut "UniqueBibleApp.bat" is generated for you automatically 
 
 You can simply double-click it to run UBA.
 
-This file is located in your "UniqueBible" folder, but you can move this file to anywhere you like.
+Alternatively,
+
+1) Right click the file "UniqueBibleApp.bat" in the UniqueBible folder.
+
+2) Select "Send to > Desktop (create shortcut)"
+
+3) Rename the desktop shortcut "UniqueBibleApp.bat - Shortcut" to "UniqueBible.app"
+
+4) Right-click the shortcut file and select "Properties"
+
+5) Change Icon..., browse and select "theText.ico" in folder "UniqueBible\htmlResources", i.e.:
+
+> %USERPROFILE%\Documents\UniqueBible\htmlResources\theText.ico
+
+# Run with Desktop Shortcut
+
+Double-click the created shortcut file.
+
+# Run without the black console
+
+1) Right-click the shortcut file and select "Properties"
+
+2) In "Target", add "RunNHide.vbs " at the beggining of the whole line.<br>
+[please note that there is a space character " " after "RunNHide.vbs"]
+
+3) Select "Apply" to make changes effective.
