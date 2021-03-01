@@ -124,7 +124,7 @@ Double-click the created shortcut file.
 
 1) Right-click the shortcut file and select "Properties"
 
-2) In "Target", add "RunNHide.vbs " at the beggining of the whole line.<br>
+2) In "Target", add "RunNHide.vbs " before "UniqueBibleApp.bat".<br>
 [please note that there is a space character " " after "RunNHide.vbs"]
 
 In our example (see screenshot below), we change:
