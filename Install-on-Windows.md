@@ -92,7 +92,7 @@ A screenshot is provided here, so you may know what to expect during the first-t
 
 UBA should look like this screenshot below the first time you run it:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/fresh_install_1st_screen.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_1st_screen.jpg.png">
 
 # Desktop Application Shortcut
 
