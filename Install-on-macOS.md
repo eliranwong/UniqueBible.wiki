@@ -64,11 +64,11 @@ The shortcut file added to your UniqueBible directory.
 
 On mac, right click the file UniqueBibleApp.sh, select "Get Info".
 
-<img src="screenshots/mac_shortcut1.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/installation/screenshots/mac_shortcut1.png">
 
 In the section "Open with:", select "Terminal.app" as default.
 
-<img src="screenshots/mac_shortcut2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/installation/screenshots/mac_shortcut2.png">
 
 Now, you can double-click the file "UniqueBibleApp.sh" to run the app directly.
 
