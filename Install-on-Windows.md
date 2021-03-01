@@ -68,6 +68,8 @@ https://github.com/eliranwong/UniqueBible/archive/master.zip
 
 <b>INSTRUCTIONS BELOW: Use "Windows PowerShell" instead of "Windows PowerShell (Admin)"!!!</b>
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_powerShell.png">
+
 # Download UBA & Run
 
 You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
@@ -92,7 +94,7 @@ A screenshot is provided here, so you may know what to expect during the first-t
 
 UBA should look like this screenshot below the first time you run it:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_1st_screen.jpg.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_1st_screen.png">
 
 # Desktop Application Shortcut
 
