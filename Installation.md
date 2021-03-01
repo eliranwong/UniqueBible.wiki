@@ -1,38 +1,46 @@
-# Download code
-
-Either download zip copy of code:
-
-https://github.com/eliranwong/UniqueBible/archive/master.zip
-
-or clone the code via git:
-
-`git clone git@github.com:eliranwong/UniqueBible.git`
-
 # Installation
 
-There are various ways to install UniqueBible.app.
-
-Basically, you can simply need to download UBA and run it if you have Python and git in place.
-
-Below is an outline for a fresh installation:
-
-1) Install Python and git
+1) Install Python3
 
 2) Download UBA
 
 3) Run UBA
 
-# Automatic Setup
+## Install Python3
 
-To make installation easier, we have a script in place to automate the following elements:
+If you can run 'python3', then it is already installed.  Make sure it is at least version 3.7 by running `python3 -V`.
+
+[Download and install Python3](https://www.python.org/downloads/)
+
+## Download UBA
+
+Either download zip copy of code:
+
+https://github.com/eliranwong/UniqueBible/archive/master.zip
+
+Unzip it into a folder.
+
+or clone the code via git:
+
+`git clone git@github.com:eliranwong/UniqueBible.git`
+
+If you don't have git yet, [download and install Git](https://git-scm.com/downloads).
+
+# Run UBA
+
+In the folder above UniqueBible, run:
+
+`python3 UniqueBible/uba.py`
+
+This will do the following:
 
 1) Set up a virtual environment to run UBA, so to avoid any potential conflict with other python-based software / projects on your device.
 
-2) All dependencies required (listed at: https://github.com/eliranwong/UniqueBible/blob/master/requirements.txt)
+2) Install all dependencies required (listed at: https://github.com/eliranwong/UniqueBible/blob/master/requirements.txt)
 
-3) Creation of application shortcut
+3) Create application shortcut
 
-4) Download of initial content
+4) Download initial content
 
 5) Special tweaks for particular platform, e.g. Chrome OS
 
@@ -40,9 +48,9 @@ One-off automatic setup is done the first time you run UBA.
 
 You don't need to worry about downloading lots of packages yourself.
 
-# Download resources
+## Download resources
 
-Subsequent download of resouces is based on your demand.
+Subsequent download of resources is based on your demand.
 
 When you select a new feature, UBA asks you if you want to install extra resources in case some files are not yet installed.
 
