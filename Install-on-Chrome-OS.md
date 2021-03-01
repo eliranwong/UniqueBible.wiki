@@ -32,7 +32,9 @@ To install git, run on terminal:
 
 > sudo apt install -y git
 
-Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git.  Read: https://github.com/eliranwong/UniqueBible/wiki/installation#download-code
+Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
+
+https://github.com/eliranwong/UniqueBible/archive/master.zip
 
 # Download UBA & Run
 
@@ -70,7 +72,7 @@ Below is an example:
 
 This example only works if:
 
-1) You use bash (for example, if you use "zsh" on macOS, you need to change "~/.bashrc" to "~/.zshenv")
+1) You use bash
 
 2) The following example assumes that you install UBA in your home directory.  You need to change the path if you install at a different location.
 
