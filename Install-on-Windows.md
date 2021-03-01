@@ -102,6 +102,8 @@ An application shortcut "UniqueBibleApp.bat" is generated for you automatically 
 
 You can simply double-click it to run UBA.
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_send_to_desktop.png">
+
 Alternatively,
 
 1) Right click the file "UniqueBibleApp.bat" in the UniqueBible folder.
@@ -110,7 +112,7 @@ Alternatively,
 
 3) Rename the desktop shortcut "UniqueBibleApp.bat - Shortcut" to "UniqueBible.app"
 
-4) Right-click the shortcut file and select "Properties"
+4) Right-click the shortcut file and select "Properties" (see screenshot at the bottom)
 
 5) Change Icon..., browse and select "theText.ico" in folder "UniqueBible\htmlResources", i.e.:
 
