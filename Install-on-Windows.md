@@ -88,7 +88,7 @@ You simply need to download and run.  Everything else will be set up for you aut
 
 A screenshot is provided here, so you may know what to expect during the first-time setup:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/download_and_run.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_download_and_run.png">
 
 UBA should look like this screenshot below the first time you run it:
 
