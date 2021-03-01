@@ -1,4 +1,4 @@
-# Installation
+# Steps
 
 1) Install Python3
 
