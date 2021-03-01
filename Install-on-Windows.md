@@ -78,7 +78,7 @@ You simply need to download and run.  Everything else will be set up for you aut
 
 <b>To run:</b>
 
-> python3 .\UniqueBible\uba.py
+> python .\UniqueBible\uba.py
 
 A screenshot is provided here, so you may know what to expect during the first-time setup:
 
