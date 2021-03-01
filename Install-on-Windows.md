@@ -62,6 +62,12 @@ Don't want to use git?  You can download a zip package of UBA and unzip it inste
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
 
+# ATTENTION!
+
+<b>INSTRUCTIONS ABOVE: Use "Windows PowerShell (Admin)" instead of "Windows PowerShell"!!!</b>
+
+<b>INSTRUCTIONS BELOW: Use "Windows PowerShell" instead of "Windows PowerShell (Admin)"!!!</b>
+
 # Download UBA & Run
 
 You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
