@@ -94,4 +94,6 @@ Close and reopen your terminal app, you should then be able to run UBA with this
 
 Our setup script automatically makes file "uba.py" executable, but in case it is not running, you may need to set permission on it manually:
 
+[Edit the path of UniqueBible if it is not installed in your home directory!]
+
 > chmod u+x $HOME/UniqueBible/uba.py
