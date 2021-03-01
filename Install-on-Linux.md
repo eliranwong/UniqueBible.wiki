@@ -1,0 +1,93 @@
+# Set up "Unique Bible App" on Linux
+
+Basically, you simply need to download UBA and run it if you have Python and git in place.
+
+Steps to set up for a fresh installation:
+
+1) Install Python and git
+
+2) Download UBA
+
+3) Run UBA
+
+# Prepare for Installation
+
+<b>Get python ready!</b>
+
+UBA is a python-based application, so you need to have Python installed to run UBA.
+
+Minimum Python verion for running UBA: 3.7
+
+There are several different ways to install Python, read more information at: https://www.python.org/downloads/
+
+Below is one of the options we tested:
+
+> sudo apt install -y build-essential python3 python-setuptools python3-pip python3-dev python3-venv libssl-dev libffi-dev libnss3
+
+<b>Get git ready! [optional]</b>
+
+There are different ways to download UBA, we use git in the following example.
+
+To install git, run on terminal:
+
+> sudo apt install -y git
+
+Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
+
+https://github.com/eliranwong/UniqueBible/archive/master.zip
+
+# Download UBA & Run
+
+You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
+
+<b>To download:</b>
+
+> git clone https://github.com/eliranwong/UniqueBible
+
+<b>To run:</b>
+
+> python3 UniqueBible/uba.py
+
+A screenshot is provided here, so you may know what to expect during the first-time setup:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/download_and_run.png">
+
+UBA should look like this screenshot below the first time you run it:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/fresh_install_1st_screen.png">
+
+# Desktop Application Shortcut
+
+A desktop shortcut "UniqueBibleApp.desktop" is generated for you automatically the first time you run UBA.
+
+The shortcut file is automatically copied to ~/.local/share/applications
+
+You should be able to find it with gui Launcher, depending on what Linux distribution you use.
+
+# Create a command alias [optional]:
+
+You can run UBA with terminal without typing a fullpath, by creating an alias.
+
+Below is an example:
+
+This example only works if:
+
+1) You use bash
+
+2) The following example assumes that you install UBA in your home directory.  You need to change the path if you install at a different location.
+
+> echo "alias uba='$HOME/UniqueBible/uba.py'" >> ~/.bashrc
+
+Close and reopen your terminal app, you should then be able to run UBA with this simple command:
+
+> uba
+
+Our setup script automatically makes file "uba.py" executable, but in case it is not running, you may need to set permission on it manually:
+
+> chmod u+x $HOME/UniqueBible/uba.py
+
+# Extra information on Chrome OS
+
+You may find extra information from our instructions on installing UBA on Chrome OS:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
