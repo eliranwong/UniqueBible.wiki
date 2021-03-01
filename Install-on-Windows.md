@@ -128,3 +128,5 @@ Double-click the created shortcut file.
 [please note that there is a space character " " after "RunNHide.vbs"]
 
 3) Select "Apply" to make changes effective.
+
+C:\Users\elira\UniqueBible\RunNHide.vbs UniqueBibleApp.bat
