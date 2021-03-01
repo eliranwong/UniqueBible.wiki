@@ -8,33 +8,64 @@ or clone the code via git:
 
 `git clone git@github.com:eliranwong/UniqueBible.git`
 
-# Install a Python Distribution
+# Installation
 
-The "desktop" version of "UniqueBible.app" is programmed with Python.  Users have to install Python first in order to run "UniqueBible.app" on your desktop OS.
+There are various ways to install UniqueBible.app.
 
-Go to <a href="https://www.python.org">https://www.python.org</a> for instructions on installation of Python.
+Basically, you can simply need to download UBA and run it if you have Python and git in place.
 
-We also recommend <a href='https://www.anaconda.com/'>Anaconda python distribution</a>.  It may be easier to be installed.
+Below is an outline for a fresh installation:
 
-# Install Dependencies
+1) Install Python and git
 
-`pip3 install -r requirements.txt`
+2) Download UBA
 
-# Setup
+3) Run UBA
 
-There are different ways to complete the installation:
+# Automatic Setup
 
-* [Windows](https://github.com/eliranwong/UniqueBible/blob/master/installation/windows.md)
+To make installation easier, we have a script in place to automate the following elements:
 
-* [Windows Subsystem with Anaconda 3](https://github.com/eliranwong/UniqueBible/blob/master/installation/windows_anaconda3.md)
+1) Set up a virtual environment to run UBA, so to avoid any potential conflict with other python-based software / projects on your device.
 
-* [Windows Subsystem for Linux (Version 2)](https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md)
+2) All dependencies required (listed at: https://github.com/eliranwong/UniqueBible/blob/master/requirements.txt)
 
-* [macOS with Anaconda 3](https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_anaconda3.md)
+3) Creation of application shortcut
 
-* [macOS / Linux](https://github.com/eliranwong/UniqueBible/blob/master/installation/macos_linux.md)
+4) Download of initial content
 
-* [Linux / Chrome OS](https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md)
+5) Special tweaks for particular platform, e.g. Chrome OS
 
-[More info](https://github.com/eliranwong/ChromeOSLinux/blob/main/bible/UniqueBibleApp.md)
+One-off automatic setup is done the first time you run UBA.
 
+You don't need to worry about downloading lots of packages yourself.
+
+# Download resources
+
+Subsequent download of resouces is based on your demand.
+
+When you select a new feature, UBA asks you if you want to install extra resources in case some files are not yet installed.
+
+You can also import tons of third-party resources, created for many different third-party softwares in Unique Bible App.
+
+Therefore, you can have all the best resources centralised in UBA.
+
+Read more: https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources
+
+# Examples on different platforms:
+
+# Windows
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
+
+# macOS
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-macOS
+
+# Linux:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
+
+# Chrome OS:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
