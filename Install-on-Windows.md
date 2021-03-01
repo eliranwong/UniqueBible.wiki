@@ -20,7 +20,7 @@ There are several different ways to install Python, read more information at: ht
 
 We found that it is pretty easy to install python and git ready with Chocolatey, so we will talk about chocolatey setup first.
 
-<b>Get Chocolatey ready!</b>
+<b>Get chocolatey ready!</b>
 
 1) Right-click Windows Icon, located at left lower corner
 
