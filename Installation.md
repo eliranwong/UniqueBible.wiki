@@ -48,8 +48,6 @@ uba.py will perform the following:
 
 One-off automatic setup is performed the first time you run UBA.
 
-After you have run `python3 uba.py` to start up UBA the first time, you can use `python3 main.py` afterwards for a little faster startup time.
-
 ## Download resources
 
 Subsequent download of resources is based on your demand.
