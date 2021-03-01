@@ -6,7 +6,7 @@ https://github.com/eliranwong/ChromeOSLinux#turn-on-linux
 
 # Set up "Unique Bible App" on Chrome OS
 
-Basically, you simply need to download UBA and run it if you have Python and git in place.
+Basically, you can simply need to download UBA and run it if you have Python and git in place.
 
 Steps to set up for a fresh installation:
 
