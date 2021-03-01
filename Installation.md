@@ -1,10 +1,10 @@
 # Steps
 
-1) Install Python3
+1) [Install Python3](https://github.com/eliranwong/UniqueBible/wiki/Installation#download-uba)
 
-2) Download UBA
+2) [Download UBA](https://github.com/eliranwong/UniqueBible/wiki/Installation#download-uba)
 
-3) Run UBA
+3) [Run UBA](https://github.com/eliranwong/UniqueBible/wiki/Installation#run-uba)
 
 ## Install Python3
 
@@ -26,7 +26,7 @@ or clone the code via git:
 
 If you don't have git yet, [download and install Git](https://git-scm.com/downloads).
 
-# Run UBA
+## Run UBA
 
 In the folder above UniqueBible, run:
 
