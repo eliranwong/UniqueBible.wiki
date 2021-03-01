@@ -48,7 +48,7 @@ This means that you only need to enter 2 command lines on macOS terminal ("Appli
 
 > python3 UniqueBible/uba.py
 
-A screenshot is provide here, so you may know what to expect during the first-time setup:
+A screenshot is provided here, so you may know what to expect during the first-time setup:
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/download_and_run.png">
 
