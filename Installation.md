@@ -14,13 +14,15 @@ If you can run 'python3', then it is already installed.  Make sure it is at leas
 
 ## Download UBA
 
-Either download zip copy of code:
+Either download zip copy of code or use git.
+
+Downloading zip:
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
 
 Unzip it into a folder.
 
-or clone the code via git:
+Clone with git:
 
 `git clone git@github.com:eliranwong/UniqueBible.git`
 
