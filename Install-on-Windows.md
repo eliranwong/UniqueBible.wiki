@@ -127,6 +127,16 @@ Double-click the created shortcut file.
 2) In "Target", add "RunNHide.vbs " at the beggining of the whole line.<br>
 [please note that there is a space character " " after "RunNHide.vbs"]
 
+In our example (see screenshot below), we change:
+
+from
+
+> C:\Users\elira\UniqueBible\UniqueBibleApp.bat
+
+to
+
+> C:\Users\elira\UniqueBible\RunNHide.vbs UniqueBibleApp.bat
+
 3) Select "Apply" to make changes effective.
 
-C:\Users\elira\UniqueBible\RunNHide.vbs UniqueBibleApp.bat
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_shortcut_property.png">
