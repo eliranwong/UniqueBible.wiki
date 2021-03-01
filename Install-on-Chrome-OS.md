@@ -1,3 +1,9 @@
+# Prepare your Chrome OS
+
+Enable Linux container in your Chrome OS first
+
+https://github.com/eliranwong/ChromeOSLinux#turn-on-linux
+
 # Set up "Unique Bible App" on Chrome OS
 
 Basically, you simply need to download UBA and run it if you have Python and git in place.
