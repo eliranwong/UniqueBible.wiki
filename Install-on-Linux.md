@@ -90,7 +90,9 @@ Our setup script automatically makes file "uba.py" executable, but in case it is
 
 # Extra information on Windows Subsystem for Linux (ver 2)
 
-You may read more about WSL2 setup at: https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
+You may read more about WSL2 setup at:
+
+https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
 # Extra information on Chrome OS
 
