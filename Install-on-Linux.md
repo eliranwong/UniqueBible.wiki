@@ -10,6 +10,10 @@ Steps to set up for a fresh installation:
 
 3) Run UBA
 
+# A Note to Windows WSL2 Users
+
+The following example works for WSL2 too.  You may read more about WSL2 setup at: https://github.com/eliranwong/wsl2
+
 # Prepare for Installation
 
 <b>Get python ready!</b>
