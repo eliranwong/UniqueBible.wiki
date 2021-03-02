@@ -26,7 +26,7 @@ In case the following instruction does not work for you, you may want to come ba
 
 UBA is a python-based application, so you need to have Python installed to run UBA.
 
-Minimum Python verion for running UBA: 3.7
+Minimum Python version for running UBA: 3.7
 
 There are several different ways to install Python, read more information at: https://www.python.org/downloads/
 
@@ -34,9 +34,11 @@ There are several different ways to install Python, read more information at: ht
 
 There are different ways to download UBA, we use git in the following example.
 
-To install git with homebrew, run on terminal ("Applications > Utilities > Terminal.app"):
+To install homebrew, run on terminal ("Applications > Utilities > Terminal.app"):
 
 > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+To install git with homebrew, run: 
 
 > brew install git
 
