@@ -26,7 +26,9 @@ There are several different ways to install Python, read more information at: ht
 
 Below is one of the options we tested:
 
-> sudo apt install -y build-essential python3 python-setuptools python3-pip python3-dev python3-venv libssl-dev libffi-dev libnss3
+> sudo apt install -y make build-essential python3 python-setuptools python3-pip python3-dev python3-venv libssl-dev libffi-dev libnss3 zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
+
+Read more at: https://github.com/pyenv/pyenv/wiki#suggested-build-environment
 
 <b>Get git ready! [optional]</b>
 
