@@ -16,7 +16,7 @@ Steps to set up for a fresh installation:
 
 UBA is a python-based application, so you need to have Python installed to run UBA.
 
-Minimum Python verion for running UBA: 3.7
+Minimum Python version for running UBA: 3.7
 
 There are several different ways to install Python, read more information at: https://www.python.org/downloads/
 
