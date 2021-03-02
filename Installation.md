@@ -30,9 +30,7 @@ If you don't have git yet, [download and install Git](https://git-scm.com/downlo
 
 ## Install and run UBA
 
-`cd UniqueBible-master` (if downloaded zip) or `cd UniqueBible` (if used git) 
-
-`python3 uba.py` 
+`UniqueBible-master/uba.py` (if downloaded zip) or `UniqueBible/uba.py` (if used git) 
 
 uba.py will perform the following:
 
