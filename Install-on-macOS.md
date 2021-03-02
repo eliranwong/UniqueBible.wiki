@@ -10,6 +10,16 @@ Steps to set up for a fresh installation:
 
 3) Run UBA
 
+# To macOS Big Sur Users
+
+There is a known issue of running python under macOS Big Sur + Xcode.
+
+It is not an issue about UBA, but we wrote some notes to help users to run UBA on Big Sur at:
+
+https://github.com/eliranwong/UniqueBible/issues/141#issuecomment-789088532
+
+In case the following instruction does not work for you, you may want to come back to this link above.
+
 # Prepare for Installation
 
 <b>Get python ready!</b>
