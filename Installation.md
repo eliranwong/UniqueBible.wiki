@@ -75,3 +75,7 @@ https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
 # Chrome OS:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
+
+# Windows Subsystem for Linux (version 2):
+
+https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
