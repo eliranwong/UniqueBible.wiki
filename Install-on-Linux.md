@@ -10,10 +10,6 @@ Steps to set up for a fresh installation:
 
 3) Run UBA
 
-# A Note to Windows WSL2 Users
-
-The following example works for WSL2 too.  You may read more about WSL2 setup at: https://github.com/eliranwong/wsl2
-
 # Prepare for Installation
 
 <b>Get python ready!</b>
@@ -91,6 +87,10 @@ Close and reopen your terminal app, you should then be able to run UBA with this
 Our setup script automatically makes file "uba.py" executable, but in case it is not running, you may need to set permission on it manually:
 
 > chmod u+x $HOME/UniqueBible/uba.py
+
+# Extra information on Windows Subsystem for Linux (ver 2)
+
+You may read more about WSL2 setup at: https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
 # Extra information on Chrome OS
 
