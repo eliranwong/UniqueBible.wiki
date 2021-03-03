@@ -30,7 +30,7 @@ If you don't have git yet, [download and install Git](https://git-scm.com/downlo
 
 ## Install and run UBA
 
-`UniqueBible-master/uba.py` (if downloaded zip) or `UniqueBible/uba.py` (if used git) 
+`UniqueBible/uba.py` (if used git) or `UniqueBible-master/uba.py` (if downloaded zip)
 
 uba.py will perform the following:
 
@@ -42,7 +42,7 @@ uba.py will perform the following:
 
 4) Download initial content
 
-5) Special tweaks for particular platform, e.g. Chrome OS
+5) Special tweaks for particular platform, e.g. Linux, Chrome OS
 
 One-off automatic setup is performed the first time you run UBA.
 
