@@ -64,7 +64,7 @@ Read more: https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
 
-# macOS
+# macOS [Sierra+]
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-macOS
 
