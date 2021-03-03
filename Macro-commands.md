@@ -36,6 +36,12 @@ Reloads the current record
 
 . reloadCurrentRecord
 
+## Misc
+
+Pause the macro execution and wait for a key press
+
+. pause
+
 
 
 
