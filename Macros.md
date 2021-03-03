@@ -36,3 +36,7 @@ BIBLE:::MPB:::John 1:1, Acts 1:1, Rev 1:1
 . fullsizeWindow
 . displayMessage January verses to study
 ```
+
+## Macro Commands
+
+[Available macro commands](https://github.com/eliranwong/UniqueBible/wiki/Macro-commands)
