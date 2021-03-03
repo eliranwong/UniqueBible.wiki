@@ -30,6 +30,12 @@ Show/hide left side toolbar
 
 . hideRightToolBar
 
+## Font
+
+Set the font size
+
+. setFontSize (1-100)
+
 ## Bible view
 
 Reloads the current record
