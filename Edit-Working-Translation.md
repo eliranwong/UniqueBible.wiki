@@ -15,5 +15,7 @@ One of our developers is working a language file on traditional Chinese (zh_HANT
 
 When "Edit Working Translation" is selected, it always opens "Edit Gui Language File Dialog" on traditional Chinese directly.
 
+Specifying referenceTranslation as 'en_US' gives you original English translation as tooltips, which are displayed when you hover on items with mouse.  This may help you to relate to the English translation.
+
 # Where to find?
 You can find this option in Focus menu layout "Developer" section, if you have "developer" option set to "True" in file "config.py".
