@@ -10,6 +10,10 @@ Steps to set up for a fresh installation:
 
 3) Run UBA
 
+# Minimum macOS version:
+
+macOS Sierra (version 10.12) or later
+
 # To macOS Big Sur Users
 
 There is a known issue of running python under macOS Big Sur + Xcode.
