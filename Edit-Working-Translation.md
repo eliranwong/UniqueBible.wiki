@@ -19,7 +19,7 @@ Specifying referenceTranslation as 'en_US' gives you original English translatio
 
 # Don't want manual editing config.py?
 
-From version 22.08, we added auto saving of "referenceTranslation" and "workingTranslation" values when you select a language in "Select Tooltip Translation" and "Edit language file" dialog correspondingly.
+From version 22.08, we added auto saving of "referenceTranslation" and "workingTranslation" values when you select a language in "Select Tooltip Translation" and "Edit language file" dialogs correspondingly.
 
 # Where to find?
 You can find this option in Focus menu layout "Developer" section, if you have "developer" option set to "True" in file "config.py".
