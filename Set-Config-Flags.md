@@ -15,3 +15,5 @@ Uncheck a checkbox to set a flag to False.
 # Tooltip
 
 Description of each item is displayed with a mouse hover.
+
+For example, in the screenshot shown above, description on virtualKeyboard is displayed when mouse cursor is placed over "virtualKeyboard".
