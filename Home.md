@@ -12,7 +12,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-# Latest Version - Version 21.91
+# Latest Version - Version 22.16
 
 <img width="750" src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot.png">
 
@@ -75,6 +75,7 @@ Optional Configuration
 * Bible Promises
 * Timelines
 * Bible Characters and Locations
+* Hymn Lyrics
 
 ## Third-Party Resources
 
