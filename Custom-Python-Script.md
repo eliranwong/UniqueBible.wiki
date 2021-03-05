@@ -29,10 +29,11 @@ Enter the following lines in file "custom.py" and start up UBA, with option "cus
 
 UBA's main window is accessible with config.mainWindow
 
-The following script makes UBA to speak "Jesus loves you" on startup and opens John 3:16.
+The following script makes UBA to open John 3:16, display and speak "Jesus loves you" on startup.
 
 > import config
 
+> config.mainWindow.runTextCommand("John 3:16")<br>
 > config.mainWindow.runTextCommand("SPEAK:::Jesus loves you!")<br>
-> config.mainWindow.runTextCommand("John 3:16")
+> config.mainWindow.displayMessage("Jesus loves you!")
 
