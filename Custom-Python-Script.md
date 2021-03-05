@@ -4,6 +4,10 @@ UBA can run your own python script when it starts up.
 
 Python programmers may make use of this feature to develop "plugins" for use with UBA.
 
+# Minimum UBA version
+
+22.25
+
 # How?
 
 On "Set Config Flags" window, enable "customPythonOnStartup".
