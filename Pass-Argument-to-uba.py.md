@@ -26,6 +26,6 @@ Remarks: To startup with a python script, there is another option: https://githu
 
 If you use standard UBA bible verse parser and your argument contains mixed text rather than a standard UBA command, uba.py will parse it and extract all bible references from it, if any, e.g.
 
-> uba.py I like John 3:16 and Rm 5:8
+> uba.py My favourite verses are John 3:16 and Rm 5:8
 
 In the example above, standard parser will extract bible references John 3:16 and Rm 5:8, which are then opened on startup.
