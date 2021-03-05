@@ -16,5 +16,5 @@ Enter the following lines in file "custom.py" and start up UBA, with option "cus
 
 > import config
 
-> config.popoverWindowWidth = config.appWidth * 3/4<br>
-> config.popoverWindowHeight = config.appHeight * 3/4
+> config.popoverWindowWidth = config.screenWidth * 3/4<br>
+> config.popoverWindowHeight = config.screenHeight * 3/4
