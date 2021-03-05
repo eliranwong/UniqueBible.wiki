@@ -10,11 +10,11 @@ Enter your customised script in "custom.py", located in UniqueBible folder.
 
 # Example
 
-The following example script set popover window's width and height relative to the screen size.
+The following example script set popover window's width and height relative to user screen size (3 quarters in this example).
 
 Enter the following lines in file "custom.py" and start up UBA, with option "customPythonOnStartup" enabled.
 
 > import config
 
-> config.popoverWindowWidth = config.appWidth * 3/4
+> config.popoverWindowWidth = config.appWidth * 3/4<br>
 > config.popoverWindowHeight = config.appHeight * 3/4
