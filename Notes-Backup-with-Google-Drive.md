@@ -16,7 +16,13 @@ Select "Download Client Configurations
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes4.png">
 
+# credentials.json
+
+Locate the file "credentials.json" from your Download folder and move it to UniqueBible root directory.
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes5.png">
+
+# The 1st Run
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes6.png">
 
