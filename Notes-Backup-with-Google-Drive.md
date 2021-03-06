@@ -38,8 +38,14 @@ Select "Advanced"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes7.png">
 
+Select "Go to ..."
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes8.png">
 
+Select "Allow"
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes9.png">
+
+Select "Allow"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes10.png">
