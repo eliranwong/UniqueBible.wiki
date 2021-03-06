@@ -22,7 +22,7 @@ It is only visible after you turn on "enablePlugsins" mentioned above.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/notes_backup_plugin.png">
 
-# Remarks on Restoring Notes from Google Drive
+# Remarks on Note Restoration
 
 The file "note.sqlite" saved in your Google Drive account is downloaded back to UBA.
 
