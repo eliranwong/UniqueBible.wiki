@@ -24,7 +24,17 @@ Locate the file "credentials.json" from your Download folder and move it to Uniq
 
 # The 1st Run
 
+Choose your google account
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes6.png">
+
+Select "Advanced"
+
+(Do not worry! Our app do NOT collect any of your information.)
+
+(Remarks: You credentials is stored locally on your device.  It is used only for communicating with google-drive.)
+
+(UBA does NOT collect your data.)
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes7.png">
 
