@@ -49,3 +49,7 @@ Plugin script can import resources from its supporting files.
 For example, in "Restore Notes.py" in the illustration above, we can add:
 
 > from plugins.NotesUtility.download import *
+
+# A real example - Backup / Restore Notes with Google Drive
+
+https://github.com/eliranwong/UniqueBible/wiki/Notes-Backup-with-Google-Drive
