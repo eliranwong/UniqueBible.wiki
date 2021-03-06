@@ -2,7 +2,7 @@ Macros are files with commands in it that can be run as a single step.  This is 
 
 Macros are enabled with the enableMacros flag.
 
-Macro files are stored in the macros directory.  All macro files are text files that end in .txt.
+Macro files are stored in the macros directory.  All macro files are text files that end in .ubam.
 
 The macro files will show up in the Macros menu item.  When you select one, it will run all the commands in the file.
 
@@ -27,7 +27,7 @@ Examples:
 BIBLE:::MPB:::John 1:1, Acts 1:1, Rev 1:1
 Number 6:24
 ```
-Example macro file (/macros/Example.txt):
+Example macro file (/macros/Example.ubam):
 ```
 # Study for January
 
