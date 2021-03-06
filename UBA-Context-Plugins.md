@@ -31,3 +31,11 @@ A context plugin could be as simple as below, to display selected text in a dial
 > import config
 
 > config.mainWindow.displayMessage(config.pluginContext)
+
+# Hide supporting files from context menu
+
+You may have multiple files for a plugin and some of which are shared library files, which you do not want to display on context menu.
+
+You can do this by placing them into a sub-folder. Python files placed inside a sub-folder within the directory "plugins" are not displayed on menu.
+
+An example for reference: https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins#an-example---multiple-files
