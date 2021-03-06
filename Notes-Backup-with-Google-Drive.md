@@ -1,6 +1,12 @@
+Go to: https://developers.google.com/drive/api/v3/quickstart/python
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes1.png">
 
+Select "Next"
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes2.png">
+
+Select "Create"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes3.png">
 
