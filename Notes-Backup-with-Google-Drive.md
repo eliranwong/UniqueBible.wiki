@@ -35,20 +35,20 @@ Before you can use this plugin, you need to set up once.
 # Enable Google Drive API
 
 Go to: https://developers.google.com/drive/api/v3/quickstart/python
-<b>
-Select "Enable the Drive API"
+
+<b>Select "Enable the Drive API"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes1.png">
 
-Select "Next"
+<b>Select "Next"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes2.png">
 
-Select "Desktop app" and "Create"
+<b>Select "Desktop app" and "Create"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes3.png">
 
-Select "Download Client Configurations</b>
+<b>Select "Download Client Configurations</b>
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes4.png">
 
@@ -64,7 +64,7 @@ Locate the file "credentials.json" from your Download folder and move it to <b>U
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes6.png">
 
-Select "Advanced"
+<b>Select "Advanced"
 
 (Do not worry! Our app do NOT collect any of your information.)
 
@@ -74,11 +74,11 @@ Select "Advanced"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes7.png">
 
-Select "Go to ..."
+<b>Select "Go to ..."
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes8.png">
 
-Select "Allow"
+<b>Select "Allow"</b>
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes9.png">
 
