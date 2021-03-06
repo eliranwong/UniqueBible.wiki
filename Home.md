@@ -50,7 +50,6 @@ Optional Configuration
 * [Book related features](https://github.com/eliranwong/UniqueBible/wiki/Book-related-features)
 * [Chapter related features](https://github.com/eliranwong/UniqueBible/wiki/Chapter-related-features)
 * [Search morphology](https://github.com/eliranwong/UniqueBible/wiki/Search-morphology)
-* [Macros](https://github.com/eliranwong/UniqueBible/wiki/Macros)
 
 ## Annotations
 
@@ -76,6 +75,12 @@ Optional Configuration
 * Timelines
 * Bible Characters and Locations
 * Hymn Lyrics
+
+## Extensions
+
+* [Macros](https://github.com/eliranwong/UniqueBible/wiki/Macros)
+* [Menu plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins)
+* [Context plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins)
 
 ## Third-Party Resources
 
