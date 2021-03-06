@@ -12,6 +12,8 @@ Select "Create"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes3.png">
 
+Select "Download Client Configurations
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes4.png">
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes5.png">
