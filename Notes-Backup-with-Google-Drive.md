@@ -1,3 +1,7 @@
+# Introduction
+
+This plugin allows you to backup bible notes to your Google Drive account or restores bible notes from Google Drive.
+
 # Enable Plugins
 
 Open "Set Config Flags" window from menu.
@@ -6,7 +10,11 @@ Check the item "enablePlugins"
 
 # Use Plugins
 
+You can access these plugins through the main menu.
 
+It is only visible after you turn on "enablePlugsins" mentioned above.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/notes_backup_plugin.png">
 
 # You need to setup
 
