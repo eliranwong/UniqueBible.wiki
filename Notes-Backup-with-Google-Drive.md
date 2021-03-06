@@ -1,3 +1,19 @@
+# Enable Plugins
+
+Open "Set Config Flags" window from menu.
+
+Check the item "enablePlugins"
+
+# Use Plugins
+
+
+
+# You need to setup
+
+Before you can use this plugin, you need the following one-off setup.
+
+# Enable Google Drive API
+
 Go to: https://developers.google.com/drive/api/v3/quickstart/python
 
 Select "Enable the Drive API"
