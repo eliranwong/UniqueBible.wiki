@@ -1,5 +1,7 @@
 Go to: https://developers.google.com/drive/api/v3/quickstart/python
 
+Select "Enable the Drive API"
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes1.png">
 
 Select "Next"
