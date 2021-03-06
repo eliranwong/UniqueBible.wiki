@@ -34,7 +34,7 @@ You may have multiple files for a plugin and some of which are shared library fi
 
 You can do this by placing them into a folder.  Python files placed inside a folder without directory "plugins" are not displayed on menu.
 
-An example - Multiple files
+# An example - Multiple files
 
 In the following illustration, we placed "Backup Notes.py" and "Restore Notes.py" in folder "plugins" but all their supporting files inside a sub-folder named "NotesUtility".
 
