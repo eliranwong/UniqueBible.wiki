@@ -82,6 +82,11 @@ Optional Configuration
 * [Menu plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins)
 * [Context plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins)
 
+## Command line startup options
+
+* [Remote CLI](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
+* [Terminal commands](https://github.com/eliranwong/UniqueBible/wiki/Pass-Argument-to-uba.py)
+
 ## Third-Party Resources
 
 UBA can import modules from other formats such as e-Sword, MySword, MyBible, and Zefania.
@@ -102,10 +107,6 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 * [Bible Database](https://github.com/eliranwong/UniqueBible/wiki/Bible-Database)
 * [Lexicon Database](https://github.com/eliranwong/UniqueBible/wiki/Lexicon-Database)
 * [Reference Book Module](https://github.com/eliranwong/UniqueBible/wiki/Reference-Book-Module)
-
-## Remote Command Line Interface
-
-* [Remote CLI](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
 
 # Mobile Versions: Android / iOS
 
