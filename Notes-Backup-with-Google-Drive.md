@@ -82,6 +82,6 @@ Locate the file "credentials.json" from your Download folder and move it to <b>U
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes9.png">
 
-Select "Allow"</b>
+<b>Select "Allow"</b>
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes10.png">
