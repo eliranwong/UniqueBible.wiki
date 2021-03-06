@@ -18,7 +18,7 @@ It is only visible after you turn on "enablePlugsins" mentioned above.
 
 # You need to setup
 
-Before you can use this plugin, you need the following one-off setup.
+Before you can use this plugin, you need to set up once.
 
 # Enable Google Drive API
 
