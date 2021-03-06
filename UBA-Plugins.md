@@ -43,3 +43,9 @@ In the following illustration, we placed "Backup Notes.py" and "Restore Notes.py
 In this case, only "Backup Noes" and "Restore Notes" are displayed on menu.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/plugin_example2.png">
+
+Plugin script can import resources from its supporting files.
+
+For example, in "Restore Notes.py" in the illustration above, we can add:
+
+> from plugins.NotesUtility.download import *
