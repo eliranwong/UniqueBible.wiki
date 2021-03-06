@@ -35,7 +35,7 @@ Before you can use this plugin, you need to set up once.
 # Enable Google Drive API
 
 Go to: https://developers.google.com/drive/api/v3/quickstart/python
-
+<b>
 Select "Enable the Drive API"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes1.png">
@@ -44,23 +44,23 @@ Select "Next"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes2.png">
 
-Select "Create"
+Select "Desktop app" and "Create"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes3.png">
 
-Select "Download Client Configurations
+Select "Download Client Configurations</b>
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes4.png">
 
 # credentials.json
 
-Locate the file "credentials.json" from your Download folder and move it to UniqueBible root directory.
+Locate the file "credentials.json" from your Download folder and move it to <b>UniqueBible root directory</b>.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes5.png">
 
 # The 1st Run
 
-Choose your google account
+<b>Choose your google account
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes6.png">
 
@@ -82,6 +82,6 @@ Select "Allow"
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes9.png">
 
-Select "Allow"
+Select "Allow"</b>
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes10.png">
