@@ -2,7 +2,7 @@ UBA can be run as a telnet server and accessed via command line.
 
 Start up UBA as a Remote CLI server by:
 
-`python main.py cli <port>`
+`python uba.py cli <port>`
 
 By default, it will use port 8888 as a telnet server.  If a port is provided, it will use that instead.  When UBA is started as a server, no GUI will be opened.  To stop the server, press Ctrl-C.
 
