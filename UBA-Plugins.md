@@ -32,7 +32,7 @@ A context plugin could be as simple as below, to display a message in a dialog w
 
 You may have multiple files for a plugin and some of which are shared library files, which you do not want to display on menu.
 
-You can do this by placing them into a folder.  Python files placed inside a folder without directory "plugins" are not displayed on menu.
+You can do this by placing them into a sub-folder.  Python files placed inside a sub-folder within the directory "plugins" are not displayed on menu.
 
 # An example - Multiple files
 
