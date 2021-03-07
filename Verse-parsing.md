@@ -23,3 +23,7 @@ Book references can start with a lowercase letter and supports all common abbrev
 `jn 3:16, rm 5:18`
 
 Does not support verses located anywhere in the string.
+
+Remarks:
+
+"Run as Command" feature available via right-click context menu does NOT work with Fast verse parsing in case users select mixed text.  In such cases, this feature works only with standard verse parsing.
