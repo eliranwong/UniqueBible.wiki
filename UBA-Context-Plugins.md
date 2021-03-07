@@ -22,7 +22,7 @@ You need to enable this feature by checking "enablePlugins" on "Set Config Flags
 
 # config.mainWindow
 
-config.mainWindow points to the mainWindow of UBA.
+config.mainWindow points to the mainWindow of UBA.  This gives developer an access point of UBA built-in functions.
 
 # config.pluginContext
 
