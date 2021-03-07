@@ -15,6 +15,8 @@ It can process verse references anywhere in the string.
 
 `randometext abc Jn 3:16, randometext abc Rm 5:8 randometext abc`
 
+Right-click context menu "Run as Command" works with standard verse parsing.
+
 # Fast verse parsing
 
 Book references can start with a lowercase letter and supports all common abbreviations.  Can be a range and have multiple verses.
