@@ -20,6 +20,10 @@ All UBA plugins are placed in folder "plugins" inside UniqueBible home directory
 
 You need to enable this feature by checking "enablePlugins" on "Set Config Flags" window.
 
+# config.mainWindow
+
+config.mainWindow points to the mainWindow of UBA.  This gives developer an access point of UBA built-in functions.
+
 # An example
 
 A context plugin could be as simple as below, to display a message in a dialog window.
