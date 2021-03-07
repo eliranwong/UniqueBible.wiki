@@ -39,3 +39,19 @@ You may have multiple files for a plugin and some of which are shared library fi
 You can do this by placing them into a sub-folder. Python files placed inside a sub-folder within the directory "plugins" are not displayed on menu.
 
 An example for reference: https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins#an-example---multiple-files
+
+# A Real Example
+
+From version 22.39, with "enablePlugins" set to True, two context plugins, "Speak Hebrew" and "Speak Greek" are displayed on context menu like this screenshot.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/context_plugin_example.png">
+
+You may check their code at:
+
+https://github.com/eliranwong/UniqueBible/blob/master/plugins_context/Speak%20Hebrew.py
+
+or
+
+https://github.com/eliranwong/UniqueBible/blob/master/plugins_context/Speak%20Greek.py
+
+
