@@ -38,7 +38,7 @@ you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Notes to
 
 The file "note.sqlite" saved in your Google Drive account is downloaded back to UBA.
 
-To offer an extra backup, UBA saves a copy of an the current notes as "note.sqlite_backup".  In case the restored notes are not what you want, you can go back to an earlier version by simply deleting the restored notes and renaming "note.sqlite_backup" back to "note.sqlite".
+To offer an extra backup, UBA saves a copy of an the current notes as "note.sqlite_backup" before it is replaced by the google drive file being downloaded.  In case the restored notes are not what you want, you can go back to an earlier version simply by deleting the restored notes and renaming "note.sqlite_backup" back to "note.sqlite".
 
 # You need to setup
 
