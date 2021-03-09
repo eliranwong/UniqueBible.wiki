@@ -6,6 +6,8 @@ They are displayed at the end of context menu.
 
 A valid plugin file should be written in python file extension ".py".
 
+Read https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins for other types of UBA plugins.
+
 # File Location
 
 All UBA context plugins are placed in folder "plugins/context/" inside UniqueBible home directory.
