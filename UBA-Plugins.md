@@ -28,5 +28,7 @@ https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins
 
 4) shutdown plugins - run on UBA shutdown
 
+https://github.com/eliranwong/UniqueBible/wiki/UBA-Shutdown-Plugins
+
 They are placed into folders, "menu", "context", "startup" and "shutdown" correspondingly.
 
