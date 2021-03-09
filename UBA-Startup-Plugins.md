@@ -6,6 +6,8 @@ With UBA startup plugins, you can automate a feature, a command or a batch of co
 
 A valid plugin file should be written in python file extension ".py".
 
+Read https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins for other types of UBA plugins.
+
 # File Location
 
 All UBA context plugins are placed in folder "plugins/startup/" inside UniqueBible home directory.
