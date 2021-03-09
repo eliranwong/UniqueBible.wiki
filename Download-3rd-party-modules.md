@@ -8,7 +8,7 @@ Below are known repository of UniqueBible modules, created by users of UniqueBib
 
 # More Third-party Modules
 
-UniqueBible.app has a built-in converter to import e-Sword, MySword and MyBible modules.  See [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/Third_party_resources)
+UniqueBible.app has a built-in converter to import e-Sword, MySword and MyBible modules.  See [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources)
 
 # Disclaimer
 
