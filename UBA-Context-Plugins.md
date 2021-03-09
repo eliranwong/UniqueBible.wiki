@@ -36,6 +36,18 @@ A context plugin could be as simple as below, to display selected text in a dial
 
 > config.mainWindow.displayMessage(config.pluginContext)
 
+# Use as a Shortcut
+
+You may use context plugin as a shortcut to a particular resource, e.g.
+
+Save these two lines below as a file in folder "UniqueBible/plugins/context/" and name it "WordNet.py".
+
+You can then select a word, right-click and select "WordNet" to search this word in a third party dictionary called "wordnet".
+
+> import config
+
+> config.mainWindow.runTextCommand("SEARCHTHIRDDICTIONARY:::wordnet:::{0}".format(config.pluginContext))
+
 # Hide supporting files from context menu
 
 You may have multiple files for a plugin and some of which are shared library files, which you do not want to display on context menu.
