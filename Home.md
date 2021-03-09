@@ -12,7 +12,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 [Oliver Tseng](https://github.com/otseng) is a Christian with a calling in integrating faith and technology.
 
-<a href="https://github.com/eliranwong/UniqueBible/wiki/Translators">Program Interfacce Translators</a>
+<a href="https://github.com/eliranwong/UniqueBible/wiki/Translators">Program Interface Translators</a>
 
 # Latest Version - Version 22.46
 
