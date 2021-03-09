@@ -32,4 +32,13 @@ You can do this by placing them into a sub-folder.  Python files placed inside a
 
 # A real example - Backup / Restore Notes with Google Drive
 
-https://github.com/eliranwong/UniqueBible/wiki/Notes-Backup-with-Google-Drive
+Description: https://github.com/eliranwong/UniqueBible/wiki/Notes-Backup-with-Google-Drive
+
+Source codes: https://github.com/eliranwong/UniqueBible/tree/master/plugins/menu
+
+# Automating menu plugins on UBA startup / shutdown
+
+You can simply COPY plugin files from "plugins/menu/" to "plugins/startup/" or "plugins/shutdown/" to automate a plugin on UBA startup / shutdown.
+
+For example, https://github.com/eliranwong/UniqueBible/wiki/Notes-Backup-with-Google-Drive#automate-restoration-on-startup
+
