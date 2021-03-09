@@ -24,15 +24,15 @@ It is only visible after you turn on "enablePlugsins" mentioned above.
 
 # Automate Restoration on Startup
 
-In case you want to automate notes restoration from google drive each time UBA starts up.
+In case you want to automate notes restoration from google drive each time UBA starts up,
 
-You can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Notes from Google Drive.py" to "UniqueBible/plugins/startup/".
+you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Notes from Google Drive.py" to "UniqueBible/plugins/startup/".
 
 # Automate Backup on Shutdown
 
-In case you want to automate notes backup to google drive each time UBA shuts down.
+In case you want to automate notes backup to google drive each time UBA shuts down,
 
-You can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Notes to Google Drive.py" to "UniqueBible/plugins/shutdown/".
+you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Notes to Google Drive.py" to "UniqueBible/plugins/shutdown/".
 
 # Remarks on Note Restoration
 
