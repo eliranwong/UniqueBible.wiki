@@ -1,24 +1,18 @@
-# TWO Types of Plugins
-
-There are two different plugins in UBA, UBA plugins and UBA context plugins.
-
-Read about UBA plugins at https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins
-
-Below is description on UBA context plugins.
-
 # UBA Context Plugins
 
-UBA context plugins are plugins used with right-click context menu.
+UBA context plugins are plugins accessible from right-click context menu.
 
-A valid plugin file should be a python script with file extension ".py".
+They are displayed at the end of context menu.
+
+A valid plugin file should be written in python file extension ".py".
 
 # File Location
 
-All UBA context plugins are placed in folder "plugins_context" inside UniqueBible home directory.
+All UBA context plugins are placed in folder "plugins/context/" inside UniqueBible home directory.
 
 # Enable Plugins
 
-You need to enable this feature by checking "enablePlugins" on "Set Config Flags" window.
+You need to have "enablePlugins" checked on "Set Config Flags" window.
 
 # config.mainWindow
 
@@ -44,22 +38,8 @@ A context plugin could be as simple as below, to display selected text in a dial
 
 You may have multiple files for a plugin and some of which are shared library files, which you do not want to display on context menu.
 
-You can do this by placing them into a sub-folder. Python files placed inside a sub-folder within the directory "plugins" are not displayed on menu.
+You can do this by placing them into a sub-folder. Python files placed inside a sub-folder within the directory "plugins/context/" are not displayed on context menu.
 
-An example for reference: https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins#an-example---multiple-files
+# A Real Examples
 
-# A Real Example
-
-From version 22.39, with "enablePlugins" set to True, two context plugins, "Speak Hebrew" and "Speak Greek" are displayed on context menu like this screenshot.
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/context_plugin_example.png">
-
-You may check their code at:
-
-https://github.com/eliranwong/UniqueBible/blob/master/plugins_context/Speak%20Hebrew.py
-
-or
-
-https://github.com/eliranwong/UniqueBible/blob/master/plugins_context/Speak%20Greek.py
-
-
+https://github.com/eliranwong/UniqueBible/tree/master/plugins/context
