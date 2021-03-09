@@ -4,6 +4,8 @@ UBA plugins are plugins accessible through UBA menu.
 
 A valid plugin file should be written in python with file extension ".py".
 
+Read https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins for other types of UBA plugins.
+
 # File Location
 
 All UBA menu plugins are placed in folder "plugins/menu/" inside UniqueBible home directory.
