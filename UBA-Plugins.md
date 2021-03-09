@@ -18,7 +18,11 @@ There are four types of UBA plugins:
 
 1) menu plugins - accessible through menu
 
+https://github.com/eliranwong/UniqueBible/wiki/UBA-Menu-Plugins
+
 2) context plugins - accessible through right-click context menu
+
+https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins
 
 3) startup plugins - run on UBA startup
 
