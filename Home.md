@@ -79,10 +79,10 @@ Optional Configuration
 ## Extensions
 
 * [Macros](https://github.com/eliranwong/UniqueBible/wiki/Macros)
-* [Menu plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Menu-Plugins)
-* [Context plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins)
-* [Startup plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Startup-Plugins)
-* [Shutdown plugin](https://github.com/eliranwong/UniqueBible/wiki/UBA-Shutdown-Plugins)
+* [Menu plugins](https://github.com/eliranwong/UniqueBible/wiki/UBA-Menu-Plugins)
+* [Context plugins](https://github.com/eliranwong/UniqueBible/wiki/UBA-Context-Plugins)
+* [Startup plugins](https://github.com/eliranwong/UniqueBible/wiki/UBA-Startup-Plugins)
+* [Shutdown plugins](https://github.com/eliranwong/UniqueBible/wiki/UBA-Shutdown-Plugins)
 
 ## Command line startup options
 
