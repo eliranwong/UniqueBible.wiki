@@ -2,6 +2,8 @@
 
 UBA shutdown plugins are plugins executed just before UBA is completely closed.
 
+Read https://github.com/eliranwong/UniqueBible/wiki/UBA-Plugins for other types of UBA plugins.
+
 # Automate Feature(s) before Shutdown
 
 You may automate a feature on exit with an UBA shutdown plugin.
