@@ -73,6 +73,8 @@ e.g.
 
 > CROSSREFERENCE:::John 3:16
 
+> COMMENTARY:::John 3:16
+
 # Reference on available commands
 
 https://github.com/eliranwong/UniqueBible/wiki/Command-line
