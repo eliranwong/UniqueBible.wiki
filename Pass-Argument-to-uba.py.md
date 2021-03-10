@@ -32,10 +32,18 @@ In the example above, standard parser will extract bible references John 3:16 an
 
 # Command Line Interface
 
+To enable cli feature, you need to enable command line interface by passing either "cli" or "gui" to "uba.py", i.e.
+
 > uba.py cli
 
 or
 
 > uba.py gui
 
-Read for more information at: https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface
+Read more information at: https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface
+
+# Run UBA as a telnet server
+
+> uba.py telnet-server
+
+Read more information at: https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI
