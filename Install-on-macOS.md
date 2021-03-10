@@ -18,7 +18,7 @@ macOS Sierra (version 10.12) or later
 
 There is a known issue of running python under macOS Big Sur + Xcode.
 
-We have a tested example on installation for you:
+We have a tested example on installing UBA on macOS Big Sur:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur
 
