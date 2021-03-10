@@ -88,8 +88,9 @@ Optional Configuration
 
 ## Command line startup options
 
-* [Remote CLI](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
 * [Terminal commands](https://github.com/eliranwong/UniqueBible/wiki/Pass-Argument-to-uba.py)
+* [Command Line Interface](https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface)
+* [Telnet Server](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
 
 ## Third-Party Resources
 
