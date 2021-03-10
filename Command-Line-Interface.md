@@ -2,6 +2,8 @@
 
 You can run UBA and read bible study materials with terminal / console.
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/cli_example.png">
+
 # Enable CLI feature
 
 To enable cli feature, you need to enable command line interface by passing either "cli" or "gui" to "uba.py", i.e.
