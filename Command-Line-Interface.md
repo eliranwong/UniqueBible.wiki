@@ -38,6 +38,10 @@ You can select "Command Line Interface" from right-click context menu to switch 
 
 # Switch from cli to gui
 
+Enter on terminal:
+
+> .gui
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/switch_from_cli_to_gui.png">
 
 # Available commands
