@@ -24,7 +24,7 @@ Run "uba.py gui" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface
 
 Run "uba.py" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface <b>WITHOUT</b> enabling CLI feature.  Unless you restart UBA, you <b>CANNOT</b> switch to <u>c</u>ommand <u>l</u>ine <u>i</u>nterface during running UBA.
 
-Run "uba.py" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface WITH <b>CLI</b> feature enabled.  You <b>CAN</b> switch between <u>g</u>raphical <u>u</u>ser <u>i</u>nterface and <u>c</u>ommand <u>l</u>ine <u>i</u>nterface at any time.
+Run "uba.py" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface <b>WITH</b> CLI feature enabled.  You <b>CAN</b> switch between <u>g</u>raphical <u>u</u>ser <u>i</u>nterface and <u>c</u>ommand <u>l</u>ine <u>i</u>nterface at any time.
 
 # Switch between gui & cli
 
