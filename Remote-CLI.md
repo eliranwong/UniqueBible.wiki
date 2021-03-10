@@ -8,7 +8,7 @@ Start up UBA as a Remote CLI telnet server by:
 
 `python uba.py telnet-server <port>`
 
-By default, it will use port 8888 as a telnet server.  If a port is provided, it will use that instead.  When UBA is started as a server, no GUI will be opened.  To stop the server, press Ctrl-C.
+By default, it uses port 8888 as a telnet server.  If a port is provided, it will use that instead.  When UBA is started as a server, no GUI will be opened.  To stop the server, press Ctrl-C.
 
 # Access UBA telnet server
 
