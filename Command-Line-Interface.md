@@ -20,11 +20,15 @@ OR
 
 # Difference between "uba.py cli" & "uba.py gui"
 
+Both enables cli features on UBA startup.
+
 Run "uba.py cli" to start UBA with <u>c</u>ommand <u>l</u>ine <u>i</u>nterface.
 
 Run "uba.py gui" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface.
 
 # Difference between "uba.py" & "uba.py gui"
+
+Both starts UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface, but only the latter has cli feature enabled.
 
 Run "uba.py" to start UBA with <u>g</u>raphical <u>u</u>ser <u>i</u>nterface <b>WITHOUT</b> enabling CLI feature.  Unless you restart UBA, you <b>CANNOT</b> switch to <u>c</u>ommand <u>l</u>ine <u>i</u>nterface during running UBA.
 
