@@ -4,6 +4,10 @@ You can run UBA and read bible study materials with terminal / console.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/cli_example.png">
 
+# Minimum UBA version
+
+22.55.
+
 # Enable CLI feature
 
 To enable cli feature, you need to pass either "cli" or "gui" as an argument to "uba.py", i.e.
