@@ -6,7 +6,7 @@ You can run UBA and read bible study materials with terminal / console.
 
 # Minimum UBA version
 
-22.55.
+22.55
 
 # Enable CLI feature
 
