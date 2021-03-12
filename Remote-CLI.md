@@ -30,3 +30,10 @@ ADVANCEDSEARCH:::KJV_WEB:::Book = 1 AND Scripture LIKE '%love%'
 WORDS:::Gen 1:1
 ```
 
+# In-app UBA command reference
+
+From version 22.64, UBA offers in-app reference on UBA commands:
+
+A window showing UBA commands is accessible through menu under "Information" or "About" section.
+
+On cli [<a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">local</a> or <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">telnet</a>], users can enter ".help" to view documentation on UBA commands.
