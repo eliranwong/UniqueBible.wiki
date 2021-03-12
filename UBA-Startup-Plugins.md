@@ -44,7 +44,7 @@ A startup plugin can place code(s) in config.actionsRightAfterLoadingHistoryReco
 
 e.g.
 
-`def runThisFunctionLater():`<br>
+`def runThisFunctionLater():`
 * `print("hello")`
 
 `config.actionsRightAfterLoadingHistoryRecords.append(runThisFunctionLater)`
