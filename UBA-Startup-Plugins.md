@@ -54,9 +54,13 @@ e.g.
 
 config.bibleWindowContentTransformers points to a list of functions, which are used to transform content to be displayed on Bible Window.
 
+e.g. https://github.com/eliranwong/UniqueBible/blob/master/plugins/startup/addHoverFeatureToBibleLinks.py
+
 # config.studyWindowContentTransformers
 
 config.studyWindowContentTransformers points to a list of functions, which are used to transform content to be displayed on Study Window.
+
+e.g. https://github.com/eliranwong/UniqueBible/blob/master/plugins/startup/addHoverFeatureToBibleLinks.py
 
 # An Example
 
@@ -68,11 +72,16 @@ A startup plugin could be as simple as below.
 
 # Example on adding a new command keyword
 
-> def newFunction():<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;print("do something")
+> import config
 
-> config.mainWindow.textCommandParser.interpreters["mynewcommand"] = (newFunction, "documentation")
+> def newFunction(command, source):<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;print(command)<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;return ("study", command, {})
 
-# Examples on Transforming Text
+> config.mainWindow.textCommandParser.interpreters["mynewkeyword"] = (newFunction, "documentation")
+
+With this example, when you enter in command field "mynewkeyword:::test", you will see "test" is displayed on study window.
+
+# More examples
 
 https://github.com/eliranwong/UniqueBible/tree/master/plugins/startup
