@@ -80,7 +80,7 @@ A startup plugin could be as simple as below.
 
 > config.mainWindow.textCommandParser.interpreters["mynewkeyword"] = (newFunction, "documentation")
 
-With this example, when you enter in command field "mynewkeyword:::test", you will see "test" is displayed on study window.
+With this example script placed in folder "plugins/startup/", when you enter in command field "mynewkeyword:::test", you will see "test" is displayed on study window.
 
 # More examples
 
