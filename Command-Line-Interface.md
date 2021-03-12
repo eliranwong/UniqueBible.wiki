@@ -91,13 +91,14 @@ e.g.
 
 # Reference on available commands
 
-https://github.com/eliranwong/UniqueBible/wiki/Command-line
-
-OR
-
-More details in:
-
 https://github.com/eliranwong/UniqueBible/blob/master/TextCommandParser.py
 
+# In-app UBA command reference
+
+From version 22.64, UBA offers in-app reference on UBA commands:
+
+A window showing UBA commands is accessible through menu under "Information" or "About" section.
+
+On cli [<a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">local</a> or <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">telnet</a>], users can enter ".help" to view documentation on UBA commands.
 
 
