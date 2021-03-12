@@ -66,6 +66,13 @@ A startup plugin could be as simple as below.
 
 > config.mainWindow.runTextCommand("SPEAK:::Hello!")
 
+# Example on adding a new command keyword
+
+> def newFunction():<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;print("do something")
+
+> config.mainWindow.textCommandParser.interpreters["mynewcommand"] = (newFunction, "documentation")
+
 # Examples on Transforming Text
 
 https://github.com/eliranwong/UniqueBible/tree/master/plugins/startup
