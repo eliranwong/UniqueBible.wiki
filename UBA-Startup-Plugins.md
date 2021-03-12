@@ -34,6 +34,23 @@ config.mainWindow points to the mainWindow of UBA. This gives you an access poin
 
 e.g. use config.mainWindow.runTextCommand() to run a UBA command.
 
+# config.actionsRightAfterLoadingHistoryRecords
+
+A container of functions to be run after UBA loaded history records on startup
+
+All startup plugins are loaded before UBA loads history records
+
+A startup plugin can place code(s) in config.actionsRightAfterLoadingHistoryRecords so that they are run after history records being loaded.
+
+e.g.
+
+'''def runThisFunctionLater():
+    print("hello")
+
+config.actionsRightAfterLoadingHistoryRecords.append(runThisFunctionLater)
+'''
+
+
 # config.bibleWindowContentTransformers
 
 config.bibleWindowContentTransformers points to a list of functions, which are used to transform content to be displayed on Bible Window.
