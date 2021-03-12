@@ -20,8 +20,8 @@ You can access it from any computer that is on the same network as the UBA serve
 
 The following commands are available on the client:
 ```
-help
-quit
+.help
+.quit
 BIBLE:::KJV:::John 3:16
 BIBLE:::KJV:::Jn 3:16; Rm 5:8; Deu 6:4
 PARALLEL:::NIV_KJV:::John 3:16
