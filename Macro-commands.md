@@ -6,7 +6,7 @@ Lines that start with # are comments.
 # This is a comment
 ```
 
-Goto to another part of the macro file
+Go to another part of the macro file.  Labels start with `:`
 
 ```
 :Label
