@@ -134,5 +134,8 @@ Pause the macro execution and wait for a key press
 . pause
 
 
+## Examples
+
+[Macro examples](https://github.com/eliranwong/UniqueBible/wiki/Macro-examples)
 
 
