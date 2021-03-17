@@ -1,6 +1,47 @@
-# Available macro dot commands
+## Keyword commands
 
-## Application Window
+Goto to another part of the macro file
+
+```
+:Label
+
+Goto Label
+```
+
+Lines that start with `config.` can access config values and also perform expressions
+
+```
+config.test = 0
+config.test = config.test + 1
+```
+
+If command
+
+```
+if config.test == 0
+. displayMessage equals 0
+elif config.test == 1
+. displayMessage equals 1
+else
+. displayMessage not 0 or 1
+fi
+```
+
+## UBA commands
+
+Any non-keyword command will be processed as a UBA command
+
+```
+MAIN:::KJV:::John 3:16
+COMPARE:::John 3:16
+PARALLEL:::NIV_CCB_CEB:::John 3:16
+```
+
+## Macro dot commands
+
+Macro dot commands execute methods in MainWindow.py
+
+### Application Window
 
 Full size
 
@@ -30,13 +71,13 @@ Move window
 
 . moveWindow x, y
 
-## Study Window 
+### Study Window 
 
 Set the size of the study window.  0 removes study window.  4 maximizes study window.
 
 . setParallelSize [0-4]
 
-## Instant Window
+### Instant Window
 
 Set the size of the instant window.  0 removes instant window.  3 maximizes instant window.
 
@@ -48,7 +89,7 @@ Enable/disable instant information
 
 . disableInstantInformation
 
-## Toolbars
+### Toolbars
 
 Show/hide main toolbar
 
@@ -74,19 +115,19 @@ Show/hide left side toolbar
 
 . hideRightToolBar
 
-## Font
+### Font
 
 Set the font size
 
 . setFontSize [1-100]
 
-## Bible view
+### Bible view
 
 Reloads the current record
 
 . reloadCurrentRecord
 
-## Misc
+### Misc
 
 Pause the macro execution and wait for a key press
 
