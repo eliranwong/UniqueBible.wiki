@@ -1,5 +1,11 @@
 ## Keyword commands
 
+Lines that start with # are comments.
+
+```
+# This is a comment
+```
+
 Goto to another part of the macro file
 
 ```
@@ -39,7 +45,7 @@ PARALLEL:::NIV_CCB_CEB:::John 3:16
 
 ## Macro dot commands
 
-Macro dot commands execute methods in MainWindow.py
+A line that starts with . executes the method in MainWindow.py.  Format is ". method_name param_1, param_2".
 
 ### Application Window
 
@@ -129,10 +135,9 @@ Reloads the current record
 
 ### Misc
 
-Pause the macro execution and wait for a key press
+Pause the macro execution and wait for either a space or `q` press.  If an integer is provided, will wait for X seconds, otherwise will wait for spacebar to be pressed.
 
-. pause
-
+. pause (secs)
 
 ## Examples
 
