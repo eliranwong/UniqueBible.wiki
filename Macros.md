@@ -39,4 +39,9 @@ BIBLE:::MPB:::John 1:1, Acts 1:1, Rev 1:1
 
 ## Macro Commands
 
-[Available macro commands](https://github.com/eliranwong/UniqueBible/wiki/Macro-commands)
+[Macro commands](https://github.com/eliranwong/UniqueBible/wiki/Macro-commands)
+
+## Macro Examples
+
+[Macro examples](https://github.com/eliranwong/UniqueBible/wiki/Macro-examples)
+
