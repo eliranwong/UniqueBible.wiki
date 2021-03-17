@@ -47,6 +47,10 @@ PARALLEL:::NIV_CCB_CEB:::John 3:16
 
 A line that starts with . executes the method in MainWindow.py.  Format is ". method_name param_1, param_2".
 
+### Output
+
+. displayMessage Hello, Hola
+
 ### Application Window
 
 Full size
