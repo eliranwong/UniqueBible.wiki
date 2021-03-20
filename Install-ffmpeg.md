@@ -11,16 +11,16 @@ There are different ways to install 'ffmpeg'.  Read for details at: https://www.
 We briefly describe some examples below.
 
     [on Linux]<br>
-    - Run in terminal:<br>
-    > sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl<br>
-    > sudo apt install ffmpeg<br>
+    - Run in terminal:
+    > sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
+    > sudo apt install ffmpeg
 
-    [on Windows]<br>
-    - Install "chocolatey" first. read https://chocolatey.org/install<br>
-    - open Windows PowerShell (Admin), and run:<br>
-    > choco install ffmpeg<br>
+    [on Windows]
+    - Install "chocolatey" first. read https://chocolatey.org/install
+    - open Windows PowerShell (Admin), and run:
+    > choco install ffmpeg
 
-    [on macOS]<br>
-    - Install "homebrew" first. read https://brew.sh/<br>
-    - Run in terminal:<br>
-    > brew install ffmpeg<br>
+    [on macOS]
+    - Install "homebrew" first. read https://brew.sh/
+    - Run in terminal:
+    > brew install ffmpeg
