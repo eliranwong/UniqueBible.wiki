@@ -40,10 +40,16 @@ You can open UBA built-in YouTube Downloader from:
 
 To <b>DOWNLOAD</b> an audio / video file for offline use:
 1) Search with built-in YouTube browser for a video you want
-2) OPEN an item from search results (You cannot download item from search page)
+2) OPEN a single item from search results (<b>You CANNOT download an item from search result page</b>)
 3) Use buttons "mp3 / mp4 / video / +" or right-click context menu items to perform a download
 - If you use right-click context menu for download, make sure right-click is triggered on area <b>OUTSIDE</b> the video<br>
 - Select "Download Options" or "Convert to mp3" or "Convert to mp4"
+
+# Download Options
+
+If you click the "+" button, you can see available download options from a popup window.  Select one and click the "Download" button to start a download.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/youtube_dl_options.png">
 
 # Command Line
 
