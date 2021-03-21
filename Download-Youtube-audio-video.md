@@ -1,6 +1,6 @@
 # Download YouTube Audio / Video Files
 
-UniqueBible.app has a built-in browser, which integrates "youtube-dl" and "ffmpeg" to allow users:
+UniqueBible.app has a built-in browser, which integrates "<a href='https://youtube-dl.org/'>youtube-dl</a>" and "<a href='https://www.ffmpeg.org/'>ffmpeg</a>" to allow users:
 * to download YouTube video files
 * to convert downloaded YouTube video into mp3 or mp4 formats.
 
