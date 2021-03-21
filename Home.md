@@ -14,7 +14,7 @@ For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.unique
 
 <a href="https://github.com/eliranwong/UniqueBible/wiki/Translators">Program Interface Translators</a>
 
-# Latest Version - Version 22.46
+# UniqueBible.app
 
 <img width="750" src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot.png">
 
