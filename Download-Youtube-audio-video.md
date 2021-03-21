@@ -14,7 +14,7 @@ From version 22.94, UBA automatically set up 'youtube-dl' for users, but users s
 
 If you do not have 'ffmpeg' installed, you can still download YouTube videos but you cannot convert them to mp3 audio files.
 
-You may read instructions on installing 'ffmpeg' at: https://github.com/eliranwong/UniqueBible/wiki/Install-ffmpeg
+You may read instructions about installing 'ffmpeg' at: https://github.com/eliranwong/UniqueBible/wiki/Install-ffmpeg
 
 # Built-in YouTube Browser
 
@@ -39,11 +39,11 @@ You can open UBA built-in YouTube Downloader from:
 # How to Download?
 
 To <b>DOWNLOAD</b> an audio / video file for offline use:
-* Search with built-in YouTube browser for a video you want
-* OPEN an item from search results (You cannot download item from search page)
-* Use buttons "mp3 / mp4 / video / +" or right-click context menu items to perform a download
-* If you use right-click context menu for download, make sure right-click is triggered on area <b>OUTSIDE</b> the video
-* Select "Download Options" or "Convert to mp3" or "Convert to mp4"
+1) Search with built-in YouTube browser for a video you want
+2) OPEN an item from search results (You cannot download item from search page)
+3) Use buttons "mp3 / mp4 / video / +" or right-click context menu items to perform a download
+- If you use right-click context menu for download, make sure right-click is triggered on area <b>OUTSIDE</b> the video<br>
+- Select "Download Options" or "Convert to mp3" or "Convert to mp4"
 
 # Command Line
 
