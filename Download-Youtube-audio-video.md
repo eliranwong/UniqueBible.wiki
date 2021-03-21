@@ -6,7 +6,51 @@ UniqueBible.app supports use of "youtube-dl" to allow users:
 
 This feature is created for downloading sermons, worship songs, traning classes, etc.
 
-# Setup
+# Requirement
+
+To use this UBA feature, you need two utilities 'youtube-dl' and 'ffmpeg'.
+
+From version 22.94, UBA automatically set up 'youtube-dl' for users, but users still need to install 'ffmpeg' themselves.
+
+Read instructions on installing 'ffmpeg' at: https://github.com/eliranwong/UniqueBible/wiki/Install-ffmpeg
+
+# Built-in YouTube Browser
+
+We build a YouTube browser to allow users:
+* to browser YouTube content
+* to search for a video
+* to use right-click context menu to navigate backward or forward
+* to use right-click context menu to download audio / video directly
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
+
+To <b>DOWNLOAD</b> an audio / video file for offline use:
+* Select from menu "Multimedia > Download YouTube Audio / Video"
+* From the opened built-in YouTube browser, search for a video you want
+* Right-click on arean <b>OUTSIDE</b> the video
+* Select "Download Audio in mp3 Format" or "Download Video in mp4 Format"
+
+# Command Line
+
+* To use command keyword in UniqueBible.app "mp3:::[a_youtube_link]", enter in command line field, e.g.
+    > mp3:::https://www.youtube.com/watch?v=CDdvReNKKuk
+
+* To use command keyword in UniqueBible.app "mp4:::[a_youtube_link]", enter in command line field, e.g.
+    > mp4:::https://www.youtube.com/watch?v=CDdvReNKKuk
+
+# GUI Dialog Box
+
+* Select from menu "Resources > YouTube -> mp3" or "Resources > YouTube -> mp4"
+* Enter a link, e.g. https://www.youtube.com/watch?v=CDdvReNKKuk
+* Select "OK"
+
+# Storage
+
+All mp4 video files converted are stored in "video" folder inside "UniqueBible.app" application folder.
+
+All mp3 audio files converted are stored in "music" folder inside "UniqueBible.app" application folder.
+
+# Manual Setup of 'youtube-dl'
 
 * Users need to install youtube-dl and ffmpeg before they can run this feature.
 * Below are the methods we tested to download youtube-dl and ffmpeg:
@@ -46,40 +90,4 @@ If you used "brew" to install "youtube-dl", run the following line to do the upd
 > brew upgrade youtube-dl
 
 Read http://ytdl-org.github.io/youtube-dl/download.html for details on downloading and updating youtube-dl
-
-# Built-in YouTube Browser
-
-We build a YouTube browser to allow users:
-* to browser YouTube content
-* to search for a video
-* to use right-click context menu to navigate backward or forward
-* to use right-click context menu to download audio / video directly
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
-
-To <b>DOWNLOAD</b> an audio / video file for offline use:
-* Select from menu "Multimedia > Download YouTube Audio / Video"
-* From the opened built-in YouTube browser, search for a video you want
-* Right-click on arean <b>OUTSIDE</b> the video
-* Select "Download Audio in mp3 Format" or "Download Video in mp4 Format"
-
-# Command Line
-
-* To use command keyword in UniqueBible.app "mp3:::[a_youtube_link]", enter in command line field, e.g.
-    > mp3:::https://www.youtube.com/watch?v=CDdvReNKKuk
-
-* To use command keyword in UniqueBible.app "mp4:::[a_youtube_link]", enter in command line field, e.g.
-    > mp4:::https://www.youtube.com/watch?v=CDdvReNKKuk
-
-# GUI Dialog Box
-
-* Select from menu "Resources > YouTube -> mp3" or "Resources > YouTube -> mp4"
-* Enter a link, e.g. https://www.youtube.com/watch?v=CDdvReNKKuk
-* Select "OK"
-
-# Storage
-
-All mp4 video files converted are stored in "video" folder inside "UniqueBible.app" application folder.
-
-All mp3 audio files converted are stored in "music" folder inside "UniqueBible.app" application folder.
 
