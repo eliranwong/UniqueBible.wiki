@@ -1,10 +1,10 @@
 # Download YouTube Audio / Video Files
 
-UniqueBible.app supports use of "youtube-dl" to allow users:
-* to download YouTube video files into mp4 format
-* to download YouTube video files and convert them into a mp3 audio files
+UniqueBible.app has a built-in browser, which integrates "youtube-dl" and "ffmpeg" to allow users:
+* to download YouTube video files
+* to convert downloaded YouTube video into mp3 or mp4 formats.
 
-This feature is created for downloading sermons, worship songs, traning classes, etc.
+This feature is created for downloading sermons, worship songs, training classes, etc.
 
 # Requirement
 
@@ -12,23 +12,38 @@ To use this UBA feature, you need two utilities 'youtube-dl' and 'ffmpeg'.
 
 From version 22.94, UBA automatically set up 'youtube-dl' for users, but users still need to install 'ffmpeg' themselves.
 
-Read instructions on installing 'ffmpeg' at: https://github.com/eliranwong/UniqueBible/wiki/Install-ffmpeg
+If you do not have 'ffmpeg' installed, you can still download YouTube videos but you cannot convert them to mp3 audio files.
+
+You may read instructions on installing 'ffmpeg' at: https://github.com/eliranwong/UniqueBible/wiki/Install-ffmpeg
 
 # Built-in YouTube Browser
 
-UBA YouTube browser allows users:
-* to browser YouTube content
-* to search for a video
+UBA mini browser allows users:
+* to browser YouTube website
+* to search for a video in YouTube
 * to navigate backward or forward
 * to download audio / video directly
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
+# Where is YouTube Downloader?
+
+You can open UBA built-in YouTube Downloader from:
+
+1) Toolbar > YouTube button
+2) Right-click context menu > plugins > YouTube Downloader
+3) Master Control > Miscellaneous tab > Utilities > YouTube Downloader
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_open_youtube_downloader.png">
+
+# How to Download?
+
 To <b>DOWNLOAD</b> an audio / video file for offline use:
 * Search with built-in YouTube browser for a video you want
-* Use buttons, right next to address bars, or right-click context menu items to download
+* OPEN an item from search results (You cannot download item from search page)
+* Use buttons "mp3 / mp4 / video / +" or right-click context menu items to perform a download
 * If you use right-click context menu for download, make sure right-click is triggered on area <b>OUTSIDE</b> the video
-* Select "Download Audio in mp3 Format" or "Download Video in mp4 Format"
+* Select "Download Options" or "Convert to mp3" or "Convert to mp4"
 
 # Command Line
 
@@ -37,12 +52,6 @@ To <b>DOWNLOAD</b> an audio / video file for offline use:
 
 * To use command keyword in UniqueBible.app "mp4:::[a_youtube_link]", enter in command line field, e.g.
     > mp4:::https://www.youtube.com/watch?v=CDdvReNKKuk
-
-# GUI Dialog Box
-
-* Select from menu "Resources > YouTube -> mp3" or "Resources > YouTube -> mp4"
-* Enter a link, e.g. https://www.youtube.com/watch?v=CDdvReNKKuk
-* Select "OK"
 
 # Storage
 
