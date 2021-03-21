@@ -6,6 +6,8 @@ Light
 
 Dark
 
+<img width="750" src="https://i.imgur.com/011fFRl.png">
+
 ## More
 
 <img width="750" src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot.png">
