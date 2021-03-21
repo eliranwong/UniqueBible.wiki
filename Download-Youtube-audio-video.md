@@ -16,18 +16,18 @@ Read instructions on installing 'ffmpeg' at: https://github.com/eliranwong/Uniqu
 
 # Built-in YouTube Browser
 
-We build a YouTube browser to allow users:
+UBA YouTube browser allows users:
 * to browser YouTube content
 * to search for a video
-* to use right-click context menu to navigate backward or forward
-* to use right-click context menu to download audio / video directly
+* to navigate backward or forward
+* to download audio / video directly
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_download_youtube_files.png">
 
 To <b>DOWNLOAD</b> an audio / video file for offline use:
-* Select from menu "Multimedia > Download YouTube Audio / Video"
-* From the opened built-in YouTube browser, search for a video you want
-* Right-click on arean <b>OUTSIDE</b> the video
+* Search with built-in YouTube browser for a video you want
+* Use buttons, right next to address bars, or right-click context menu items to download
+* If you use right-click context menu for download, make sure right-click is triggered on area <b>OUTSIDE</b> the video
 * Select "Download Audio in mp3 Format" or "Download Video in mp4 Format"
 
 # Command Line
