@@ -1,0 +1,1 @@
+In the Bible Simple Style view, 
