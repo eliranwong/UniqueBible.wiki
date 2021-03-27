@@ -112,6 +112,7 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, and
 * [Bible Database](https://github.com/eliranwong/UniqueBible/wiki/Bible-Database)
 * [Lexicon Database](https://github.com/eliranwong/UniqueBible/wiki/Lexicon-Database)
 * [Reference Book Module](https://github.com/eliranwong/UniqueBible/wiki/Reference-Book-Module)
+* [Sub-chapter Title Headings](https://github.com/eliranwong/UniqueBible/wiki/Subchapter-Title-Headings)
 
 # Mobile Versions: Android / iOS
 
