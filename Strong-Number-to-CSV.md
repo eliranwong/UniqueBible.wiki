@@ -10,6 +10,8 @@ Special thanks to Tim Morton, the developer of Bible Analyzer.
 
 He wrote the original python script "Strongs2csv" and shared at https://github.com/tsmorton60/Strongs2csv .
 
+This UBA plugin is completely based on his shared work above, with only minor modification about file path.
+
 # How to use?
 
 1) Select a Strong number
