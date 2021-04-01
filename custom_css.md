@@ -32,6 +32,12 @@ To overwrite text selection colour of the theme you already selected, save the f
 >     background: #2516ad;<br>
 > }
 
+# A Practical Example on Font Management
+
+With custom css, you can add or display content with particular fonts.
+
+You may read this example: https://github.com/eliranwong/UniqueBible/issues/321#issuecomment-811599648
+
 # References
 
 You may check our default.css or dark.css for assigned items.
