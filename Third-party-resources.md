@@ -29,6 +29,8 @@ The built-in converter supports import of the following third-party modules:<br>
 
 * MyBible Dictionary Modules (<a href="https://www.ph4.org/b4_my.php?k=dictionary&q=mybible">https://www.ph4.org/b4_my.php?k=dictionary&q=mybible</a>)
 
+* ZefaniaXML Bibles: https://www.ph4.org/b4_mobi.php?q=zefania
+
 * More MySword / e-Sword modules are available at: <a href="http://www.biblesupport.com">http://www.biblesupport.com</a>
 
 Users need to download 3rd party modules separately.<br><br>
