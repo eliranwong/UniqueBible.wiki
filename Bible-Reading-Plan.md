@@ -22,12 +22,12 @@ Each portion is "checkable" to work with "Save Reading Progress" feature describ
 
 There are 4 action buttons on this window:
 
-- "Open in Tabs" - This opens the passages in the selected with Bible Window tabs in UBA.
+- <b>"Open in Tabs"</b> - This opens the passages in the selected with Bible Window tabs in UBA.
 
-- "Hide Checked Items" - Both checked and unchecked items are displayed by default.  The "Hide Checked Items" offers an options to hide those are checked, i.e. those portions being read.
+- <b>"Hide Checked Items"</b> - Both checked and unchecked items are displayed by default.  The "Hide Checked Items" offers an options to hide those are checked, i.e. those portions being read.
 
-- "Reset All Items" - This simply uncheck all available checkboxes.  It is designed to reset all items so users can begin another cycle of reading.
+- <b>"Reset All Items"</b> - This simply uncheck all available checkboxes.  It is designed to reset all items so users can begin another cycle of reading.
 
-- "Save Reading Progress" - This is designed to help users to track their progress.  After reading each portion, user click its corresponding checkbox to have it checked.  The "Save Reading Progress" keeps a copy of checked items so they are displayed next time when the window is opened again.  Records are saved locally in "plugins/menu/Bible Reading Plan.txt inside UBA home directory.  [Remarks: Checking the items and closing the window without saving doesn't keep any new changes.]
+- <b>"Save Reading Progress"</b> - This is designed to help users to track their progress.  After reading each portion, user click its corresponding checkbox to have it checked.  The "Save Reading Progress" keeps a copy of checked items so they are displayed next time when the window is opened again.  Records are saved locally in "plugins/menu/Bible Reading Plan.txt" inside UBA home directory.  [Remarks: Checking the items and closing the window without saving doesn't keep any new changes.]
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/bible_reading_plan.png">
