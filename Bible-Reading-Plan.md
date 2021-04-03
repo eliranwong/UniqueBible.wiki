@@ -22,7 +22,7 @@ Each portion is "checkable" to work with "Save Reading Progress" feature describ
 
 There are 4 action buttons on this window:
 
-- <b>"Open in Tabs"</b> - This opens the passages in the selected with Bible Window tabs in UBA.
+- <b>"Open in Tabs"</b> - This opens the selected passages with UBA Bible Window tabs.  Each passage is opened in a single tab.  Therefore, for example, if there are four passages in the selected collection, they are separately opened into four tabs.
 
 - <b>"Hide Checked Items"</b> - Both checked and unchecked items are displayed by default.  The "Hide Checked Items" offers an options to hide those are checked, i.e. those portions being read.
 
