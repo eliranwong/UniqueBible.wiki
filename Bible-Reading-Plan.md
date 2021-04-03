@@ -38,4 +38,6 @@ There are 4 action buttons on this window:
 
     - "plugins/menu/聖經閱讀計劃.py" <- Traditional Chinese
 
+[Remarks: As these are plugin files, non-Chinese users can safely remove these two files from folder "plugins/menu/".]
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/bible_reading_plan_Chinese.png">
