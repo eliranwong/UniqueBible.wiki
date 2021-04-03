@@ -31,3 +31,11 @@ There are 4 action buttons on this window:
 - <b>"Save Reading Progress"</b> - This is designed to help users to track their progress.  After reading each portion, user click its corresponding checkbox to have it checked.  The "Save Reading Progress" keeps a copy of checked items so they are displayed next time when the window is opened again.  Records are saved locally in "plugins/menu/Bible Reading Plan.txt" inside UBA home directory.  [Remarks: Checking the items and closing the window without saving doesn't keep any new changes.]
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/bible_reading_plan.png">
+
+# Two Chinese Versions
+
+    - "plugins/menu/圣经阅读计划.py" <- Simplified Chinese
+
+    - "plugins/menu/聖經閱讀計劃.py" <- Traditional Chinese
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/bible_reading_plan_Chinese.png">
