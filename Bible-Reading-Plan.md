@@ -10,7 +10,7 @@ You can open the "Bible Reading Plan" window from menu "Plugins > Bible Reading 
 
 # 365 Reading Portions
 
-The reading plan is provided by https://www.biblica.com/resources/reading-plans/.
+The reading plan is provided by https://www.biblica.com/resources/reading-plans/ online.
 
 It is designed for a whole year reading with each portion is read each day.
 
