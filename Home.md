@@ -92,9 +92,15 @@ Optional Configuration
 * [Command Line Interface](https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface)
 * [Telnet Server](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
 
+## UBA Modules
+
+* [UBA Bibles](https://github.com/otseng/UniqueBible_Bibles)
+* [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
+* [UBA Books](https://github.com/darrelwright/UniqueBible_Books)
+
 ## Third-Party Resources
 
-UBA can import modules from other formats such as e-Sword, MySword, MyBible, and Zefania.
+UBA can import modules from other formats such as e-Sword, MySword, MyBible, OSIS, and Zefania.
 
 * [Download 3rd party modules](https://github.com/eliranwong/UniqueBible/wiki/Download-3rd-party-modules)
 * [Third party resources](https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources)
