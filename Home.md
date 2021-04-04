@@ -94,9 +94,17 @@ Optional Configuration
 
 ## UBA Modules
 
+Additional modules are available for download:
+
 * [UBA Bibles](https://github.com/otseng/UniqueBible_Bibles)
 * [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
 * [UBA Books](https://github.com/darrelwright/UniqueBible_Books)
+
+Unzip the file and place in the appropriate directory:
+
+* .bible files go into marvelData/bibles
+* .commentary files go into marvelData/commentaries
+* .book files to into marvelData/books
 
 ## Third-Party Resources
 
