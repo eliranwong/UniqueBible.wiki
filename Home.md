@@ -99,6 +99,7 @@ Additional modules are available for download:
 * [UBA Bibles](https://github.com/otseng/UniqueBible_Bibles)
 * [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
 * [UBA Books](https://github.com/darrelwright/UniqueBible_Books)
+* [UBA Maps-Charts](https://github.com/darrelwright/UniqueBible_Maps-Charts)
 
 Unzip the file and place in the appropriate directory:
 
