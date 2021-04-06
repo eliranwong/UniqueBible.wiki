@@ -16,7 +16,7 @@ This feature is also available as a context plugin, which works on selected text
 
 1) Select a bible verse reference
 
-[Remarks: Use standard parsing if you want to parse mixed text.  Read: https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing#remarks]
+[Remarks: Use standard parsing if you want to parse mixed text.  Read: <a href="https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing#remarks">https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing#remarks</a>]
 
 2) Right-click
 
