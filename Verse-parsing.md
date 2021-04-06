@@ -28,12 +28,12 @@ Does not support verses located anywhere in the string.
 
 # Remarks:
 
-"Run as Command" feature available via right-click context menu does NOT work with Fast verse parsing in case users select mixed text.  In such cases, this feature works only with standard verse parsing.
-
-In addition, standard verse parsing is preferable to work with the following context menu features, as fast verse parsing does not parse mixed text.
+Standard verse parsing is preferable to work with the following context menu features, as fast verse parsing does not parse mixed text.
 
   - Open with
 
   - Plugins > Interlinear Data
+
+  - Plugins > Run as Command
 
 Standard verse parsing works perfectly with the features above.  If users want to use fast verse parsing with these features, text selection have to be very precise including bible verse reference only without mixed text.
