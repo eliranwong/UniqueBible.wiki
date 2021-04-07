@@ -30,7 +30,11 @@ Does not support verses located anywhere in the string.
 
 Standard verse parsing is preferable to work with the following context menu features, as fast verse parsing does not parse mixed text.
 
-  - Open with
+  - Open Verses with
+
+  - Compare Verses with
+
+  - Parallel Verses with
 
   - Plugins > Interlinear Data
 
