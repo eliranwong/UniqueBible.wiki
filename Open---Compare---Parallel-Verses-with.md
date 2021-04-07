@@ -6,6 +6,8 @@ These open / compare / parallel selected verse reference(s) with selected bible 
 
 When compare / parallel is triggered, selected bible version is compared or listed in parallel with the currently opened bible version.
 
+When there is no bible verse reference in the selected text, the currently opened bible version is changed to the selected version.
+
 # How?
 
 1) Users select a verse reference or multiple references
@@ -19,6 +21,8 @@ When compare / parallel is triggered, selected bible version is compared or list
 To work with these features better, standard verse parsing is recommended instead of fast verse parsing.  Read more information about it at: https://github.com/eliranwong/UniqueBible/wiki/Verse-parsing#remarks
 
 The following example only works with standard verse parsing.
+
+If you use fast verse parsing, you need to select precisely a verse reference.  Multiple references in many cases do not work with fast verse parsing, as there are often mixed text between references.  When fast verse parsing finds no reference it searches the selected text, rather then opening the selected bible version.
 
 # An example
 
