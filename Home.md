@@ -107,6 +107,8 @@ Unzip the file and place in the appropriate directory:
 * .commentary files go into marvelData/commentaries
 * .book files to into marvelData/books
 
+You can also install directly via the menu by [configuring a Gihub access token](https://github.com/eliranwong/UniqueBible/wiki/Github-access-token)
+
 ## Third-Party Resources
 
 UBA can import modules from other formats such as e-Sword, MySword, MyBible, OSIS, and Zefania.
