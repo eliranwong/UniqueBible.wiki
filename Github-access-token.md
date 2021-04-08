@@ -10,4 +10,6 @@ Click generate token.
 
 Copy the token value into githubAccessToken in config.py
 
-When you start UBA, you'll see "Gihub Bibles/Commentaries/Books" in menu under add resources.
+When you start UBA, you'll see "Github Bibles/Commentaries/Books" in menu under add resources.
+
+![](https://i.imgur.com/78J8DYI.png)
