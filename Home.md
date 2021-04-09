@@ -94,20 +94,14 @@ Optional Configuration
 
 ## UBA Modules
 
-Additional modules are available for download:
+Additional modules are available for download from user Github repos: 
 
 * [UBA Bibles](https://github.com/otseng/UniqueBible_Bibles)
 * [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
 * [UBA Books](https://github.com/darrelwright/UniqueBible_Books)
 * [UBA Maps-Charts](https://github.com/darrelwright/UniqueBible_Maps-Charts)
 
-Unzip the file and place in the appropriate directory:
-
-* .bible files go into marvelData/bibles
-* .commentary files go into marvelData/commentaries
-* .book files to into marvelData/books
-
-You can also install directly via the menu by [configuring a Gihub access token](https://github.com/eliranwong/UniqueBible/wiki/Github-access-token)
+These are install directly via the menu.
 
 ## Third-Party Resources
 
