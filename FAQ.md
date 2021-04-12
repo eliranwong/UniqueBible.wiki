@@ -6,6 +6,10 @@ See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Res
 
 See [Using custom fonts with Bibles](https://github.com/eliranwong/UniqueBible/wiki/Using-custom-fonts-with-Bibles).
 
+## Does UBA run in anaconda?
+
+UBA is developed and tested with regular python, so we do not support issues related to anaconda.
+
 ## How can I report a bug/issue in the UniqueBibleApp?
 
 Submit a [issue ticket](https://github.com/eliranwong/UniqueBible/issues).  Please also provide [debugging info](https://github.com/eliranwong/UniqueBible/wiki/Printing-debug-info) in your bug report.
