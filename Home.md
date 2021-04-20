@@ -103,7 +103,7 @@ Additional modules are available for download from user Github repos:
 * [UBA PDF](https://github.com/otseng/UniqueBible_PDF)
 * [UBA EPUB](https://github.com/otseng/UniqueBible_EPUB)
 
-These are install directly via the menu.
+These can be installed directly via the menu.
 
 ## Third-Party Resources
 
