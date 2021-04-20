@@ -100,6 +100,8 @@ Additional modules are available for download from user Github repos:
 * [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
 * [UBA Books](https://github.com/darrelwright/UniqueBible_Books)
 * [UBA Maps-Charts](https://github.com/darrelwright/UniqueBible_Maps-Charts)
+* [UBA PDF](https://github.com/otseng/UniqueBible_PDF)
+* [UBA EPUB](https://github.com/otseng/UniqueBible_EPUB)
 
 These are install directly via the menu.
 
