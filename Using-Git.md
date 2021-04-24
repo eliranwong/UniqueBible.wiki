@@ -34,7 +34,13 @@ python3 uba.py
 
 # Updating to the latest code
 
-Run `git pull`
+`git pull`
+
+If you have changed a file, git pull won't work until you decide what to do with your changes.  
+
+If you need to keep your changes, you can stash your changes by running `git stash`.  Then run `git pull` again.  Then run `git stash pop` to bring back your changes.
+
+If you don't need to keep your changes, run `git reset --hard`.  Then run `git pull`.
 
 # Reverting to a previous version
  
@@ -42,34 +48,34 @@ Sometimes, the latest code has a bug in it and it would not start the app.  Then
 
 1. Find the version you want to revert back to
 
-Run `git log` to look at code history.  Copy the commit id you revert back to.
+Run `git log` to look at code history.  Copy the commit id you want to revert back to.
 
 Example:
 
-`
+```
 UniqueBible (master) $ git log
 
 commit ae2fc86ccc3abc198cb090758e75d2bfc3275100
-Author: Tseng, Oliver <otseng@yahoo.com>
+Author: Tseng, Oliver
 Date:   Sat Apr 24 11:00:30 2021 -0400
 
-    Add open in study window option to verse click
+Add open in study window option to verse click
 
 commit 9e297c0fdef1daeb955d480c756b95fa5e66e749
-Author: Eliran Wong <hkwebtech@gmail.com>
+Author: Eliran Wong
 Date:   Fri Apr 23 18:13:34 2021 +0100
 
-    ver 23.91; Fixed tagging multiple Strong's numbers in simple reading mode.
+ver 23.91; Fixed tagging multiple Strong's numbers in simple reading mode.
 
 commit 845e13b983aa5edb3067284fd1550742a31f774f
 Merge: 9415166 02d8fb9
-Author: Eliran Wong <hkwebtech@gmail.com>
+Author: Eliran Wong
 Date:   Fri Apr 23 18:02:45 2021 +0100
 
-    Merge pull request #391 from otseng/master
+Merge pull request #391 from otseng/master
 
-    Fix second Strongs
-`
+Fix second Strongs
+```
 
 Copy `845e13b983aa5edb3067284fd1550742a31f774f` to go back to the point where "Fix second Strongs" was made.
 
