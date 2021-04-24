@@ -14,7 +14,7 @@ If using SSH keys:
 
 `git clone git@github.com:eliranwong/UniqueBible.git`
 
-# Setting up UBA
+# Setting up UBA [optional - automatic setup is available via running uba.py]
 
 ```
 cd UniqueBible
@@ -27,7 +27,6 @@ pip3 install -r requirements.txt
 
 ```
 cd UniqueBible
-source venv/bin/activate
 python3 uba.py
 ```
 
