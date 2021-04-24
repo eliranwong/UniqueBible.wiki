@@ -21,7 +21,6 @@ cd UniqueBible
 python3 -m venv venv
 source venv/bin/activate
 pip3 install -r requirements.txt
-python3 uba.py
 ```
 
 # Running UBA
@@ -44,7 +43,7 @@ If you don't need to keep your changes, run `git reset --hard`.  Then run `git p
 
 # Reverting to a previous version
  
-Sometimes, the latest code has a bug in it and it would not start the app.  Then you can go back to a previous version of the code.  
+Sometimes, the latest code has a bug in it and it will not start the app.  Then you can go back to a previous version of the code.  
 
 1. Find the version you want to revert back to
 
