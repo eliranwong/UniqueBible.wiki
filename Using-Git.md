@@ -14,15 +14,6 @@ If using SSH keys:
 
 `git clone git@github.com:eliranwong/UniqueBible.git`
 
-# Setting up UBA [optional - automatic setup is available via running uba.py]
-
-```
-cd UniqueBible
-python3 -m venv venv
-source venv/bin/activate
-pip3 install -r requirements.txt
-```
-
 # Running UBA
 
 ```
@@ -39,6 +30,10 @@ If you have changed a file, git pull won't work until you decide what to do with
 If you need to keep your changes, you can stash your changes by running `git stash`.  Then run `git pull` again.  Then run `git stash pop` to bring back your changes.
 
 If you don't need to keep your changes, run `git reset --hard`.  Then run `git pull`.
+
+# Set "git pull" as default update option
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/git_pull.png">
 
 # Reverting to a previous version
  
