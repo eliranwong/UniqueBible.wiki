@@ -33,6 +33,12 @@ If you don't need to keep your changes, run `git reset --hard`.  Then run `git p
 
 # Set "git pull" as default update option
 
+1) Select "Config Flags" via menu to open "Config Flags" Window
+
+2) Enter "git pull" in search field
+
+3) Check the option "updateWithGitPull"
+
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/git_pull.png">
 
 # Reverting to a previous version
