@@ -44,6 +44,6 @@ There are more than we can list here, below is just a few selective examples:
 
 2) Right-click and select "plugins > Save PDF Page History"
 
-3) You can later ooen the same PDF and same page from history record.
+3) You can later open the same PDF and same page from history record.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/pdf_save_page_history.png">
