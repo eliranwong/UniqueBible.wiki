@@ -62,6 +62,10 @@ https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-macOS
 
+# Old macOS
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Old-macOS
+
 # Linux:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
