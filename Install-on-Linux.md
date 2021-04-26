@@ -94,8 +94,24 @@ You may read more about WSL2 setup at:
 
 https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
+# Trouble-shooting installation on Ubuntu
+
+If you encountered running UBA with the following message:
+
+'''
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, wayland-egl, wayland, wayland-xcomposite-egl, wayland-xcomposite-glx, webgl, xcb.
+'''
+
+Run the following line to install a Qt platform plugin:
+
+> sudo apt install qt5dxcb-plugin
+
 # Extra information on Chrome OS
 
 You may find extra information from our instructions on installing UBA on Chrome OS:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
+
+
