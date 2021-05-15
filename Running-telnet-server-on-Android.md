@@ -64,6 +64,10 @@ e.g. documentation of available commands
 
 > .help
 
+# Adding more resources
+
+You can expand the library by adding resources to the folder "UniqueBible/marvelData"
+
 # More about UBA telnet-server
 
 https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI
