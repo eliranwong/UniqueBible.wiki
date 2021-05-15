@@ -28,7 +28,7 @@ With Termux, you can simply run UBA telnet-server on Android devices.  You may r
 
 > git clone https://github.com/eliranwong/UniqueBible
 
-# Setup UBA telnet-server
+# Startup
 
 Open Termux app and run:
 
