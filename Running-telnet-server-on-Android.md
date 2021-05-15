@@ -60,6 +60,12 @@ e.g. Open commentary
 
 > commentary:::John 3
 
+e.g. search bible with regular expression
+
+> regexsearch:::Jesus.*?love
+
+https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_search.png
+
 e.g. documentation of available commands
 
 > .help
