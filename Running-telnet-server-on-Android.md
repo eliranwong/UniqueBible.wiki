@@ -44,9 +44,9 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 You can use the following command to connect UBA telnet-server on the same device.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
-
 > telnet localhost 8888
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
 
 # Run a command
 
