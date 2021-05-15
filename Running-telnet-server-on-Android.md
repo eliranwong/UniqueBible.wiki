@@ -40,6 +40,10 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 (Note: use "& disown" above, to enable you to connect to the server on the same Termux session.  Read more below.)
 
+You should see:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_setup.png">
+
 # Connect UBA
 
 You can use the following command to connect UBA telnet-server on the same device.
@@ -47,6 +51,14 @@ You can use the following command to connect UBA telnet-server on the same devic
 > telnet localhost 8888
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
+
+# Automation & Shortcut
+
+You may place the following two lines in file '/data/data/com.termux/files/home/.bashrc':
+
+> python /data/data/com.termux/files/home/UniqueBible/uba.py telnet-server & disown
+
+> alias uba="telnet localhost 8888"
 
 # Run a command
 
