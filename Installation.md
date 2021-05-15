@@ -77,3 +77,8 @@ https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
 # Windows Subsystem for Linux (version 2):
 
 https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
+
+# Running telnet-server on Android device
+
+https://github.com/eliranwong/UniqueBible/wiki/Running-telnet-server-on-Android
+
