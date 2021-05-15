@@ -40,6 +40,8 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 (Note: use "& disown" above, to enable you to connect to the server on the same Termux session.  Read more below.)
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
+
 # Connect UBA
 
 You can use the following command to connect UBA telnet-server on the same device.
