@@ -84,6 +84,16 @@ e.g. documentation of available commands
 
 > .help
 
+# Update UBA
+
+Watch this project https://github.com/eliranwong/UniqueBible to get notification about update.
+
+Use "git pull" to update
+
+> cd UniqueBible
+
+> git pull
+
 # Adding more resources
 
 You can expand the library by adding resources to the folder "UniqueBible/marvelData"
