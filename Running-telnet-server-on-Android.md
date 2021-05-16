@@ -56,7 +56,11 @@ You can use the following command to connect UBA telnet-server on the same devic
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
 
-Alternatively, you can install an Android telnet program such as [Termius](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client&hl=en_US&gl=US)
+Instead of using command line telnet, you can install an Android telnet program such as [Termius](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client&hl=en_US&gl=US)
+
+You can also access it from another computer/device by running:
+
+`telnet <ip> <port>`
 
 # Automation & Shortcut
 
