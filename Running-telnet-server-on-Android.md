@@ -44,6 +44,10 @@ You should see:
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_setup.png">
 
+## Slow downloading
+
+When starting for the first time, you might see it stuck on installing pygithub.  It can take a long time for this to be installed.  You can stop this by pressing the "CTRL" button then hit letter "C".  Install the pygithub manually to see the  status of install with "pip install pygithub".  After pygithub is installed, start up UBA telnet-server with the above command.
+
 # Connect UBA
 
 You can use the following command to connect UBA telnet-server on the same device.
@@ -51,6 +55,8 @@ You can use the following command to connect UBA telnet-server on the same devic
 > telnet localhost 8888
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_startup_on_Android.png">
+
+Alternatively, you can install an Android telnet program such as [Termius](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client&hl=en_US&gl=US)
 
 # Automation & Shortcut
 
@@ -62,7 +68,7 @@ You may place the following two lines in file '/data/data/com.termux/files/home/
 
 # Run a command
 
-e.g. Go to a passge
+e.g. Go to a passage
 
 > John 3
 
@@ -86,7 +92,7 @@ e.g. documentation of available commands
 
 # Update UBA
 
-Watch this project https://github.com/eliranwong/UniqueBible to get notification about update.
+Watch this project <https://github.com/eliranwong/UniqueBible> to get notification about update.
 
 Use "git pull" to update
 
