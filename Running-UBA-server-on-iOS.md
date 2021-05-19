@@ -18,7 +18,7 @@
 
 > cd UniqueBible
 
-> python uba.py telnet-server
+> python3 uba.py telnet-server
 
 Access telnet-server from any computer on same network with:
 
@@ -28,7 +28,7 @@ Access telnet-server from any computer on same network with:
 
 > cd UniqueBible
 
-> python uba.py http-server
+> python3 uba.py http-server
 
 Access http-server by opening any browser on same network with:
 
