@@ -39,6 +39,13 @@ Access http-server by opening any browser on same network with:
 
 `http://<ip>:port`
 
+# Links
+
+[Running server on Android](https://github.com/eliranwong/UniqueBible/wiki/Running-telnet-server-on-Android)
+
+[Slow memory/database access](https://github.com/ish-app/ish/discussions/1411)
+
+
 
 
 
