@@ -1,5 +1,10 @@
 # Running http-server or telnet-server on iOS
 
+Notes: 
+
+* This is highly experimental and may not be 100% functional
+* It runs very slow, even on an iPhone 12
+
 ## Initial setup
 
 1) Install [iSH App](https://apps.apple.com/us/app/ish-shell/id1436902243) from App store.
