@@ -20,9 +20,7 @@
 
 > python uba.py telnet-server
 
-> telnet localhost 8888
-
-You can also access it from another computer/device by running:
+Access telnet-server by:
 
 `telnet <ip> <port>`
 
@@ -31,6 +29,11 @@ You can also access it from another computer/device by running:
 > cd UniqueBible
 
 > python uba.py http-server
+
+Access http-server by opening any browser on same network with:
+
+`http://<ip>:port`
+
 
 
 
