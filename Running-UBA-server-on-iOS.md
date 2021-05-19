@@ -2,7 +2,7 @@
 
 ## Initial setup
 
-1) Download "iSH" from App store.
+1) Install [iSH App](https://apps.apple.com/us/app/ish-shell/id1436902243) from App store.
 
 2) Open "iSH" app
 
