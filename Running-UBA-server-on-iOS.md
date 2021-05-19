@@ -20,11 +20,11 @@
 
 > python uba.py telnet-server
 
-Access telnet-server by:
+Access telnet-server from any computer on same network with:
 
 `telnet <ip> <port>`
 
-# Running http-server
+## Running http-server
 
 > cd UniqueBible
 
