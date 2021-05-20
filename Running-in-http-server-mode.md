@@ -30,14 +30,11 @@ When the config.webPresentationMode is set to True, it will operate in the prese
 
 This feature is useful if a teacher is teaching from a passage.  It allows everyone else to view the passage from their phone.  When the next passage is presented, people would refresh their browser to view the new passage.  This feature is also useful when singing songs.  The leader would bring up the song from Hymn Lyrics and everyone else would be able to see it on their device.
 
-To make it easier for people to open their browser, you can use the command "qrcode:::server" and it'll create a QR Code.
+To make it easier for people to open their browser, you can use the command "qrcode:::server" and it'll create a QR Code of the URL.
 
 ![](https://i.imgur.com/fbTfsRY.png)
 
-People can scan this to open up the link.  (They must be on the same wifi network for this to work.)
-
-
-
+People can then scan this to open up the link on their phone.  (They must be on the same wifi network for this to work.)
 
 
 
