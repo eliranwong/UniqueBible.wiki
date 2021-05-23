@@ -62,6 +62,18 @@ config.studyWindowContentTransformers points to a list of functions, which are u
 
 e.g. https://github.com/eliranwong/UniqueBible/blob/master/plugins/startup/addHoverFeatureToBibleLinks.py
 
+# config.customCommandShortcuts
+
+This applies to web version http-server ONLY!
+
+config.customCommandShortcuts is an empty dictionary when http-server starts running.
+
+Users can add entries to it via a startup plugin to customise command shortcuts for http-server operations.
+
+e.g. create a startup plugin and add the following line, to open Chinese Union Version, by simply typing .cuv command.
+
+> config.customCommandShortcuts["cuv"] = "TEXT:::CUV"
+
 # An Example
 
 A startup plugin could be as simple as below.
