@@ -72,7 +72,13 @@ Users can add entries to it via a startup plugin to customise command shortcuts 
 
 e.g. create a startup plugin and add the following line, to open Chinese Union Version, by simply typing .cuv command.
 
-> config.customCommandShortcuts["cuv"] = "TEXT:::CUV"
+> config.customCommandShortcuts[".cuv"] = "TEXT:::CUV"
+
+<b>ATTENTION!</b> Customised command shortcuts in config.customCommandShortcuts overrides all built-in shortcuts.
+
+e.g. The following line overrides the built-in ".bible" command.
+
+> config.customCommandShortcuts[".bible"] = "TEXT:::CUV"
 
 # An Example
 
