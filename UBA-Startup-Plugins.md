@@ -74,9 +74,9 @@ e.g. create a startup plugin and add the following line, to open Chinese Union V
 
 > config.customCommandShortcuts[".cuv"] = "TEXT:::CUV"
 
-<b>ATTENTION!</b> Customised command shortcuts in config.customCommandShortcuts overrides all built-in shortcuts.
+<b>ATTENTION!</b> You can use customised command shortcuts in config.customCommandShortcuts to overrides a built-in shortcut.
 
-e.g. The following line overrides the built-in ".bible" command.
+e.g. Http-server has a built-in command ".bible".  Adding the following line in a startup plugin overrides the built-in command ".bible".
 
 > config.customCommandShortcuts[".bible"] = "TEXT:::CUV"
 
