@@ -112,7 +112,7 @@ You can expand the library by adding resources to the folder "UniqueBible/marvel
 
 https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI
 
-# Using git
+# Using ssh
 
 > pkg install openssh
 
