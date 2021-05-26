@@ -1,3 +1,11 @@
+# Web Version
+
+You can run our desktop GUI version on Windows, macOS, Linux, ChromeOS, which supports Qt library.
+
+You can run our Web version on any devices which has a web browser.  Offline running is supported.
+
+It may be a good choice especially if you want to want the full UBA on your mobile devices.  Read more below.
+
 # Options of Running UBA on Android / iOS
 
 There are several options to run UBA on Android devices:
@@ -6,7 +14,7 @@ There are several options to run UBA on Android devices:
 
 * Pros: Easy to be installed via Play 
 
-* Cons: Resources are bundled but not extensible.
+* Cons: Resources are bundled but not extensible.  Much less features than the full UBA desktop features.
 
 * Read more at: https://github.com/eliranwong/UniqueBible/wiki/Android-iOS-Version.  
 
