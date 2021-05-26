@@ -116,9 +116,9 @@ Our 'mini' layout is designed to be as mini as possible to save space for use on
 
 To change back to default layout from 'mini' layout, either:
 
-- enter '.layout' command
+\- enter '.layout' command
 
-- click '?' button and click on '.layout' link to make a swap between available layouts.
+\- click '?' button and click on '.layout' link to make a swap between available layouts.
 
 # Change theme
 
@@ -126,9 +126,9 @@ There are two available themes, 'default' and 'dark'.
 
 To do a swap between the themes, either:
 
-- enter '.theme' command
+\- enter '.theme' command
 
-- click '?' button and click on '.theme' link available on the help page
+\- click '?' button and click on '.theme' link available on the help page
 
 # Command line entry
 
