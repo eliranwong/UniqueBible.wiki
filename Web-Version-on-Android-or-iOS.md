@@ -106,7 +106,25 @@ To share the installed app with other users.  For example, you have your UBA ins
 
 # Open a bible passage
 
+You can either:
 
+\- Use selection menu and chapter navigation buttons available on default layout
+
+\- Simply enter a passage, e.g. John 3:16, into the command entry.  [Remarks: Abbreviations works, e.g. Jn 3:16.]
+
+\- Use Bible Navigation menu, described below.
+
+# The '*' Bible Navigation and Search Menu
+
+You can open our web version bible navigation and search menu by clicking the '*' button.
+
+With this menu, you can:
+
+\- open a bible version or a passage
+
+\- open a UBA feature or resource specifically related to the selected passage.
+
+\- search a bible / multiple bibles
 
 # Change layout
 
