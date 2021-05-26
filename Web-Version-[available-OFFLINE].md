@@ -215,3 +215,15 @@ To display links of downloadable resources, either:
 Download and place third-party resources in this directory and run ".import" command to import supported resources.
 
 Read more about third-party resources at: https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources
+
+# Automation
+
+You may place the following line in file '/data/data/com.termux/files/home/.bashrc':
+
+> python /data/data/com.termux/files/home/UniqueBible/uba.py http-server & disown
+
+# Update UBA
+
+Enter ".update" in command entry.
+
+Remarks: If latest changes involve new configurations, you may need to restart manually.
