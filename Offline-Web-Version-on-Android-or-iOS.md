@@ -40,6 +40,8 @@ Remarks: There are several other options on Android, we recommend Termux for its
 
 https://github.com/eliranwong/UniqueBible/wiki/Running-UBA-server-on-iOS
 
+There is a known issue that iSH is slows for database access.
+
 # Setup on Android
 
 1) Download "Termux" from standard Play Store.
