@@ -134,6 +134,8 @@ With this menu, you can:
 
 \- search a bible / multiple bibles
 
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/web_version_menu.png">
+
 # Change layout
 
 From default layout, you can see a 'layout' button, click it to change to our 'mini' layout.
@@ -156,6 +158,10 @@ To do a swap between the themes, either:
 
 \- click '?' button and click on '.theme' link available on the help page
 
+An example of dark theme display:
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/web_version_dark_theme.png">
+
 # Command line entry
 
 One unique feature of UBA desktop version is that users can enter a single line command to have quick access to biblical resources.
@@ -163,6 +169,8 @@ One unique feature of UBA desktop version is that users can enter a single line 
 You can do the same with our web version by entering a command in the command input.
 
 For example, the following screenshot is taken after running 'compare:::KJV_CUV:::Jn 3:16'.
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/web_version_compare.png">
 
 For supported http-server built-in commands and UBA commands, read our help page by clicking the '?' button.
 
