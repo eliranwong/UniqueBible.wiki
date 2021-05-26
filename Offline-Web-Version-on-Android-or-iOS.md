@@ -68,7 +68,32 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 (Note: We use "& disown" here so that the opened terminal session won't be prevented from new input.)
 
-You should see:
+You should see something like this screenshot for the first run:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/telnet_setup.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/setup_http-server_Android.png">
 
+# Run UBA on the same device
+
+1) Open a web browser
+
+2) Enter url 'http://localhost:8080'
+
+# Run UBA from other devices
+
+Option 1 - manual entry
+
+1) Open a web browser
+
+2) Enter url 'http://<ip-address>:8080'
+
+(In the screenshot example above, we enter http://192.168.167:8080)
+
+Option 2 - QR code
+
+1) Generate a QR code from the device which has the UBA http-server running, by running '.myQRcode' command or click the '.myQRcode' link on help page.
+
+2) Use a QR code scanner from a client-device to scan the QR code to make connection.
+
+# How to use?
+
+Click the '?' button for help page, which contains links to common features.
