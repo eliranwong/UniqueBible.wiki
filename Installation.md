@@ -82,6 +82,8 @@ https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
 https://github.com/eliranwong/UniqueBible/wiki/Running-telnet-server-on-Android
 
-# Web Version (runs on all platforms with a web browser; available OFFLINE)
+# Web Version
+
+Web version runs on all platforms with a web browser.  It is able to run OFFLINE too.
 
 https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
