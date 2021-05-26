@@ -2,9 +2,13 @@
 
 UniqueBible.app is a free cross-platform, multi-lingual Bible study application that has extensive features for serious study of the Bible.
 
-This wiki describes the desktop version, running on Windows / macOS / Linux / Chrome OS.
+This wiki describes the desktop GUI version, running on Windows / macOS / Linux / Chrome OS.
 
-For iOS / Android, visit [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
+For iOS / Android, you may either:
+
+\- use our native mobile apps [https://www.uniquebible.app/mobile](https://www.uniquebible.app/mobile).
+
+\- use our web interface (available OFFLINE): https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
 
 # Development Team
 
