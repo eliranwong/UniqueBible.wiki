@@ -20,7 +20,7 @@ There are several options to run UBA on Android devices:
 
 3) Web Browser Version
 
-* Pros: Use the same resources and codes as the UBA desktop version.  Install on one device and access from any kinds of devices having a web browser.  For example, run a copy on an Android phone, and give everyone in the same room to use the app.
+* Pros: Use the same resources and codes as the UBA desktop version.  Can run offline on your mobile devices.  Install on one device and access from any kinds of devices having a web browser.  For example, run a copy on an Android phone, and give everyone in the same room to use the app.
 
 * Cons: Need a third-party app, e.g. Termux or iSH, to run UBA as a http-server.
 
@@ -88,7 +88,7 @@ Option 1 - manual entry
 
 2) Enter url 'http://<ip-address>:8080'
 
-(In the screenshot example above, we enter http://192.168.167:8080)
+(In our screenshot example above, the url is http://192.168.167:8080)
 
 Option 2 - QR code
 
@@ -96,6 +96,58 @@ Option 2 - QR code
 
 2) Use a QR code scanner from a client-device to scan the QR code to make connection.
 
-# How to use?
+# Both OFFline and ONline
 
-Click the '?' button for help page, which contains links to common features.
+You can use UBA web version both offline and online.
+
+To use the web version offline, simply install UBA on your device (mobile, laptop or desktop) and access it with a web browser using http://localhost:8080
+
+To share the installed app with other users.  For example, you have your UBA installed on your phone, bring it to a bible study group, and inform others to connect to UBA on your phone using your phone ip or QRcode.
+
+# Open a bible passage
+
+
+
+# Change layout
+
+From default layout, you can see a 'layout' button, click it to change to our 'mini' layout.
+
+Our 'mini' layout is designed to be as mini as possible to save space for use on mobile devices.
+
+To change back to default layout from 'mini' layout, either:
+
+- enter '.layout' command
+
+- click '?' button and click on '.layout' link to make a swap between available layouts.
+
+# Change theme
+
+There are two available themes, 'default' and 'dark'.
+
+To do a swap between the themes, either:
+
+- enter '.theme' command
+
+- click '?' button and click on '.theme' link available on the help page
+
+# Command line entry
+
+One unique feature of UBA desktop version is that users can enter a single line command to have quick access to biblical resources.
+
+You can do the same with our web version by entering a command in the command input.
+
+For example, the following screenshot is taken after running 'compare:::KJV_CUV:::Jn 3:16'.
+
+For supported http-server built-in commands and UBA commands, read our help page by clicking the '?' button.
+
+# Access UBA features WITHOUT a command line
+
+Click the '?' button for help page, which contains links to common features.  There are annotations right next to available links.  Therefore, you may use the help page as a menu for quick access of different UBA features.
+
+It is highly recommended users read the help page to get familiar what the UBA app is up to.
+
+# Library
+
+# Search
+
+# Download
