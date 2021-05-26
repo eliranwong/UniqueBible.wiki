@@ -36,6 +36,10 @@ With Termux or iSH, you can simply run UBA http-server on mobile devices.
 
 Remarks: There are several other options on Android, we recommend Termux for its simplicity.
 
+# Setup and startup on iOS / iPhone / iPad
+
+https://github.com/eliranwong/UniqueBible/wiki/Running-UBA-server-on-iOS
+
 # Setup on Android
 
 1) Download "Termux" from standard Play Store.
@@ -54,7 +58,7 @@ Remarks: There are several other options on Android, we recommend Termux for its
 
 # Startup of UBA http-server
 
-Open Termux app and run:
+Open Termux and run:
 
 Remarks: It takes time for one-off automatic setup the first time UBA is launched.  UBA should start up much faster after the first run.
 
@@ -62,7 +66,7 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 > python uba.py http-server & disown
 
-(Note: use "& disown" above, to enable you to connect to the server on the same Termux session.  Read more below.)
+(Note: We use "& disown" here so that the opened terminal session won't be prevented from new input.)
 
 You should see:
 
