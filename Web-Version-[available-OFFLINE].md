@@ -104,7 +104,7 @@ Option 2 - QR code
 
 2) Use a QR code scanner from a client-device to scan the QR code to make connection.
 
-# Both OFFline and ONline
+# Support both OFFline and ONline
 
 You can use UBA web version both offline and online.
 
@@ -174,6 +174,36 @@ It is highly recommended users read the help page to get familiar what the UBA a
 
 # Library
 
+You can displays a library page with links to installed resources, by either:
+
+\- Click the "Library" button on the default layout.
+
+\- Enter '.library' in command entry.
+
+\- Click '?' button to open our help page and click the '.library' link.
+
+Use those links to quickly access to biblical resources.
+
 # Search
 
-# Download
+Find available search options by either:
+
+\- Click the "Search" button on the default layout.
+
+\- Enter '.search' in command entry.
+
+\- Click '?' button to open our help page and click the '.search' link.
+
+# Download Resources
+
+To display links of downloadable resources, either:
+
+\- Enter '.download' in command entry.
+
+\- Click '?' button to open our help page and click the '.download' link.
+
+# Import Third-party resources
+
+Download and place third-party resources in this directory and run ".import" command to import supported resources.
+
+Read more about third-party resources at: https://github.com/eliranwong/UniqueBible/wiki/Third-party-resources
