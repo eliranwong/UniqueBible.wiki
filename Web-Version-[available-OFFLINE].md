@@ -236,9 +236,9 @@ Enter ".update" in command entry.
 
 Remarks: If latest changes involve new configurations, you may need to restart manually.
 
-# Example of Running UBA as http-server over internet:
+# Example of Running UBA as http-server over Internet:
 
-Thanks to @otsang for providing server hosting these two sites.
+Thanks to @otseng for providing server hosting these two sites.
 
 <a href="https://marvelbible.com" target="_target">https://marvelbible.com</a>
 
