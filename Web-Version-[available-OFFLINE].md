@@ -243,3 +243,11 @@ Thanks to @otseng for providing server hosting these two sites.
 <a href="https://marvelbible.com" target="_target">https://marvelbible.com</a>
 
 <a href="https://transliteralbible.com" target="_target">https://transliteralbible.com</a>
+
+# To Developers
+
+If you run an UBA http-server for multiple-users, it is better to set both config.developer and config.webFullAccess to False for security reasons.
+
+Otherwise, users can run _setconfig:::enableCmd:::True, which can cause trouble.
+
+Or any users may stop your server at anytime if you set either config.developer or config.webFullAccess to True.
