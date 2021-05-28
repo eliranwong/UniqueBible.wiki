@@ -235,3 +235,11 @@ You may place the following line in file '/data/data/com.termux/files/home/.bash
 Enter ".update" in command entry.
 
 Remarks: If latest changes involve new configurations, you may need to restart manually.
+
+# Example of Running UBA as http-server over internet:
+
+Thanks to @otsang for providing server hosting these two sites.
+
+<a href="https://marvelbible.com" target="_target">https://marvelbible.com</a>
+
+<a href="https://transliteralbible.com" target="_target">https://transliteralbible.com</a>
