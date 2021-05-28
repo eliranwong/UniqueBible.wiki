@@ -202,6 +202,14 @@ Find available search options by either:
 
 \- Click '?' button to open our help page and click the '.search' link.
 
+# Configure Faviourite Bibles
+
+Configure config.favouriteBible, config.favouriteBible2, config.favouriteBible3 to customise bible buttons on default layout or links on mini layout side navigation bar.
+
+If config.developer is set to True, you can run a command to set a favourite bible, e.g.
+
+> _setconfig:::favouriteBible2:::'BSB'
+
 # Download Resources
 
 To display links of downloadable resources, either:
