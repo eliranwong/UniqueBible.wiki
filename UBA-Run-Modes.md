@@ -1,8 +1,10 @@
-UniqueBible is able to run in various modes:
+UniqueBibleApp is able to run in various modes:
 
 * GUI mode - A desktop application using the [Qt library](https://www.qt.io/)
 
-   `python uba.py` or `python uba.py gui`
+   `python uba.py` 
+   
+   `python uba.py gui`
 
 * CLI mode - A command line mode where all input and output is text based
 
