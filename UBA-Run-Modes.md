@@ -18,3 +18,9 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py http-server`
 
+* Macro mode - Run a macro command
+
+   `python uba.py execute-macro macro.ubam`
+
+
+
