@@ -23,4 +23,6 @@ UniqueBibleApp is able to run in various modes:
    `python uba.py execute-macro macro.ubam`
 
 
+More info:
 
+https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI
