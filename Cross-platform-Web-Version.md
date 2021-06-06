@@ -5,7 +5,9 @@ Examples of UBA running on the internet:
 * https://marvelbible.com/
 * https://transliteralbible.com/
 
-For instructions on how to run UBA as a web server on your phone, see [Running web version on phone](https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D).
+For instructions on how to run UBA as a web server, see [Running in http server mode](https://github.com/eliranwong/UniqueBible/wiki/Running-in-http-server-mode)
+
+To run on your phone, see [Running web version on phone](https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D).
 
 To run UBA behind an Apache server, see [Setup on Apache](https://github.com/eliranwong/UniqueBible/wiki/Setup-UBA-to-run-as-http-web-server-on-Apache).
 
