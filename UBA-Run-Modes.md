@@ -1,24 +1,24 @@
 UniqueBibleApp is able to run in various modes:
 
-* GUI mode - A desktop application using the [Qt library](https://www.qt.io/)
+* GUI mode - A desktop application using the [Qt library](https://www.qt.io/).  Runs on Windows / macOS / Linux / Chrome OS platforms.
 
    `python uba.py` 
    
    `python uba.py gui`
 
-* CLI mode - A command line mode where all input and output is text based
-
-   `python uba.py cli`
-
-* Telnet mode - UBA acts as a telnet server and can be accessed by telnet clients
-
-   `python uba.py telnet-server`
-
-* HTTP/Web mode - UBA acts as a web server and can be accessed by browsers
+* HTTP/Web mode - UBA acts as a web server and can be accessed by browsers.  Runs on Windows / macOS / Linux / Chrome OS / Android / iOS platforms.
 
    `python uba.py http-server`
 
-* Macro mode - Run a macro command
+* CLI mode - A command line mode where all input and output is text based.
+
+   `python uba.py cli`
+
+* Telnet mode - UBA acts as a telnet server and can be accessed by telnet clients.
+
+   `python uba.py telnet-server`
+
+* Macro mode - Run a macro command.
 
    `python uba.py execute-macro macro.ubam`
 
