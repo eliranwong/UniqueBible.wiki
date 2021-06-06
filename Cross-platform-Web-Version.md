@@ -2,7 +2,8 @@ UBA can run as a web server to allow access through a web browser.  It can run a
 
 Examples of UBA running on the internet:
 
-* https://marvelbible.com/
+* https://bible.GospelChurch.uk/
+* https://MarvelBible.com/
 * https://transliteralbible.com/
 
 For instructions on how to run UBA as a web server, see [Running in http server mode](https://github.com/eliranwong/UniqueBible/wiki/Running-in-http-server-mode)
