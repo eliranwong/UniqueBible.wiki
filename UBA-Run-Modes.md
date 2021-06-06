@@ -14,7 +14,7 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py telnet-server`
 
-* HTTP mode - UBA acts as a web server and can be accessed by browsers
+* HTTP/Web mode - UBA acts as a web server and can be accessed by browsers
 
    `python uba.py http-server`
 
