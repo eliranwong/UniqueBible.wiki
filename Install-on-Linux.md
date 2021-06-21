@@ -100,12 +100,19 @@ If you get the message, `Required feature 'xxxx' is not enabled.  Install either
 
 Try the following:
 ```
+# Need to install pip3
 sudo apt-get install python3-venv python3-pip
 sudo apt-get install python3-pyqt5.qtwebengine
+
+# Upgrade pip and install pyqtwebengine
 pip3 install --upgrade pip
 pip3 install pyqtwebengine
+
+# Enable QT debugging and start up UBA to see what the error is
 export QT_DEBUG_PLUGINS=1
 python3 main.py
+
+# If libxcb-util.so.1 is not found, create a symlink from libxcb-util.so.0
 sudo ln -fs /usr/lib/x86_64-linux-gnu/libxcb-util.so.0 /usr/lib/x86_64-linux-gnu/libxcb-util.so.1
 ```
 
