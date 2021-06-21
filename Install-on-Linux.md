@@ -102,10 +102,10 @@ Try the following:
 ```
 # Need to install pip3
 sudo apt-get install python3-venv python3-pip
-sudo apt-get install python3-pyqt5.qtwebengine
-
-# Upgrade pip and install pyqtwebengine
 pip3 install --upgrade pip
+
+# Install pyqtwebengine
+sudo apt-get install python3-pyqt5.qtwebengine
 pip3 install pyqtwebengine
 
 # Enable QT debugging and start up UBA to see what the error is
