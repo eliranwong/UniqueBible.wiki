@@ -94,6 +94,21 @@ You may read more about WSL2 setup at:
 
 https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
+# Debian troubleshooting tips
+
+If you get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
+
+Try the following:
+```
+sudo apt-get install python3-venv python3-pip
+sudo apt-get install python3-pyqt5.qtwebengine
+pip3 install --upgrade pip
+pip3 install pyqtwebengine
+export QT_DEBUG_PLUGINS=1
+python3 main.py
+sudo ln -fs /usr/lib/x86_64-linux-gnu/libxcb-util.so.0 /usr/lib/x86_64-linux-gnu/libxcb-util.so.1
+```
+
 # Trouble-shooting installation on Ubuntu
 
 If you encountered running UBA with the following message:
