@@ -2,7 +2,7 @@
 
 1. Create a folder under the UBA root folder that ends with "Songs".  For example, it can be called "Worship Songs".
 
-2. Create notes and place them in the folder you created.  Each song should be in its own note file.  Separate each stanza in a song with a blank line.
+2. Create notes with a song in its own note file and place them in the folder you created.  Separate each stanza in a song with a blank line.
 
 3. Set the flag `parseTextConvertNotesToBook` to false to disable text parsing when converting the notes to a book file.  Otherwise it will will take approximately 5-10 seconds to convert each song.  
 
