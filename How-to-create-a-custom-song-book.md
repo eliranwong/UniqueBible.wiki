@@ -4,7 +4,7 @@
 
 2. Create notes and place them in the folder you created.  Each song should be in its own note file.  Separate each stanza in a song with a blank line.
 
-3. Create a book file by selecting in the menu bar "Resources/Create/Reference book from Note file".  Select the folder with all the songs in it.  It will then take several minutes to generate the book.  The book will be in the marvelData/books folder.
+3. Create a book file by selecting in the menu bar "Resources/Create/Reference book from Note file".  Select the folder with all the songs in it.  It will take approximately 5-10 seconds to convert each song.  The book will be in the marvelData/books folder.
 
 ## Displaying the songs
 
