@@ -62,4 +62,4 @@ You can also search our formatted Concordance modules accessed from Master Contr
 
 3) Press the button "Hebrew / Greek Lexicon" to perform a search.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_search_morphology.png">
+<img src="https://i.imgur.com/Mvie7gc.png">
