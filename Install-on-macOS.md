@@ -14,7 +14,15 @@ Steps to set up for a fresh installation:
 
 macOS Sierra (version 10.12) or later
 
-# To macOS Big Sur Users
+# To macOS Big Sur Users with Latest Apple M1 Chip
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur-with-Latest-M1-Chip
+
+# To macOS Big Sur Users with Latest Apple M1 Chip
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur-with-Intel-Chip
+
+# To macOS Big Sur Users with Xcode installed
 
 There is a known issue of running python under macOS Big Sur + Xcode.
 
