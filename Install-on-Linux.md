@@ -106,7 +106,9 @@ Try to manually install all the required packages to see what is the problem:
 
 3. `pip list`
 
-4. Manually import packages
+Make sure the items in requirements.txt are in the pip list.
+
+4. Test manually importing packages
 
 ```
 $ python
