@@ -94,6 +94,36 @@ You may read more about WSL2 setup at:
 
 https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
+# General troubleshooting
+
+If you get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
+
+Try to manually install all the required packages to see what is the problem:
+
+1. `source venv/bin/activate`
+
+2. `pip install -r requirements.txt`
+
+3. `pip list`
+
+4. Manually import packages
+
+```
+$ python
+Python 3.9.5
+[GCC 8.3.1 20191121 (Red Hat 8.3.1-5)] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from qtpy import QtGui
+>>> from PySide2.QtWidgets import QApplication
+>>> from PyQt5 import QtGui
+```
+
+# CentOS troubleshooting tips
+
+If you get the message, "ImportError: libGL.so.1: cannot open shared object file: No such file or directory"
+
+Run `yum install mesa-libGL`
+
 # Debian troubleshooting tips
 
 If you get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
@@ -116,7 +146,7 @@ python3 main.py
 sudo ln -fs /usr/lib/x86_64-linux-gnu/libxcb-util.so.0 /usr/lib/x86_64-linux-gnu/libxcb-util.so.1
 ```
 
-# Trouble-shooting installation on Ubuntu
+# Troubleshooting installation on Ubuntu
 
 If you encountered running UBA with the following message:
 
