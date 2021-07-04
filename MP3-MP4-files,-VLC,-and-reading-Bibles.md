@@ -35,3 +35,14 @@ To read the book, press the speaker icon next to the chapter number.
 
 <img src="https://i.imgur.com/YFVDogv.png" width="700">
 
+## Installing your own Bible mp3 data files.
+
+You can install your own Bible mp3 data files by putting them under the audio/bibles folder.  
+
+The mp3 files should be placed under audio/bibles/[Bible Text]/default/[Chapter number]/ (eg audio/bibles/KJV/default/40/)
+
+Each file should be a recording of a chapter with the filename "[Book number]_[Name][Chapter number].mp3 (eg 40_Matthew001.mp3).  Chapter numbers should be three digits (eg `001`).
+
+
+
+
