@@ -1,5 +1,33 @@
 UBA can support playing mp3 and mp4 files through a VLC player.
 
-Please install the [VLC media pllayer](https://www.videolan.org/vlc/).
+Please install the [VLC media player](https://www.videolan.org/vlc/).
+
+After you start UBA, it will install the python-vlc module which will support UBA using VLC.
+
+In the Master Control, you will be able to play mp3 music located in the music folder and mp4 videos in the video folder.
+
+![](https://i.imgur.com/f3zDcls.png)
+
+You can directly launch the media player through the UI.
+
+![](https://i.imgur.com/QfTCVt2.png)
+
+You can launch the media player through the commands:
+```
+VLC:::
+VLC:::music/AmazingGrace.mp3
+VLC:::video/ProdigalSon.mp4
+```
+
+UBA supports reading mp3 files for Bible narration.
+
+First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Files".
+
+![](https://i.imgur.com/OI5uulu.png)
+
+![](https://i.imgur.com/rKqm9Du.png)
+
+Select the Bible, then select which books you want to download, then press "Download".  This will take about a minute to download for each book.
+
 
 
