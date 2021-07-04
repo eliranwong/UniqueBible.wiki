@@ -35,7 +35,7 @@ To read the book, press the speaker icon next to the chapter number.
 
 <img src="https://i.imgur.com/YFVDogv.png" width="700">
 
-## Installing your own Bible mp3 data files.
+## Installing your own Bible mp3 data files
 
 You can install your own Bible mp3 data files by putting them under the audio/bibles folder.  
 
