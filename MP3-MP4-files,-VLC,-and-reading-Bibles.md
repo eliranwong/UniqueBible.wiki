@@ -35,6 +35,8 @@ To read the book, press the speaker icon next to the chapter number.
 
 <img src="https://i.imgur.com/YFVDogv.png" width="700">
 
+You can also execute the command "READBIBLE:::" to read the currently selected chapter.
+
 ## Installing your own Bible mp3 data files
 
 You can install your own Bible mp3 data files by putting them under the audio/bibles folder.  
