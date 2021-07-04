@@ -23,7 +23,7 @@ UBA supports reading mp3 files for Bible narration.
 
 First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Files".
 
-<img src="https://i.imgur.com/OI5uulu.png" width="500">
+<img src="https://i.imgur.com/OI5uulu.png" width="400">
 
 <br>
 
@@ -31,5 +31,7 @@ First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Fi
 
 Select the Bible, then select which books you want to download, then press "Download".  This will take about a minute to download each book.
 
+To read the book, press the speaker icon next to the chapter number.
 
+<img src="https://i.imgur.com/YFVDogv.png" width="700">
 
