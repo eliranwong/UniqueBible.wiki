@@ -10,7 +10,7 @@ In the Master Control, you will be able to play mp3 music located in the music f
 
 You can directly launch the media player through the UI.
 
-![](https://i.imgur.com/QfTCVt2.png)
+<img src="https://i.imgur.com/QfTCVt2.png" width="500">
 
 You can launch the media player through the commands:
 ```
@@ -23,11 +23,13 @@ UBA supports reading mp3 files for Bible narration.
 
 First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Files".
 
-![](https://i.imgur.com/OI5uulu.png)
+<img src="https://i.imgur.com/OI5uulu.png" width="500">
 
-![](https://i.imgur.com/rKqm9Du.png)
+<br>
 
-Select the Bible, then select which books you want to download, then press "Download".  This will take about a minute to download for each book.
+<img src="https://i.imgur.com/rKqm9Du.png" width="500">
+
+Select the Bible, then select which books you want to download, then press "Download".  This will take about a minute to download each book.
 
 
 
