@@ -39,7 +39,7 @@ If you don't need to keep your changes, run `git reset --hard`.  Then run `git p
 
 3) Check the option "updateWithGitPull"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/git_pull.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/git_pull.png">
 
 # Reverting to a previous version
  
@@ -52,7 +52,7 @@ Run `git log` to look at code history.  Copy the commit id you want to revert ba
 Example:
 
 ```
-UniqueBible (master) $ git log
+UniqueBible (main) $ git log
 
 commit ae2fc86ccc3abc198cb090758e75d2bfc3275100
 Author: Tseng, Oliver
@@ -71,7 +71,7 @@ Merge: 9415166 02d8fb9
 Author: Eliran Wong
 Date:   Fri Apr 23 18:02:45 2021 +0100
 
-Merge pull request #391 from otseng/master
+Merge pull request #391 from otseng/main
 
 Fix second Strongs
 ```
@@ -96,7 +96,7 @@ state without impacting any branches by performing another checkout.
 
 Don't worry about the 'detached HEAD' message.  It just means you're not using the latest code.
 
-3. To go back to the latest code, run `get checkout master`
+3. To go back to the latest code, run `get checkout main`
 
 ## More info on git
 
