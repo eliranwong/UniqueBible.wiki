@@ -26,6 +26,32 @@ Notes that contain a verse reference are automatically converted into links.
 
 ![edit_notes](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/edit_note.png)
 
+# Adding links to run UBA commands
+
+You can add a link in a note to run any command in the following format:
+
+`***[<COMMAND>:::<SUBCOMMAND>@<TEXT TO DISPLAY>]`
+
+(Be sure the command does not have any formatting by highlighting the command and hitting the clear formatting button.)
+
+Examples:
+
+***[COMPARE:::KJV_NET_CUV:::John 3:16@Compare John 3:16]
+
+***[ANYPDF:::/dev/UniqueBible/songs.pdf@Song file in PDF]
+
+***[CMD:::start ..@Open parent directory on PC]
+
+***[CMD:::open ..@Open parent directory on Mac]
+
+***[CMD:::open https://UniqueBible.app@Open UniqueBible.app]
+
+***[PDF:::Helps to the Study of the Bible.pdf@Helps to the Study of the Bible]
+
+***[SPEAK:::All Scripture is inspired by God@Speak]
+
+***[VLC:::video/ProdigalSon.mp4@Prodigal Son]
+
 # Bible notes synching
 
 It is possible to sync Bible notes made on different computers.  See [Gist synching](Gist-synching).
