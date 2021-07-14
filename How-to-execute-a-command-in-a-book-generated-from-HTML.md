@@ -1,4 +1,4 @@
-This page describes how to execute a command when creating a book from HTML.
+This page describes how to execute a command when creating a book from HTML.  To execute a command when generating from a UBA notes file, see [running UBA commands in a note file](https://github.com/eliranwong/UniqueBible/wiki/Notes#adding-links-to-run-uba-commands).
 
 Insert HTML code in the following format:
 `<ref onclick="document.title='[UBA command]'">[Text]</ref>`
