@@ -58,3 +58,8 @@ There are several advantages to create an UniqueBible.app book module, e.g.:
 * You can select a word and right-click to access other UniqueBible.app features of resources.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_from_notes9.png"/>
+
+## More info
+
+[How to embed an image in a book](https://github.com/eliranwong/UniqueBible/wiki/How-to-embed-an-image-in-a-book)
+
