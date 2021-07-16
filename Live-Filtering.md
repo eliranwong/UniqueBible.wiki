@@ -6,19 +6,25 @@ Note: UBA currently only starts with one predefined filter.  See the section "Ex
 
 ## Example usage
 
+Do a search for savior by running "SEARCHALL:::KJV:::savior".  This will list all the verses in the KJV with the word "savior" in it.
 
+Open the live filter window.
+
+Check the box for "Jesus" in the live filter window.  It will now only show verses in the study window that has "Jesus", "Christ", or "messiah" in it.
+
+Click on the "Add" button to add another filter.  Enter "Lord" in the filter and "lord|king" in the pattern.
+
+When you now check the "Jesus" and "Lord" filters, it will only show verses that match both of the selected filters.
 
 ## Import filter file
 
-
+You can import a filter file that defines multiple filters by clicking the "Import" button in the bottom right of the live filters window.  Each line contains one filter entry and it would have the following format:
 
 `<filter name>:::<regex pattern>`
 
-Regex pattern matching is case-insensitive.
+You can enter any regex pattern that is up to 1000 characters.  Regex pattern matching is case-insensitive.  See [Regex cheat sheet](https://www.rexegg.com/regex-quickstart.html) for patterns you can search by.
 
 ## Example filter data
-
-To use the filters below, copy the lines you want into a file called filters.txt.  In the live filters window, import the filters.txt file by clicking the "Import" button in the bottom right of the live filters window.
 
 ```
 Jesus Christ:::jesus|christ|messiah
