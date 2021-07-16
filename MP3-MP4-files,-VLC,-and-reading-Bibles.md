@@ -19,6 +19,8 @@ VLC:::music/AmazingGrace.mp3
 VLC:::video/ProdigalSon.mp4
 ```
 
+## Bible rendition narration
+
 UBA supports reading mp3 files for Bible narration.
 
 First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Files".
@@ -31,21 +33,26 @@ First download the mp3 files through the menu "Resources/Add/GitHub Bible MP3 Fi
 
 Select the Bible, then select which books you want to download, then press "Download".  This will take about a minute to download each book.
 
-To read the book, press the speaker icon next to the chapter number.
+To read the book, press the speaker icon next to the chapter number.  If there are multiple renditions downloaded for a particular Bible, each rendition will have a speaker.  Hover over the speaker to see the name of the rendition.
 
 <img src="https://i.imgur.com/YFVDogv.png" width="700">
 
 You can also execute the command "READBIBLE:::" to read the currently selected chapter.
 
-## Installing your own Bible mp3 data file rendition
+## Installing downloaded files from faithcomesbyhearing.com
 
-You can install your own Bible mp3 data files by putting them under the audio/bibles folder.  
+You can install files downloaded from [faithcomesbyhearing.com](https://www.faithcomesbyhearing.com/) 
+
+All the mp3 files should be placed under audio/bibles/[Bible Text]/[rendition]/
+
+If you download all the mp3 files for a Bible, you'll have 1189 mp3 files in the folder.
+
+## Installing your own Bible mp3 data file rendition
 
 The mp3 files should be placed under audio/bibles/[Bible Text]/[rendition]/[Chapter number]/ (eg audio/bibles/KJV/my-bible-rendition/40/)
 
 Each file should be a recording of a chapter with the filename "[Book number]_[Name][Chapter number].mp3 (eg 40_Matthew001.mp3).  Chapter numbers should be three digits (eg `001`).
 
-Execute "READBIBLE:::@my-bible-rendition" to read your custom Bible rendition via command.
 
 
 
