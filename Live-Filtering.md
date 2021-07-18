@@ -30,7 +30,9 @@ The key element in the filtering is the regex pattern.  It is up to your imagina
 
 There are a lot of sites that explain about regex patterns.  For example, see [Regex cheat sheet](https://www.rexegg.com/regex-quickstart.html) for patterns you can search by.
 
-Note the regex pattern is doing a pattern search between the `<div>` tags (which all verses are contained in).  So it is matching against HTML code and not just the rendered text.  This can cause issues if you search for words such as "mouse", "click", "color".  One way to fix this is to add spaces to it: " mouse ", " click ", " color ".
+The regex pattern is doing a pattern search between the `<div>` tags (which all verses are contained in).  So it is matching against HTML code and not just the rendered text.  This can cause issues if you search for words such as "mouse", "click", "color".  One way to fix this is to add spaces to it: " mouse", " click", " color".
+
+If you need to specify a `\` character, you'll need to escape it with `\\`.
 
 ## Example filter data
 
@@ -42,5 +44,11 @@ Prayer:::pray|supplication|petition|request
 Filtering by OT and NT books:
 ```
 Books - OT:::<ref.*>Gen.*</ref>|<ref.*>Exod.*</ref>|<ref.*>Lev.*</ref>|<ref.*>Num.*</ref>|<ref.*>Deut.*</ref>|<ref.*>Josh.*</ref>|<ref.*>Judg.*</ref>|<ref.*>Ruth.*</ref>|<ref.*>1Sam.*</ref>|<ref.*>2Sam.*</ref>|<ref.*>1Kgs.*</ref>|<ref.*>2Kgs.*</ref>|<ref.*>1Chr.*</ref>|<ref.*>2Chr.*</ref>|<ref.*>Ezra.*</ref>|<ref.*>Neh.*</ref>|<ref.*>Esth.*</ref>|<ref.*>Job.*</ref>|<ref.*>Ps.*</ref>|<ref.*>Prov.*</ref>|<ref.*>Eccl.*</ref>|<ref.*>Song.*</ref>|<ref.*>Isa.*</ref>|<ref.*>Jer.*</ref>|<ref.*>Lam.*</ref>|<ref.*>Ezek.*</ref>|<ref.*>Dan.*</ref>|<ref.*>Hos.*</ref>|<ref.*>Joel.*</ref>|<ref.*>Amos.*</ref>|<ref.*>Obad.*</ref>|<ref.*>Jonah.*</ref>|<ref.*>Mic.*</ref>|<ref.*>Nah.*</ref>|<ref.*>Hab.*</ref>|<ref.*>Zeph.*</ref>|<ref.*>Hag.*</ref>|<ref.*>Zech.*</ref>|<ref.*>Mal.*</ref>
-Books - NT:::<ref.*>Matt.*</ref>|<ref.*>Mark.*</ref>|<ref.*>Luke.*</ref>|<ref.*>John.*</ref>|<ref.*>Acts.*</ref>|<ref.*>Rom.*</ref>|<ref.*>1Cor.*</ref>|<ref.*>2Cor.*</ref>|<ref.*>Gal.*</ref>|<ref.*>Eph.*</ref>|<ref.*>Phil.*</ref>|<ref.*>Col.*</ref>|<ref.*>1Thess.*</ref>|<ref.*>2Thess.*</ref>|<ref.*>1Tim.*</ref>|<ref.*>2Tim.*</ref>|<ref.*>Titus.*</ref>|<ref.*>Phlm.*</ref>|<ref.*>Heb.*</ref>|<ref.*>Jas.*</ref>|<ref.*>1Pet.*</ref>|<ref.*>2Pet.*</ref>|<ref.*>1John.*</ref>|<ref.*>2John.*</ref>|<ref.*>3John.*</ref>|<ref.*>Jude.*</ref>|<ref.*>Rev.*</ref>
+Books - NT:::<ref.*>Matt .*</ref>|<ref.*>Mark .*</ref>|<ref.*>Luke .*</ref>|<ref.*>John .*</ref>|<ref.*>Acts .*</ref>|<ref.*>Rom .*</ref>|<ref.*>1Cor .*</ref>|<ref.*>2Cor .*</ref>|<ref.*>Gal .*</ref>|<ref.*>Eph .*</ref>|<ref.*>Phil .*</ref>|<ref.*>Col .*</ref>|<ref.*>1Thess .*</ref>|<ref.*>2Thess .*</ref>|<ref.*>1Tim .*</ref>|<ref.*>2Tim .*</ref>|<ref.*>Titus .*</ref>|<ref.*>Phlm .*</ref>|<ref.*>Heb .*</ref>|<ref.*>Jas .*</ref>|<ref.*>1Pet .*</ref>|<ref.*>2Pet .*</ref>|<ref.*>1John .*</ref>|<ref.*>2John .*</ref>|<ref.*>3John .*</ref>|<ref.*>Jude .*</ref>|<ref.*>Rev .*</ref>
+```
+
+Filtering by a Strong's number:
+```
+Strongs Greek:::G\\d
+Strongs Hebrew:::H\\d
 ```
