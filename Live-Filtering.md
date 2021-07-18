@@ -26,17 +26,17 @@ You can import a filter file that defines multiple filters by clicking the "Impo
 
 The key element in the filtering is the regex pattern.  It is up to your imagination on creating a regex pattern.  If you come up with a good one, share it in the [discussions area](https://github.com/eliranwong/UniqueBible/discussions)!
 
-You can enter any regex pattern that is up to 1000 characters.  
-
-Regex pattern matching is case-insensitive.  For a case-sensitive matching, surround it with single quotes (eg `'LORD|GOD'`).
-
 There are a lot of sites that explain about regex patterns.  For example, see [Regex cheat sheet](https://www.rexegg.com/regex-quickstart.html) for patterns you can search by.
 
-The regex pattern is doing a pattern search between the `<div>` tags (which all verses are contained in).  So it is matching against HTML code and not just the rendered text.  This can cause issues if you search for words such as "mouse", "click", "color".  One way to fix this is to add spaces to it: " mouse", " click", " color".
+You can enter any regex pattern that is up to 1000 characters.  
+
+Regex pattern matching is case-insensitive.  For case-sensitive matching, surround it with single quotes (eg `'LORD|GOD'`).
+
+The regex pattern is doing a pattern search between the `<div>` tags (which all verses in search results are contained in).  So it is matching against HTML code and not just the rendered text.  This can cause issues if you search for words such as "mouse", "click", "color".  One way to fix this is to add a space to it: " mouse", " click", " color".
 
 If you need to specify a `\` character, you'll need to escape it with `\\`.
 
-## Example filter data
+## Example filters
 
 ```
 Jesus Christ:::jesus|christ|messiah
@@ -53,4 +53,9 @@ Filtering by a Strong's number:
 ```
 Strongs Greek:::G\\d
 Strongs Hebrew:::H\\d
+```
+
+Filtering by case-sensitive match:
+```
+LORD:::'GOD|LORD'
 ```
