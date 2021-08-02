@@ -70,15 +70,15 @@ You can also do morphology searches from the Morphology search tab.
 
 <img src="https://i.imgur.com/jimEEAG.png" width=800>
 
-The type determines what you search by.  Lexical refers to a Strongs number.  Word is the original language word.  Gloss is the English equivalent word.
+The type determines what you search by.  Lexical refers to a Strongs number.  Word is the original language word.  Gloss is the English equivalent word.  You can hover over these words to see a quick example.
 
 Examples of terms to search for using Lexical type: H430, G2316
 
 Examples of terms to search for using Word type: אֱלֹהִ֑ים, Θεός
 
-Examples of terms to search for using Gloss type: god
+Example of term to search for using Gloss type: god
 
-To search, enter the term in the search bar in the morphology tab, select the starting book and ending book, select the type and part of speech.  Then optionally select morphology information to filter by.  Hit the Search button.
+To search, enter the term in the search bar under the morphology tab, select the starting book and ending book, select the type and part of speech.  Then optionally select morphology information to filter by.  Hit the Search button.
 
 The search results will be displayed in the Study window.  
 
