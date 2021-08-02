@@ -86,3 +86,15 @@ The addOHGBiToMorphologySearch config flag controls if the verse from OHGBi Bibl
 
 The maximumOHGBiVersesDisplayedInSearchResult config controls the maximum number of verses to be displayed from OHGBi Bible.
  
+# How-tos
+
+## How to display all the different morphological usages of a particular word
+
+LEXICON:::ConcordanceMorphology:::`Strongs`
+
+Example:
+
+LEXICON:::ConcordanceMorphology:::G2424
+
+This will display all the verses with Jesus in it and group them by case.
+
