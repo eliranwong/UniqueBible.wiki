@@ -20,7 +20,7 @@ You can select interlinear translation from the drop-down menu right under morph
 
 If none is selected, all translations are include by default.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_translation.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/search_morphology_translation.png"  width=800>
 
 # Search with single-line command
 
@@ -62,4 +62,27 @@ You can also search our formatted Concordance modules accessed from Master Contr
 
 3) Press the button "Hebrew / Greek Lexicon" to perform a search.
 
-<img src="https://i.imgur.com/Mvie7gc.png">
+<img src="https://i.imgur.com/Mvie7gc.png" width=800>
+
+# Morphology search tab
+
+You can also do morphology searches from the Morphology search tab.
+
+<img src="https://i.imgur.com/jimEEAG.png" width=800>
+
+The type determines what you search by.  Lexical refers to a Strongs number.  Word is the original language word.  Gloss is the English equivalent word.
+
+Examples of terms to search for using Lexical type: H430, G2316
+
+Examples of terms to search for using Word type: אֱלֹהִ֑ים, Θεός
+
+Examples of terms to search for using Gloss type: god
+
+To search, enter the term in the search bar in the morphology tab, select the starting book and ending book, select the type and part of speech.  Then optionally select morphology information to filter by.  Hit the Search button.
+
+The search results will be displayed in the Study window.  
+
+The addOHGBiToMorphologySearch config flag controls if the verse from OHGBi Bible will also be displayed.
+
+The maximumOHGBiVersesDisplayedInSearchResult config controls the maximum number of verses to be displayed from OHGBi Bible.
+ 
