@@ -24,13 +24,13 @@ If you want to use git instead, see [Using Git](https://github.com/eliranwong/Un
 
 ## Install and run UBA
 
-`UniqueBible/uba.py` (if used git) or `UniqueBible-master/uba.py` (if downloaded zip)
+`UniqueBible/uba.py` (if used git) or `UniqueBible-main/uba.py` (if downloaded zip)
 
 uba.py will perform the following:
 
 1) Set up a virtual environment to run UBA, so to avoid any potential conflict with other python-based software / projects on your device.
 
-2) Install all dependencies required (listed at: https://github.com/eliranwong/UniqueBible/blob/master/requirements.txt)
+2) Install all dependencies required (listed at: https://github.com/eliranwong/UniqueBible/blob/main/requirements.txt)
 
 3) Create application shortcut
 
@@ -76,7 +76,7 @@ https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
 
 # Windows Subsystem for Linux (version 2):
 
-https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
+https://github.com/eliranwong/wsl2/blob/main/bible_apps/desktop.md
 
 # Running telnet-server on Android device
 
