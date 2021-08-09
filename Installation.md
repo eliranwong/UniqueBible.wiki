@@ -16,7 +16,7 @@ If you can run 'python3', then it is already installed.  Make sure it is at leas
 
 Download zip:
 
-https://github.com/eliranwong/UniqueBible/archive/master.zip
+https://github.com/eliranwong/UniqueBible/archive/main.zip
 
 Then unzip it.
 
