@@ -60,19 +60,19 @@ A simple way for importing third-party resources:
 
 In this example, we are importing a MySword book module "Gesenius Hebrew Grammar".
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile1.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_import_3rdpartyfile1.png">
 
 Frome menu, select "Resources > Import 3rd Party Module"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_import_3rdpartyfile2.png">
 
 Select your file type and your file.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile3.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_import_3rdpartyfile3.png">
 
 Wait for the process to be completed.  You can see from the following screenshot, hovering and clicking on bible links work as expected.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile4.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_import_3rdpartyfile4.png">
 
 # Import Multiple 3rd-Party Files in One Go
 
@@ -80,4 +80,4 @@ Wait for the process to be completed.  You can see from the following screenshot
 2) Select from menu "Resources > Import Multiple 3rd Party Modules".
 3) Select the folder containing 3rd-party module files and wait for the conversion to be completed.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_import_3rdpartyfile5.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_import_3rdpartyfile5.png">
