@@ -11,7 +11,7 @@ CREATE TABLE "Details" ("Title"	NVARCHAR(100), "Information" TEXT);
 
 Information column contains the cross reference information.  For example, "Gen 2:9; Gen 3:22-24; Prov 11:30; Prov 13:12; Ezek 31:8"
 
-When you display cross references either through the menu or command, it will display the cross references from the built-on ScrollMapper database and all the custom xref databases.
+When you display cross references either through the menu or command, it will display the cross references from the built-in ScrollMapper database and all the custom xref databases.
 
-There are currently not a lot of third party cross reference databases, but one you can import is [FruchtenbaumOTRev.xrefs.twm](http://www.doctordavet.com/Fruchtenbaum-OTRevelation_ms.zip).
+There are currently not many third party cross reference databases, but one you can import is [FruchtenbaumOTRev.xrefs.twm](http://www.doctordavet.com/Fruchtenbaum-OTRevelation_ms.zip).
 
