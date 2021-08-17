@@ -15,3 +15,11 @@ Examples:
     <ref onclick="document.title='BIBLE:::KJV:::John 3:16'">John 3:16</ref>
 </p>
 ```
+
+### Jumping to an anchor in a book
+
+1. Create anchor tag in target.  (e.g. `<a name="bottom">`)
+
+2. Add link with hash.  (e.g. `<ref onclick="document.title='Book:::notes:::text#bottom'">Bottom</ref>`)
+
+
