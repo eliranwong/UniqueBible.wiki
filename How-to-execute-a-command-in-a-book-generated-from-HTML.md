@@ -20,6 +20,6 @@ Examples:
 
 1. Create anchor tag in target.  (e.g. `<a name="bottom">`)
 
-2. Add link with hash.  (e.g. `<ref onclick="document.title='Book:::notes:::text#bottom'">Bottom</ref>`)
+2. Add link with hash.  (e.g. `<ref onclick="document.title='Book:::notes:::appendix#bottom'">Bottom</ref>`)
 
 
