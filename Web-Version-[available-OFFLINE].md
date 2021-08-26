@@ -78,7 +78,7 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 You should see something like this screenshot for the first run:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/setup_http-server_Android.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/setup_http-server_Android.png">
 
 # Run UBA on the same device
 
