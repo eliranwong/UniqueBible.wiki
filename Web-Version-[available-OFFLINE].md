@@ -110,6 +110,34 @@ To use the web version offline, simply install UBA on your device (mobile, lapto
 
 To share the installed app with other users.  For example, you have your UBA installed on your phone, bring it to a bible study group, and inform others to connect to UBA on your phone using your phone ip or QRcode.
 
+# Copy marvelData folder from desktop to an Android phone
+
+There are various ways to achieve this, below is an example:
+
+(reference: https://wiki.termux.com/wiki/Termux-setup-storage)
+
+1) Run in Termux:
+
+> termux-setup-storage
+
+2) Select "Allow" to allow Termux to access phone storage
+
+3) Connect laptop to an Android phone with a USB cable
+
+4) Enable USB file transfer on your Android phone
+
+5) Copy marvelData folder to, for example, "downloads" folder
+
+6) Run in Termux:
+
+> cd ~
+
+> cd UniqueBible
+
+> mv marvelData marvelData_init
+
+> mv ~/storage/downloads/marvelData/ .
+
 # User Manual
 
 English - <a href="https://www.uniquebible.app/web/english-manual">https://www.uniquebible.app/web/english-manual</a>
