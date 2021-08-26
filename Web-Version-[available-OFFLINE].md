@@ -110,6 +110,12 @@ To use the web version offline, simply install UBA on your device (mobile, lapto
 
 To share the installed app with other users.  For example, you have your UBA installed on your phone, bring it to a bible study group, and inform others to connect to UBA on your phone using your phone ip or QRcode.
 
+# Automation
+
+You may place the following line in file '/data/data/com.termux/files/home/.bashrc':
+
+> python /data/data/com.termux/files/home/UniqueBible/uba.py http-server & disown
+
 # Copy marvelData folder from desktop to an Android phone
 
 There are various ways to achieve this, below is an example:
