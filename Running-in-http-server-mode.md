@@ -36,5 +36,6 @@ To make it easier for people to open their browser, you can use the command "qrc
 
 People can then scan this to open up the link on their phone.  (They must be on the same wifi network for this to work.)
 
+# Further information about running on Android
 
-
+https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
