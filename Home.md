@@ -20,7 +20,7 @@ For iOS / Android users, you may either:
 
 # UniqueBible.app
 
-<img width="750" src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot.png">
+<img width="750" src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot.png">
 
 [More screenshots](https://github.com/eliranwong/UniqueBible/wiki/Screenshots)
 
