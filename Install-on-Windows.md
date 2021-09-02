@@ -60,7 +60,7 @@ To install git,
 
 Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
 
-https://github.com/eliranwong/UniqueBible/archive/master.zip
+https://github.com/eliranwong/UniqueBible/archive/main.zip
 
 # ATTENTION!
 
@@ -68,7 +68,7 @@ https://github.com/eliranwong/UniqueBible/archive/master.zip
 
 <b>INSTRUCTIONS BELOW: Use "Windows PowerShell" instead of "Windows PowerShell (Admin)"!!!</b>
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_powerShell.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_powerShell.png">
 
 # Download UBA & Run
 
@@ -90,11 +90,11 @@ You simply need to download and run.  Everything else will be set up for you aut
 
 A screenshot is provided here, so you may know what to expect during the first-time setup:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_download_and_run.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_download_and_run.png">
 
 UBA should look like this screenshot below the first time you run it:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_1st_screen.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_1st_screen.png">
 
 # Run from Power Shell
 
@@ -108,7 +108,7 @@ An application shortcut "UniqueBibleApp.bat" is generated for you automatically 
 
 You can simply double-click it to run UBA.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_send_to_desktop.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_send_to_desktop.png">
 
 Alternatively,
 
@@ -147,4 +147,4 @@ to
 
 3) Select "Apply" to make changes effective.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/windows_shortcut_property.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_shortcut_property.png">
