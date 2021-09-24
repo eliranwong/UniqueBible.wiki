@@ -10,6 +10,10 @@ See [Using custom fonts with Bibles](https://github.com/eliranwong/UniqueBible/w
 
 Install 64 bit VLC, not 32 bit.  See [VLC is not enabled](https://github.com/eliranwong/UniqueBible/issues/797).  
 
+## How to fix `ModuleNotFoundError: no module name 'github'`?
+
+Use Python 3.8 or higher.  See [#798](https://github.com/eliranwong/UniqueBible/issues/798).
+
 ## Does UBA run in anaconda?
 
 UBA is developed and tested with regular python, so we do not support issues related to anaconda.
