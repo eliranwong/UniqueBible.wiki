@@ -6,6 +6,10 @@ See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Res
 
 See [Using custom fonts with Bibles](https://github.com/eliranwong/UniqueBible/wiki/Using-custom-fonts-with-Bibles).
 
+## I've installed VLC, why can't it play media files?
+
+Install 64 bit VLC, not 32 bit.  See [VLC is not enabled](https://github.com/eliranwong/UniqueBible/issues/797).  
+
 ## Does UBA run in anaconda?
 
 UBA is developed and tested with regular python, so we do not support issues related to anaconda.
