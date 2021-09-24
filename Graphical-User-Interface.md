@@ -58,5 +58,4 @@ We have built a text editor for users to write chapter / verse notes, books or t
 ![screenshot_text_editor](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_text_editor.png)
 
 Read more at:
-
-[https://github.com/eliranwong/UniqueBible/wiki/text_editor](https://github.com/eliranwong/UniqueBible/wiki/text_editor)
+<https://github.com/eliranwong/UniqueBible/wiki/Text-editor>
