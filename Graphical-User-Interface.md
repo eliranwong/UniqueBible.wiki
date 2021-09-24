@@ -10,14 +10,14 @@ We use [Qt (version 5)](https://en.wikipedia.org/wiki/Qt_(software)) to build th
 
 # Layout
 
-![screenshot_top](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_top.png)
+![screenshot_top](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_top.png)
 
 From top to bottom:
 * Menu Bar - Menus on layout, features and information, etc.  Keyboard shortcuts are available for selected items.
 * Main View Toolbar - Toolbar with buttons working on "Main View".  You can read a tooltip for each button by hovering on it.
 * Study View Toolbar - Toolbar with buttons working on "Study View".  You can read a tooltip for each button by hovering on it.
 
-![screenshot_views](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_views.png)
+![screenshot_views](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_views.png)
 
 From left to right:
 * Main View Sidebar - Sidebar with buttons working on "Main View".  You can read a tooltip for each button by hovering on it.
@@ -32,7 +32,7 @@ At the bottom:
 
 UniqueBible.app supports a set of command lines for quick navigation to bible passages or tools.
 
-![screenshot_command_line](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_command_line.png)
+![screenshot_command_line](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_command_line.png)
 
 For details, read:<br>
 [https://github.com/eliranwong/UniqueBible/wiki/command_line](https://github.com/eliranwong/UniqueBible/wiki/command_line)
@@ -41,7 +41,7 @@ For details, read:<br>
 
 You can open a context menu by selecting a word and right-clicking on it.  It provides quick access to our featured tools.
 
-![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_context_menu.png)
+![screenshot_context_menu](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_context_menu.png)
 
 # Hover / Click a Verse Number
 
@@ -49,13 +49,13 @@ Hover a verse to read interlinear on bottom view.
 
 Click to select a verse.  You can then access features specific on the selected verse.  In the following screenshot, John 3:16 is selected.  Content of cross-references relates to John 3:16 only.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_click_hover_verse_no.png" />
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_click_hover_verse_no.png" />
 
 # Text Editor
 
 We have built a text editor for users to write chapter / verse notes, books or training course materials.
 
-![screenshot_text_editor](https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_text_editor.png)
+![screenshot_text_editor](https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_text_editor.png)
 
 Read more at:
 
