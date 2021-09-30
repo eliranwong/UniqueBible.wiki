@@ -147,6 +147,10 @@ Visit [https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/
 
 [Frequently Asked Questions](https://github.com/eliranwong/UniqueBible/wiki/FAQ)
 
+# Video Tutorials
+
+[Video tutorials](https://github.com/eliranwong/UniqueBible/wiki/Video-Tutorials)
+
 # Support 
 
 If you have a general question, [post in the discussions](https://github.com/eliranwong/UniqueBible/discussions).
