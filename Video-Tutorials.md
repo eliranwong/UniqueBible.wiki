@@ -4,6 +4,6 @@
 
 [Introduction to web version interface - Cantonese](https://youtu.be/MIppzD5mWA8)
 
-[Starter menu layout](https://www.youtube.com/watch?v=xHyXM9p5gNI) - How to use a simple many layout for first time users
+[Starter menu layout](https://www.youtube.com/watch?v=xHyXM9p5gNI) - How to use a simple menu layout for first time users
 
 
