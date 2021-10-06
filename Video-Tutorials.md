@@ -2,4 +2,8 @@
 
 [How to install UBA, start the app, and window overview](https://www.youtube.com/watch?v=LF7OKkZTBXo)
 
-[Introduction to web version interface - Contonese](https://youtu.be/MIppzD5mWA8)
+[Introduction to web version interface - Cantonese](https://youtu.be/MIppzD5mWA8)
+
+[Starter menu layout](https://www.youtube.com/watch?v=xHyXM9p5gNI) - How to use a simple many layout for first time users
+
+
