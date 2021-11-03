@@ -20,7 +20,7 @@ SEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
 
 `SEARCH:::KJV:::Christ%Jesus`
 
-`SEARCH:::KJV:::love:::Matt-John, 1Cor, Rev`
+`SEARCH:::KJV_WEB:::love:::Matt-John, 1Cor, Rev`
 
 # REGEX
 
@@ -34,7 +34,7 @@ REGEXSEARCH:::[BIBLE_VERSION(S)]:::[REGEX_PATTERN]:::[BIBLE_BOOKS]
 
 `REGEXSEARCH:::KJV:::God.*?heaven`
 
-`REGEXSEARCH:::KJV:::God.*?temple:::OT`
+`REGEXSEARCH:::KJV_WEB:::God.*?temple:::OT`
 
 # ANDSEARCH
 
@@ -46,7 +46,7 @@ ANDSEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
 
 Words in string should be separated by a pipe
 
-`ANDSEARCH:::KJV:::love|Jesus`
+`ANDSEARCH:::KJV_KJVx:::love|Jesus`
 
 # ORSEARCH
 
@@ -90,7 +90,7 @@ List of books to search
 
 `Matt, Acts, Gal`
 
-`Matt-Luke, Titus`
+`Matt-Luke`
 
 `OT` for all the Old Testament books
 
@@ -99,5 +99,3 @@ List of books to search
 `ALL` for all the books
 
 `OT, Mark, Jude-Rev`
-
-
