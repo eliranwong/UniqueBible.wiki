@@ -22,7 +22,55 @@ SEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
 
 `SEARCH:::KJV:::love:::Matt-John, 1Cor, Rev`
 
+# REGEX
 
+Search by regex pattern.
+
+Note: this is the slowest method to search, but is a very flexible way to find things.
+
+Command:
+
+REGEXSEARCH:::[BIBLE_VERSION(S)]:::[REGEX_PATTERN]:::[BIBLE_BOOKS]
+
+`REGEXSEARCH:::KJV:::God.*?heaven`
+
+`REGEXSEARCH:::KJV:::God.*?temple:::OT`
+
+# ANDSEARCH
+
+Search Bible(s) for combinations of words without taking order into consideration
+
+Command:
+
+ANDSEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
+
+Words in string should be separated by a pipe
+
+`ANDSEARCH:::KJV:::love|Jesus`
+
+# ORSEARCH
+
+Search Bible(s) for verses containing at least on of the words given in a string
+
+Command:
+
+ORSEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
+
+Words in string should be separated by a pipe
+
+`ORSEARCH:::KJV:::love|Jesus`
+
+# ADVANCEDSEARCH
+
+Search Bible(s) with a sql string
+
+Command:
+
+ADVANCEDSEARCH:::[BIBLE_VERSION(S)]:::[LOOK_UP_STRING]:::[BIBLE_BOOKS]
+
+`ADVANCEDSEARCH:::KJV:::Book = 1 AND Scripture LIKE '%love%'`
+
+`ADVANCEDSEARCH:::KJV:::Scripture LIKE "%love%" AND Scripture LIKE "%Jesus%"`
 
 ## [BIBLE_VERSION(S)]
 
