@@ -8,11 +8,9 @@ This feature is created for downloading sermons, worship songs, training classes
 
 # Installation 
 
-See <https://www.ffmpeg.org/download.html> on how to install ffmpeg
+yt-dlp should install automatically when running UBA on Linux and Mac.  For Windows, it will need to be manually installed.  See <https://github.com/yt-dlp/yt-dlp> on how to install yt-dlp manually.
 
-If you do not have 'ffmpeg' installed, you can still download YouTube videos but you cannot convert them to mp3 audio files.
-
-yt-dlp should install automatically when running UBA, but if it is not able to, see <https://github.com/yt-dlp/yt-dlp> on how to install yt-dlp manually.
+See <https://www.ffmpeg.org/download.html> on how to install ffmpeg.  If you do not have 'ffmpeg' installed, you can still download YouTube videos but you cannot convert them to mp3 audio files.
 
 # Built-in YouTube Browser
 
