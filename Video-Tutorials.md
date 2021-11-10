@@ -10,6 +10,9 @@
 
 [Top toolbars](https://www.youtube.com/watch?v=AQh1M-VnlLc)
 
+[Side toolbars](https://www.youtube.com/watch?v=0guJakWHt8w)
+
+
 
 
 
