@@ -47,7 +47,7 @@ Open a "New" Bible Topic File, by either one of the following mehtods:
 
 * As you may see below, individual files become chapters of the created books.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_book_from_notes7.png"/>
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_book_from_notes7.png"/>
 
 There are several advantages to create an UniqueBible.app book module, e.g.:
 
