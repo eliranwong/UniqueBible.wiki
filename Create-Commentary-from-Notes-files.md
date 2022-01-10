@@ -8,8 +8,8 @@ Open a "New" Note file.
 
 # Step 3 - Create Individual Chapters
 
-* Name the file as [book name]_[chapter]  (Examples: Gen_1, 1 Cor_13)
-* If the filename does not contain a chapter and is only the name of the book, it will be used for the book introduction.
+* Name the file as [book name]_[chapter]  (Examples: Genesis_1.uba, Matthew_28.uba)
+* If the filename does not contain a chapter and is only the name of the book, it will be used for the book introduction. (Example: Exodus.uba)
 
 # Step 4 - Create commentary module
 
