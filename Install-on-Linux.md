@@ -10,7 +10,7 @@ Steps to set up for a fresh installation:
 
 3) Run UBA
 
-# Prepare for Installation
+# Prepare for Installation [Ubuntu / Debian]
 
 <b>Get python ready!</b>
 
@@ -37,6 +37,16 @@ To install git, run on terminal:
 Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
+
+# Prepare for Installation [Arch Linux]
+
+Install tools and dependencies:
+
+> sudo pacman -Syu
+> sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
+> sudo python -m pip install --upgrade pip
+> python -m pip install --upgrade pip
+> python -m pip sip
 
 # Download UBA & Run
 
