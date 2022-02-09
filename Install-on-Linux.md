@@ -43,9 +43,13 @@ https://github.com/eliranwong/UniqueBible/archive/master.zip
 Install tools and dependencies:
 
 > sudo pacman -Syu
+
 > sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
+
 > sudo python -m pip install --upgrade pip
+
 > python -m pip install --upgrade pip
+
 > python -m pip sip
 
 # Download UBA & Run
