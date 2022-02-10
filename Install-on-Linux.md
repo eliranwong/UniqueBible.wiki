@@ -46,12 +46,6 @@ Install tools and dependencies:
 
 > sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
 
-> sudo python -m pip install --upgrade pip
-
-> python -m pip install --upgrade pip
-
-> python -m pip sip
-
 # Download UBA & Run
 
 You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
