@@ -47,6 +47,8 @@ https://docs.docker.com/desktop/windows/install/
 
 notes:
 
+* no need to use "sudo" on macOS.
+
 * check UID and GID with command "id \<user\>", change -e PUID=1000 -e PGID=1000 if necessary.
 
 * /home/\<user\>/development/webtops is the host local path for storing webtop home directory, change it according your own needs.
@@ -55,14 +57,16 @@ notes:
 
 To open Arch Linux webtop, open "localhost:3000" on a web browser.
 
-Open Arch Linux terminal and run:
+To setup, open Arch Linux terminal and run:
 
 > sudo pacman -Syu
 
 > sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
 
-> sudo python -m pip install --upgrade pip
-
 > git clone https://github.com/eliranwong/UniqueBible
 
+To run UBA:
+
 > python3 UniqueBible/uba.py
+
+Note: Running UBA the first time takes extra time to install essential data.
