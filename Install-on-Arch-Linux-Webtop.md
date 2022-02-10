@@ -6,6 +6,8 @@
 
 3) Download and Run UBA
 
+More information about webtops: https://www.linuxserver.io/blog/2021-05-05-meet-webtops-a-linux-desktop-environment-in-your-browser
+
 # 1) Setup docker
 
 On Linux [Debian / Ubuntu]:
