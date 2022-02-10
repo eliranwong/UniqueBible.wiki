@@ -61,7 +61,7 @@ To setup, open Arch Linux terminal and run:
 
 > sudo pacman -Syu
 
-> sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
+> sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqt5-webengine python-qtpy
 
 > git clone https://github.com/eliranwong/UniqueBible
 
@@ -70,3 +70,5 @@ To run UBA:
 > python3 UniqueBible/uba.py
 
 Note: Running UBA the first time takes extra time to install essential data.
+
+For display of Chinese characters and use of input method, read https://github.com/eliranwong/ArchLinuxWebtop/blob/main/README.md#display-of-chinese-characters
