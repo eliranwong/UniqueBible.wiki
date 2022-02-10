@@ -44,7 +44,7 @@ Install tools and dependencies:
 
 > sudo pacman -Syu
 
-> sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqtwebengine python-qtpy
+> sudo pacman -S gcc git python-pip python-pyqt5 python-pyqt5-sip python-pyqt5-webengine python-qtpy
 
 # Download UBA & Run
 
