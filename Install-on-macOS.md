@@ -30,6 +30,14 @@ We have a tested example on installing UBA on macOS Big Sur:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur
 
+# Installation via webtop
+
+Setup and maintenance of UBA are more consistent across difference macOS versions through webtop:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-on-Arch-Linux-Webtop
+
+If none of the methods mentioned on this page work for you, you should try webtop.  Notes in the above link is written especially for macOS users.
+
 # Prepare for Installation
 
 <b>Get python ready!</b>
