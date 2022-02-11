@@ -1,3 +1,5 @@
+More details are given in https://github.com/eliranwong/ArchLinuxWebtop/blob/main/README.md, especially for Apple macOS users.
+
 # To Run UBA on Arch Linux Webtop
 
 1) Setup docker
