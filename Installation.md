@@ -1,3 +1,27 @@
+# Recommendations
+
+There are several different ways to install Unique Bible App.  We would like to give you a quick overview on what are the easiest way on each platform, in our opinion:
+
+Windows - use of choco makes UBA installation in Windows straightforward, read:
+
+> https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
+
+macOS (version 10.15 or newer with Intel chip) - webtop version is better unless you know very well how to manage python library, packages and dependencies on macOS.  For webtop version, read:
+
+> https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
+
+<b>macOS (Apple chip, e.g. M1)</b> - definitely webtop version is the best option, read:
+
+https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
+
+<b>Chrome OS</b> - web version can save you time from installing decencies yourself, read:
+
+> https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
+
+though direct setup of UBA in ChromeOS Linux container is not difficult:
+
+> https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
+
 # News! Unique Bible App Webtop Version
 
 Simple to install! Great for Bible Study!
