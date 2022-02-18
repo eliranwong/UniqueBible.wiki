@@ -1,3 +1,13 @@
+# News! Unique Bible App Webtop Version
+
+Simple to install! Great for Bible Study!
+
+Read more at: https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED!
+
+# Installing Unique Bible App
+
+There are several different ways to install or set up Unique Bible App.  Webtop version is the easiest way that we recommend for most users.  The installation instructions presented below were written for technical users.  These may be challenging to some.  We would like to recommend our newly released webtop version to you.  Please refer to the link given above.
+
 # Steps
 
 1) [Install Python3](https://github.com/eliranwong/UniqueBible/wiki/Installation#download-uba)
