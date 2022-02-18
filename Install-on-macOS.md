@@ -1,3 +1,13 @@
+# News! Unique Bible App Webtop Version
+
+Simple to install! Great for Bible Study!
+
+https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
+
+The have pack everything you needed to run Unique Bible App in our webtop version.  MacOS with Intel and Apple chip, e.g. M1, are supported.
+
+The notes below were written for technical users some time ago.  If they do not work for you, you may try our webtop version just mentioned above.
+
 # Set up "Unique Bible App" on macOS
 
 Basically, you simply need to download UBA and run it if you have Python and git in place.
