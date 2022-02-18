@@ -38,6 +38,24 @@ for experienced Linux users, the following method may be more straightforward:
 
 > https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
 
+# Android
+
+Full desktop GUI may not fit a small mobile screen, web version may be a good choice for you:
+
+> https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
+
+# Android / iOS apps
+
+We have written a few Android / iOS apps, which has limited functions compared to our desktop version.
+
+> https://github.com/eliranwong/UniqueBible/wiki/Android-iOS-Version
+
+# Online
+
+If internet access is not an issue to you, you may want to check one of our web versions at Gospel Church (UK):
+
+> https://bible.gospelchurch.uk
+
 # A Note on Storage Requirement
 
 Though webtop version is easier to be installed on most OSs, it requires more storage space than other installation methods do.
