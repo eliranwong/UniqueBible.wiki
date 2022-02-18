@@ -2,7 +2,7 @@
 
 Simple to install! Great for Bible Study!
 
-Read more at: https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED!
+Read more at: https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
 
 # Installing Unique Bible App
 
