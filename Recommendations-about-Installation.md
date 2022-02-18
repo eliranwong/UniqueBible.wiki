@@ -36,7 +36,7 @@ webtop version may save users time from handling dependencies and give a more un
 
 for experienced Linux users, the following method may be more straightforward:
 
-https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
+> https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux
 
 # A Note on Storage Requirement
 
