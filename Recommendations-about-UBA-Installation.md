@@ -1,4 +1,4 @@
-There are several different ways to install Unique Bible App.  We would like to give you a quick overview on what is the easiest way on each platform, in our opinion:
+There are several different ways to install Unique Bible App.  We would like to give you a quick overview on what, in our opinions, is the easiest installation method on each platform:
 
 # Windows
 
