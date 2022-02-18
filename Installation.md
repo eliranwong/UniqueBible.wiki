@@ -1,6 +1,6 @@
 # Our Recommendations
 
-Even a single operation systems, there may be various different ways to get Unique Bible App installed.  UBA users may be confused with various possibilities.  To help you start it quick, we give our recommendations for different platforms at:
+Even on a single operation systems, there are various different ways to get Unique Bible App installed.  This may make it difficult for new UBA users to choose an installation method.  To help you start it quick, we give our recommendations for different platforms at:
 
 https://github.com/eliranwong/UniqueBible/wiki/Recommendations-for-Different-Platforms
 
