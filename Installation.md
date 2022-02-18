@@ -1,32 +1,10 @@
-# Recommendations
+# Our Recommendations
 
-There are several different ways to install Unique Bible App.  We would like to give you a quick overview on what are the easiest way on each platform, in our opinion:
+Even a single operation systems, there may be various different ways to get Unique Bible App installed.  UBA users may be confused with various possibilities.  To help you start it quick, we give our recommendations for different platforms at:
 
-<b><u>Windows</u></b> - use of choco makes UBA installation in Windows straightforward, read:
+https://github.com/eliranwong/UniqueBible/wiki/Recommendations-for-Different-Platforms
 
-> https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
-
-<b><u>macOS (version 10.15 or newer with Intel chip)</u></b> - webtop version is better unless you know very well how to manage python library, packages and dependencies on macOS.  For webtop version, read:
-
-> https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
-
-<b><u>macOS (Apple chip, e.g. M1)</u></b> - definitely webtop version is the best option, read:
-
-https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
-
-<b><u>Linux</u></b> - webtop version may save users time from handling dependencies and give a more unified experience across different Linux distributions:
-
-https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
-
-<b><u>Chrome OS</u></b> - web version can save you time from installing decencies yourself, read:
-
-> https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
-
-though direct setup of UBA in ChromeOS Linux container is not difficult:
-
-> https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
-
-Remarks: Though webtop version is easier to be installed on most OSs, it requires more storage space than other installation method.
+You may want to check the link given above before you go through notes below, some of which were written some time ago.
 
 # News! Unique Bible App Webtop Version
 
