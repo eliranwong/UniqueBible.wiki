@@ -34,7 +34,7 @@ https://www.linuxserver.io/blog/2021-05-05-meet-webtops-a-linux-desktop-environm
 
 # Storage Size
 
-You need 11.51GB on your computer to install our webtop version.
+You need 12GB on your computer to install our webtop version.
 
 Yes, it is huge, because we try our best to package everything for you.
 
@@ -90,7 +90,7 @@ To run Unique Bible App, simply open the following url in a web browser:
 
 > localhost:3000
 
-Running Unique Bible App the first time takes extra time before you can load "localhost:3000", as have a script to help you download and setup everything needed for running UniqueBible.app.  During the setup you may see a Terminal app opened and running the setup process.  Please expect to wait for at least 10 minutes for the setup.  This applies to the first run ONLY.  When the setup is finished, Unique Bible App will launch to fill up the web browser.  During the setup, please do not try to launch the app yourself, or it will cause extra delay.
+<b>It takes extra time when Unique Bible App runs the first time</b> before you can load "localhost:3000", as the first run downloads and sets up Unique Bible App latest version.  The first time "localhost:3000" is loaded, you may see a Terminal app opened and running the setup process.  Please expect to wait for around 10 minutes for the setup.  <b>This applies to the first run ONLY</b>.  When the setup is finished, Unique Bible App will automatically launch.  During the setup, please do <b>NOT</b> try to launch the app manually, or it will cause extra delay.
 
 # Touble-shooting "Can't open the page localhost:3000"
 
@@ -140,9 +140,9 @@ In case you want to reload the container, run in host terminal:
 
 > docker restart uniquebibleapp
 
-# Additional GUI apps
+# Input Method & GUI Applications & Window Manager
 
-To facilitate the use of Unique Bible App, we also install a few GUI apps for you, e.g.:
+To facilitate the use of Unique Bible App, we also setup an input method, fcitx, and a few GUI apps, e.g.:
 
 > thunar, gthumb, vlc, geany, vlc
 
@@ -155,6 +155,8 @@ Keyboard shortcuts is avilalble to individual apps, e.g. control+M to hide/show 
 If key combination is same as the host OS, you need to use the virtual keyboard to trigger key combo on webtop.  For example, on macOS, you can use option+TAB to switch between apps on webtop and command+TAB to switch between apps opened on host OS.  On Chrome OS, however, you need to use the virtual keyboard, via the sidemenu button, to trigger alt+TAB, as triggering alt+TAB on physical keyboard switches between apps opened on host OS.
 
 Our webtop uses Openbox as the window manager to handle window applications, like Unique Bible App.  You can use key combo, e.g. to switch between four virtual desktops or applications.  For example, alt+ESCAPE could be useful when you want to view other applications opened and placed behind Unique Bible App, which is running in fullscreen view.  You may refer to https://wiki.debian.org/Openbox#Openbox_default_key_combinations for common key combinations on Openbox.
+
+For more about autostart in Openbox, read http://openbox.org/wiki/Help:Autostart 
 
 # For developers
 
