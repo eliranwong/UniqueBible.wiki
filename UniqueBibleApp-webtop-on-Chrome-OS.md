@@ -2,7 +2,7 @@ On Linux, users simply need to set up docker to run Unique Bible App webtop vers
 
 # Set up Docker
 
-https://dvillalobos.github.io/2020/How-to-install-and-run-Docker-on-a-Chromebook/
+Read this useful post: https://dvillalobos.github.io/2020/How-to-install-and-run-Docker-on-a-Chromebook/
 
 # Set up Unique Bible App webtop version
 
