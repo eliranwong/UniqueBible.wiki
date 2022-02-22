@@ -33,7 +33,7 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 
 <img width="349" alt="TurnWindowsFeaturesOnOrOff" src="https://user-images.githubusercontent.com/25262722/155177862-c1c4c81c-0d96-4bb8-9cf0-beb4cf3688cb.png">
 
-3) Install driver for vGPU.  Choose either one of three options available on https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#prerequisites:
+3) Install driver for vGPU.  Choose either one of three options available on https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#prerequisites according to your computer GPU:
 
 * Intel GPU driver for WSL
 * GPU driver for WSL
