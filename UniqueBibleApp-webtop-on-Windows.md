@@ -18,6 +18,11 @@ However, if you appreciate some extra features only available on webtop version,
 
 Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL version 2 AND docker first.
 
+# Windows version required
+
+* Windows 11 64-bit: Home or Pro version 21H2 or higher, or Enterprise or Education version 21H2 or higher.
+* Windows 10 64-bit: Home or Pro 2004 (build 19041) or higher, or Enterprise or Education 1909 (build 18363) or higher.
+
 # Set up WSL version 2
 
 1) Search on Windows "Turn Windows Features On or Off"
@@ -57,6 +62,8 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 > wsl
 
 > sudo docker run -d --name=uniquebibleapp --security-opt seccomp=unconfined -e PUID=1000 -e PGID=1000 -e TZ=Europe/London -e SUBFOLDER=/ -e KEYBOARD=en-gb-qwerty -p 3000:3000 -v ~/uniquebibleapp-webtop:/config -v /var/run/docker.sock:/var/run/docker.sock --shm-size="1gb" --restart unless-stopped eliranwong/uniquebibleapp
+
+You should see:
 
 <img width="960" alt="Screenshot 2022-02-22 161747" src="https://user-images.githubusercontent.com/25262722/155177872-90e1b29a-1d40-4852-afac-4549399c8325.png">
 
