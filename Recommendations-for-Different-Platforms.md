@@ -6,6 +6,10 @@ use of choco makes UBA installation in Windows straightforward, read:
 
 > https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows
 
+if you prefer running webtop version on Windows, read:
+
+> https://github.com/eliranwong/UniqueBible/wiki/UniqueBibleApp-webtop-on-Windows
+
 # macOS (version 10.15 or newer with Intel chip)
 
 webtop version is better unless you know very well how to manage python library, packages and dependencies on macOS.  In addition, handling python on macOS is not straightforward as in Linux.  For webtop version, read:
