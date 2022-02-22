@@ -148,3 +148,9 @@ to
 3) Select "Apply" to make changes effective.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/windows_shortcut_property.png">
+
+# Alternative
+
+You may also install Unique Bible App webtop version on Windows, read:
+
+https://github.com/eliranwong/UniqueBible/wiki/UniqueBibleApp-webtop-on-Windows
