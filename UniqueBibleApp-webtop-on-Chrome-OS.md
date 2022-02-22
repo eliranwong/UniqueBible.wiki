@@ -1,4 +1,4 @@
-On Linux, users simply need to set up docker to run Unique Bible App webtop version.
+On Chrome OS, users simply need to set up docker to run Unique Bible App webtop version.
 
 # Set up Docker
 
