@@ -1,5 +1,3 @@
-UniqueBibleApp webtop on Windows
-
 This page described how to setup webtop version on Windows.
 
 <b>UniqueBibleApp webtop version</b> is easy to set up if docker is in place.
