@@ -49,7 +49,7 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 
 # Set up docker
 
-1) Download "Docker Desktop for Windows" and run the installer.
+1) Download "Docker Desktop for Windows" from https://docs.docker.com/desktop/windows/install/ and run the installer.
 
 2) Open "Docker Desktop for Windows" at least once and agree to the terms.
 
