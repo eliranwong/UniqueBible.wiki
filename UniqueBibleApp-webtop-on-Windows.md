@@ -42,6 +42,14 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 
 > wsl --shutdown
 
+# Set up docker
+
+1) Download "Docker Desktop for Windows" and run the installer.
+
+2) Open "Docker Desktop for Windows" at least once and agree to the terms.
+
+3) Restart Windows
+
 # Set up Unique Bible App webtop version
 
 1) Open Windows PowerSheell (for general users; not for administrator) and run:
@@ -51,19 +59,12 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 > sudo docker run -d --name=uniquebibleapp --security-opt seccomp=unconfined -e PUID=1000 -e PGID=1000 -e TZ=Europe/London -e SUBFOLDER=/ -e KEYBOARD=en-gb-qwerty -p 3000:3000 -v ~/uniquebibleapp-webtop:/config -v /var/run/docker.sock:/var/run/docker.sock --shm-size="1gb" --restart unless-stopped eliranwong/uniquebibleapp
 
 <img width="960" alt="Screenshot 2022-02-22 161747" src="https://user-images.githubusercontent.com/25262722/155177872-90e1b29a-1d40-4852-afac-4549399c8325.png">
-<img width="960" alt="1st_run" src="https://user-images.githubusercontent.com/25262722/155177867-df9cb148-fa96-4851-a3a9-2ea573ebc809.png">
-
-# Set up docker
-
-1) Download "Docker Desktop for Windows" and run the installer.
-
-2) Open "Docker Desktop for Windows" at least once and agree to the terms.
-
-3) Restart Windows
 
 # To run Unique Bible App webtop version
 
-Open "localhost:3000" on a web browser.
+Open "localhost:3000" on a web browser.  The first run normally takes few minutes for set up.  Once setup is finished, you should see.
+
+<img width="960" alt="1st_run" src="https://user-images.githubusercontent.com/25262722/155177867-df9cb148-fa96-4851-a3a9-2ea573ebc809.png">
 
 # More about Webtop version
 
