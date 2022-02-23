@@ -55,11 +55,15 @@ Therefore, to run Unique Bible App webtop version, users need to set up BOTH WSL
 
 # Set up Unique Bible App webtop version
 
-1) Open Windows PowerSheell (for general users; not for administrator) and run:
+1) Open Windows PowerShell (for general users; not for administrator) and run:
 
 > wsl
-
+>
 > sudo docker run -d --name=uniquebibleapp --security-opt seccomp=unconfined -e PUID=1000 -e PGID=1000 -e TZ=Europe/London -e SUBFOLDER=/ -e KEYBOARD=en-gb-qwerty -p 3000:3000 -v ~/uniquebibleapp-webtop:/config -v /var/run/docker.sock:/var/run/docker.sock --shm-size="1gb" --restart unless-stopped eliranwong/uniquebibleapp
+
+or can try without sudo command:
+
+> docker run -d --name=uniquebibleapp --security-opt seccomp=unconfined -e PUID=1000 -e PGID=1000 -e TZ=Europe/London -e SUBFOLDER=/ -e KEYBOARD=en-gb-qwerty -p 3000:3000 -v ~/uniquebibleapp-webtop:/config -v /var/run/docker.sock:/var/run/docker.sock --shm-size="1gb" --restart unless-stopped eliranwong/uniquebibleapp
 
 You should see:
 
@@ -67,9 +71,10 @@ You should see:
 
 # To run Unique Bible App webtop version
 
-Open "localhost:3000" on a web browser.  The first run normally takes few minutes for set up.  Once setup is finished, you should see.
+Open [localhost:3000](http://localhost:3000/) on a web browser.  The first run normally takes few minutes for set up.  Once setup is finished, you should see.
 
 <img width="960" alt="1st_run" src="https://user-images.githubusercontent.com/25262722/155177867-df9cb148-fa96-4851-a3a9-2ea573ebc809.png">
+
 
 # More about Webtop version
 
