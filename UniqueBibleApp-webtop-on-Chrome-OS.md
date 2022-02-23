@@ -8,7 +8,7 @@ To run UniqueBibleApp webtop version with docker on Chrome OS, you need to enabl
 
 ![Screenshot 2022-02-23 12 16 45 PM](https://user-images.githubusercontent.com/25262722/155322992-f8288f54-1b20-4bfe-8760-38fc02657b49.png)
 
-2) When you walk through the instructions, change the Linux container disk size from default 10GB to at least 20GB.  If you need to install lots of customised modules, you may want to make more room for them.
+2) When you walk through the instructions, change the Linux container disk size from default 10GB to at least 20GB [a fresh installation takes 15GB.  20GB could leave some room of customised modules.].  If you need to install lots of customised modules, you may want to make more room for them.
 
 ![Screenshot 2022-02-23 12 26 16 PM](https://user-images.githubusercontent.com/25262722/155322998-f7f90a81-cfc9-4984-a266-aa5fef7e6462.png)
 
