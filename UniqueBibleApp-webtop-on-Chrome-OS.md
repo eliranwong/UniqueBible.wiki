@@ -1,14 +1,46 @@
 On Chrome OS, users simply need to set up docker to run Unique Bible App webtop version.
 
-# Set up Docker
+# Set up Linux Container
 
-Read this useful post: https://dvillalobos.github.io/2020/How-to-install-and-run-Docker-on-a-Chromebook/
+To run UniqueBibleApp webtop version with docker on Chrome OS, you need to enable Linux container FIRST!
+
+1) Go to Settings and search "Linux" and click "Turn on" right next to Linux development environment.
 
 ![Screenshot 2022-02-23 12 16 45 PM](https://user-images.githubusercontent.com/25262722/155322992-f8288f54-1b20-4bfe-8760-38fc02657b49.png)
+
+2) When you walk through the instructions, change the Linux container disk size from default 10GB to at least 20GB.  If you need to install lots of customised modules, you may want to make more room for them.
+
 ![Screenshot 2022-02-23 12 17 49 PM](https://user-images.githubusercontent.com/25262722/155322995-909e6043-6b1b-49d6-9d15-b9193629cea8.png)
+
+3) Simply wait until the setup process is finished.
+
 ![Screenshot 2022-02-23 12 26 16 PM](https://user-images.githubusercontent.com/25262722/155322998-f7f90a81-cfc9-4984-a266-aa5fef7e6462.png)
 
+When it is finished, a Linux terminal app will be launched, with which you can proceed to the next step.
+
+You may read more about Chrome OS Linux at: https://github.com/eliranwong/ChromeOSLinux
+
+# Set up Docker
+
+Run on Linux terminal:
+
+> sudo apt update & sudo apt dist-upgrade
+
+> sudo apt install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+
+> curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -
+
+> sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
+
+> sudo apt update & sudo apt dist-upgrade
+
+> sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+Read more about it from this useful post: https://dvillalobos.github.io/2020/How-to-install-and-run-Docker-on-a-Chromebook/
+
 # Set up Unique Bible App webtop version
+
+<b>IMPORTANT! Before you proceed, make sure you set at least 20 GB disk space for your Linux container as mentioned above.  In case you have not change the default 10GB, you can change it from settings [search "Linux" and you will see the option].</b>
 
 Run in Linux terminal:
 
