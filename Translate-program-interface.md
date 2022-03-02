@@ -12,29 +12,29 @@ To translate the program interface.  You need to install a python package called
 
 From menu bar, select "Configure my Language".
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_1a.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_1a.png">
 
 Select your favourite language from the dialog box.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_1b.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_1b.png">
 
 # Step 2 - Translate
 
 From menu bar, select "Translate Program Interface my Language".
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_2.png">
 
 # Step 3 - Restart
 
 A dialog box comes up when the translation is finished.  You then need a restart of the application to apply the changes.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_3.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_3.png">
 
 # Step 4 - Toogle between Default English and your Language
 
 You can easlity toogle the translation between the default English one and your language.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_4.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_4.png">
 
 # [OPTIONAL] Customise  / Improve Interface Translation
 
@@ -42,7 +42,7 @@ You can use a text editor to edit the values of dictionary "translation" located
 
 In the following example, we edited the value of "menu1_setChineseFont":
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translate_interface_customise.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translate_interface_customise.png">
 
 # How to add new interface items available after translation feature is run?
 
