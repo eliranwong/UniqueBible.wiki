@@ -21,19 +21,19 @@ To enable IBM-Watson Language Trans:
 3) Go to Menu > Resource list > Service > Language Translator (You may see screenshots we placed below.)
 4) Copy the values "API key" and "URL" for the next step
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_1.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/ibm-watson_1.png">
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/ibm-watson_2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/ibm-watson_2.png">
 
 # Enter your Credentials
 
 Open a dialog window to enter your credentials via Focus menu layout > UniqueBible > Language Settings > Enter Credentials
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials1.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/watson_enter_credentials1.png">
 
 After the dialog is opened, you can PASTE your API key and URL into corresponding fields.  You can even edit "Version" if you use a different one.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/watson_enter_credentials2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/watson_enter_credentials2.png">
 
 Select "OK" after you enter your credentials.
 
@@ -43,7 +43,7 @@ To specify your preferred language for translation, on Focus menu layout, open l
 
 UniqueBible > Language Settings > Watson Translator > Target Language for Translation
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_select_target_language.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translator_select_target_language.png">
 
 # Config flag "autoCopyTranslateResult"
 
@@ -69,7 +69,7 @@ You can skip specifying language codes.  By doing this the app uses the "Target 
 
 If you have config flag "autoCopyTranslationResult" enabled (it is enabled by default), translation result is automatically copy to clipboard so that you can paste where you like.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_command.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translator_command.png">
 
 # Right-click Context Menu
 
@@ -79,7 +79,7 @@ First, specify a target language for translation (read description above).
 
 2) Right-click and select "Translate into [your_language]"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_context_menu.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translator_context_menu.png">
 
 # Note Editor
 
@@ -93,4 +93,4 @@ You can access Watson translator service from Text Utility toolbar on Note Edito
 
 4) Press the button "Translate into"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/translator_note_editor.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/translator_note_editor.png">
