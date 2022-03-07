@@ -20,7 +20,7 @@ You can access these plugins through the main menu.
 
 It is only visible after you turn on "enablePlugsins" mentioned above.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/notes_backup_plugin.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/notes_backup_plugin.png">
 
 # Automate Restoration on Startup
 
@@ -50,31 +50,31 @@ Go to: https://developers.google.com/drive/api/v3/quickstart/python
 
 <b>Select "Enable the Drive API"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes1.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes1.png">
 
 <b>Select "Next"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes2.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes2.png">
 
 <b>Select "Desktop app" and "Create"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes3.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes3.png">
 
 <b>Select "Download Client Configurations</b>
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes4.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes4.png">
 
 # credentials.json
 
 Locate the file "credentials.json" from your Download folder and move it to <b>UniqueBible root directory</b>.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes5.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes5.png">
 
 # The 1st Run
 
 <b>Choose your google account
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes6.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes6.png">
 
 <b>Select "Advanced"
 
@@ -84,16 +84,16 @@ Locate the file "credentials.json" from your Download folder and move it to <b>U
 
 (UBA does NOT collect your data.)
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes7.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes7.png">
 
 <b>Select "Go to ..."
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes8.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes8.png">
 
 <b>Select "Allow"</b>
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes9.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes9.png">
 
 <b>Select "Allow"</b>
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/GDrive_notes10.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes10.png">
