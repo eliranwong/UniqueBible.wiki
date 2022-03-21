@@ -44,6 +44,14 @@ Open NET and click the &#9834; button, right next to each chapter or verse numbe
 
 # Toggle "Read through the Rest of the Chapter"
 
+For different study purposes, UBA can either read a single verse or the rest of the opened chapter started from a particular verse.  
+
+Users can toggle between these two options via Focus / Aleph menu layout.
+
+For example, in Focus menu layout, Bible > Toggle Features > Read through the Rest of the Chapter.
+
+<img width="693" alt="Screenshot 2022-03-21 at 21 35 16" src="https://user-images.githubusercontent.com/25262722/159367757-362615ee-b9a5-44af-bd4e-6f0510bd159a.png">
+
 # Chapter-based Audio Bibles
 
 Unique Bible App also supports common chapter-based audio bibles.
