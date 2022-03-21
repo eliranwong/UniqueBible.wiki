@@ -30,7 +30,9 @@ So far, we have the following verse-by-verse audio bibles published:
 
 # Integration with Unique Bible App
 
-Download from menu > Resources > Add > GitHub Bible MP3 Files:
+All published verse-by-verse bible audio published by Unique Bible App team are integrated into Unique Bible App.
+
+Users can download, for example NET audio, from menu > Resources > Add > GitHub Bible MP3 Files:
 
 <img width="350" alt="Screenshot 2022-03-11 at 11 35 52" src="https://user-images.githubusercontent.com/25262722/157859994-61f4eec3-d67d-414f-8e23-1bb8e67eae94.png">
 
