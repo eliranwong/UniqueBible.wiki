@@ -10,8 +10,8 @@ Therefore, verse-by-verse bible audio are much more flexible for use.  It is als
 
 So far, we have the following verse-by-verse audio bibles published:
 
-    <a href="https://github.com/eliranwong/MP3_AmericanStandardVersion_american">American Standard Version (American accent)</a><br>
-    <a href="https://github.com/eliranwong/MP3_BereanStudyBible_american">Berean Study Bible (American accent)</a><br>
+<a href="https://github.com/eliranwong/MP3_AmericanStandardVersion_american">American Standard Version (American accent)</a><br>
+<a href="https://github.com/eliranwong/MP3_BereanStudyBible_american">Berean Study Bible (American accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_BereanStudyBible_british">Berean Study Bible (British accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_BibleInBasicEnglish_british">Bible in Basic English (British accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_ChineseUnionVersion_cantonese">Chinese Union Version (Cantonese)</a><br>
