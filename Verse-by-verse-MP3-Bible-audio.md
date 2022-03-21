@@ -44,7 +44,11 @@ Open NET and click the &#9834; button, right next to each chapter or verse numbe
 
 # Toggle "Read through the Rest of the Chapter"
 
-For different study purposes, UBA can either read a single verse or the rest of the opened chapter started from a particular verse.  
+For different study purposes, UBA can either read a single verse or the rest of the opened chapter starting from a particular verse.  
+
+By toggling the options, either &#119136; or &#119137; is displayed right next to a verse number.
+
+Click &#119136; to read a single verse once.  Click &#119137; to read the rest of the opened chapter starting from a particular verse.
 
 Users can toggle between these two options via Focus / Aleph menu layout.
 
