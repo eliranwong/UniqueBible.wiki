@@ -19,6 +19,7 @@ So far, we have the following verse-by-verse audio bibles published:
     <a href="https://github.com/eliranwong/MP3_EnglishRevisedVersion_british">English Revised Version (British accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_InternationalStandardVersion_american">International Standard Version (American accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_InternationalStandardVersion_british">International Standard Version (British accent)</a><br>
+    <a href="https://github.com/eliranwong/MP3_KingJamesVersion_american">King James Version (American accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_KingJamesVersion_british">King James Version (British accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_LexhamEnglishBible_american">Lexham English Bible (American accent)</a><br>
     <a href="https://github.com/eliranwong/MP3_LexhamEnglishBible_british">Lexham English Bible (British accent)</a><br>
