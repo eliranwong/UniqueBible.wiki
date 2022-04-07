@@ -21,7 +21,7 @@ To download, go to menu: Resources > Add > GitHub Bible MP3 Files, select "BHS5 
 
 # Integration into various UBA features:
 
-Word-by-word Hebrew and Greek audio is integrated into various Unique Bible App features, e.g. Word, Words, Translations, Discourse, etc.
+Word-by-word Hebrew and Greek audio is integrated into various Unique Bible App features, e.g. Instant lookup, Word, Words, Translations, Discourse, etc.
 
 # Integration into Marvel Bibles:
 
@@ -35,7 +35,17 @@ Word-by-word Hebrew and Greek audio is also integrated into marvel bibles:
 * MPB - Marvel Parallel Bible
 * MAB - Marvel Annotated Bible
 
-With "Focus menu layout", users can toggle the display of audio links by shortcut combination, "Shift + Ctrl + A".
+# Shortcut Combination
+
+"Focus menu layout" users may find two sets of shortcut combinations useful to work with word-by-word Hebrew & Greek audio:
+
+1) "Shift + Ctrl + A"
+
+Toggle the display of Hebrew & Greek word audio links in marvel bibles.
+
+2) "Shift + Ctrl + ="
+
+Enable or disable "Instant lookup".  "Instant look" shows information, including Hebrew / Greek word audio links, about a Hebrew or Greek word in marvel bibles when users hover on a particular word.  To lock the "Instant lookup" content on a particular word, without being changed by hovering other words, you may disable "Instant lookup" by using this shortcut combination, right after you hover the word you want to study.  You may later enable "Instant lookup" again using the same shortcut combination.
 
 # Verse-by-verse Hebrew & Greek Audio
 
