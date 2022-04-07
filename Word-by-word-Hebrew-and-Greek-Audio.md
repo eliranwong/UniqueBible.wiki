@@ -25,6 +25,14 @@ Word-by-word Hebrew and Greek audio is integrated into various Unique Bible App 
 
 # Integration into Marvel Bibles:
 
-Word-by-word Hebrew and Greek audio is also integrated into marvel bibles, MOB, MIB, MAB, MPB and MTB.
+Word-by-word Hebrew and Greek audio is also integrated into marvel bibles:
+
+* OHGB - Open Hebrew Greek Bible
+* OHGBi - Open Hebrew Greek Bible (interlinear)
+* MOB - Marvel Original Bible
+* MIB - Marvel Interlinear Bible
+* MTB - Marvel Trilingual Bible
+* MPB - Marvel Parallel Bible
+* MAB - Marvel Annotated Bible
 
 With "Focus menu layout", users can toggle the display of audio links by shortcut combination, "Shift + Ctrl + A".
