@@ -120,6 +120,7 @@ UBA can import modules from other formats such as e-Sword, MySword, MyBible, OSI
 ## Audio/Visual/Media
 
 * [Bible Audio](https://github.com/eliranwong/UniqueBible/wiki/Verse-by-verse-MP3-Bible-audio)
+* [Hebrew & Greek Audio](https://github.com/eliranwong/UniqueBible/wiki/Word-by-word-Hebrew-and-Greek-Audio)
 * [Bible maps](https://github.com/eliranwong/UniqueBible/wiki/Bible-maps)
 * [Translate program interface](https://github.com/eliranwong/UniqueBible/wiki/Translate-program-interface)
 * [Download Youtube audio video](https://github.com/eliranwong/UniqueBible/wiki/Download-Youtube-audio-video)
