@@ -36,3 +36,21 @@ Word-by-word Hebrew and Greek audio is also integrated into marvel bibles:
 * MAB - Marvel Annotated Bible
 
 With "Focus menu layout", users can toggle the display of audio links by shortcut combination, "Shift + Ctrl + A".
+
+# Verse-by-verse Hebrew & Greek Audio
+
+We also have verse-by-verse Hebrew & Greek audio.
+
+On "Focus" menu layout, users can download the following modules from Resources > Add > GitHub Bible MP3 Files:
+
+* OHGB (Hebrew & Greek; fast; verse-by-verse)
+* OHGB (Hebrew & Greek; slow; verse-by-verse)
+* WLC (Hebrew; fast; verse-by-verse) [upcoming]
+* WLC (Hebrew; slow; verse-by-verse) [upcoming]
+* SBLGNT (Greek; fast; verse-by-verse) [upcoming]
+* SBLGNT (Greek; slow; verse-by-verse) [upcoming]
+* LXX (Greek; verse-by-verse) [upcoming]
+
+Find more details about verse-by-verse bible audio at:
+
+https://github.com/eliranwong/UniqueBible/wiki/Verse-by-verse-MP3-Bible-audio
