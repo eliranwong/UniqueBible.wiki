@@ -14,7 +14,7 @@ This apply to setup of public server, local server, or running UBA on Android wi
 
 Check for available audio bibles, for examples, repositories starting from "MP3_" at https://github.com/eliranwong?tab=repositories
 
-For example, to install KJV (British accents)
+For example, to install KJV (British accent)
 
 > cd UniqueBible/audio/bibles
 
