@@ -54,6 +54,6 @@ You may have multiple files for a plugin and some of which are shared library fi
 
 You can do this by placing them into a sub-folder. Python files placed inside a sub-folder within the directory "plugins/context/" are not displayed on context menu.
 
-# A Real Examples
+# Real Examples
 
 https://github.com/eliranwong/UniqueBible/tree/master/plugins/context
