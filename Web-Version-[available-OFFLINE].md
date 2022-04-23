@@ -148,6 +148,10 @@ There are various ways to achieve this, below is an example:
 
 English - <a href="https://www.uniquebible.app/web/english-manual">https://www.uniquebible.app/web/english-manual</a>
 
+# Setup Bible Audio in Http-server
+
+https://github.com/eliranwong/UniqueBible/wiki/Set-up-bible-audio-on-Http-server
+
 # To Developers
 
 If you run an UBA http-server for multiple-users, it is better to set both config.developer and config.webFullAccess to False for security reasons.
