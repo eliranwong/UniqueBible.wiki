@@ -36,6 +36,14 @@ A context plugin could be as simple as below, to display selected text in a dial
 
 > config.mainWindow.displayMessage(config.pluginContext)
 
+# Another example
+
+The following two lines print all html codes:
+
+import config
+
+config.contextSource.page().toHtml(print)
+
 # Use as a Shortcut
 
 You may use context plugin as a shortcut to a particular resource, e.g.
