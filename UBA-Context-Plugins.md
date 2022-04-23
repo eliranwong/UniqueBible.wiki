@@ -40,9 +40,9 @@ A context plugin could be as simple as below, to display selected text in a dial
 
 The following two lines print all html codes:
 
-import config
+> import config
 
-config.contextSource.page().toHtml(print)
+> config.contextSource.page().toHtml(print)
 
 # Use as a Shortcut
 
