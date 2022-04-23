@@ -39,3 +39,7 @@ For example, to install KJV (British accent)
 > cd UniqueBible/htmlResources
 
 > ln -s ../audio/ audio
+
+# Online Example
+
+https://bible.gospelchurch.uk/index.html?cmd=.audio
