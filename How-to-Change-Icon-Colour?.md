@@ -1,0 +1,57 @@
+# Material Menu Layout ONLY
+
+Icon colour customisation is available only if you use Material menu layout.
+
+To proceed, first make sure you are using Material menu layout.
+
+Select "Material" from menu layout options as shown below:
+
+<img width="665" alt="Screenshot 2022-04-27 at 21 46 16" src="https://user-images.githubusercontent.com/25262722/165627996-f5472a32-97d3-4267-af8b-b3af68eeccb8.png">
+
+# Basics
+
+Colour appearance of Material menu layout icons are controlled by the following configuration values.
+
+materialIconMaskColor - Use this color for masking material icon.
+
+maskBackground - Either mask background or foreground color of material icon. Set True to mask background color. Set False to mask foreground color.
+
+pushButtonBackgroundColor - Push button background color in 'material' menu layout.
+
+pushButtonForegroundColor - Push button foreground color in 'material' menu layout.
+
+pushButtonBackgroundColorHover - Push button background color in 'material' menu layout, when a button is hovered.
+
+pushButtonForegroundColorHover - Push button foreground color in 'material' menu layout, when a button is hovered.
+
+pushButtonBackgroundColorPressed - Push button background color in 'material' menu layout, when a button is pressed.
+
+pushButtonForegroundColorPressed - Push button foreground color in 'material' menu layout, when a button is pressed.
+
+# An Example
+
+To make a colour change, you need to edit the configuration file, UniqueBible/config.py.
+
+1) Make sure you quit UniqueBible app first before you edit the configuration file "config.py".
+
+2) Locate the following default values in the file "config.py"
+
+> materialIconMaskColor = '#e7e7e7'<br>
+> maskBackground = True<br>
+> pushButtonBackgroundColor = '#e7e7e7'<br>
+> pushButtonForegroundColor = 'black'<br>
+> pushButtonBackgroundColorHover = '#f8f8a0'<br>
+> pushButtonForegroundColorHover = 'black'<br>
+> pushButtonBackgroundColorPressed = '#a2a934'<br>
+> pushButtonForegroundColorPressed = 'white'
+
+<img width="970" alt="Screenshot 2022-04-27 at 21 44 50" src="https://user-images.githubusercontent.com/25262722/165627800-b2ea0723-865d-46ab-acdd-8b092d5d07f4.png">
+
+3) The following modification changes the icon background colour to black and foreground colour to red:
+
+> materialIconMaskColor = 'red'<br>
+> maskBackground = False<br>
+> pushButtonBackgroundColor = 'black'<br>
+> pushButtonForegroundColor = 'red'
+
+<img width="1002" alt="Screenshot 2022-04-27 at 21 41 24" src="https://user-images.githubusercontent.com/25262722/165627820-9c583836-cc78-45cb-857b-3228776641f2.png">
