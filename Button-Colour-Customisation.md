@@ -55,3 +55,18 @@ To make a colour change, you need to edit the configuration file, UniqueBible/co
 > pushButtonForegroundColor = 'red'
 
 <img width="1002" alt="Screenshot 2022-04-27 at 21 41 24" src="https://user-images.githubusercontent.com/25262722/165627820-9c583836-cc78-45cb-857b-3228776641f2.png">
+
+# Graphical User Interface GUI
+
+You can edit the settings via a GUI dialog available in Material menu layout:
+
+UniqueBible > UBA Preferences > General > Button Colour Customisation
+
+<img width="820" alt="Screenshot 2022-05-02 at 23 12 52" src="https://user-images.githubusercontent.com/25262722/166335926-5f4b279b-d3dd-4fb9-a8f2-7fd9cae8dfbc.png">
+
+Select the button on the left side to change each colour setting.
+
+<img width="498" alt="Screenshot 2022-05-02 at 23 15 07" src="https://user-images.githubusercontent.com/25262722/166335945-7d2d8ada-0f9b-417f-9939-bc58e429fd9b.png">
+
+
+
