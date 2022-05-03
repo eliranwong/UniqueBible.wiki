@@ -68,5 +68,11 @@ Select the button on the left side to change each colour setting.
 
 <img width="498" alt="Screenshot 2022-05-02 at 23 15 07" src="https://user-images.githubusercontent.com/25262722/166335945-7d2d8ada-0f9b-417f-9939-bc58e429fd9b.png">
 
+You can select a colour simply with a mouse click or enter manually if you know actually what you want.
 
+<img width="538" alt="Screenshot 2022-05-03 at 12 14 39" src="https://user-images.githubusercontent.com/25262722/166458284-e6c94ea2-898c-41c1-8269-61c4039c180d.png">
+
+An example of changing colours with GUI dialog.
+
+<img width="1061" alt="Screenshot 2022-05-03 at 12 13 30" src="https://user-images.githubusercontent.com/25262722/166458263-00e140ba-2c66-4fe6-9741-f89991103146.png">
 
