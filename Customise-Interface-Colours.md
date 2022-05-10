@@ -68,3 +68,12 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 <img width="534" alt="Screenshot 2022-05-10 at 13 55 04" src="https://user-images.githubusercontent.com/25262722/167639257-72d7b641-b611-4050-b84a-541c64730537.png">
 
 You may check colour codes at https://htmlcolorcodes.com/color-names/ if you want do manual entries.
+
+# Screenshots
+
+<img width="1439" alt="Screenshot 2022-05-10 at 14 21 14" src="https://user-images.githubusercontent.com/25262722/167638416-085ee0ba-82bf-43ca-997f-68632583eb3f.png">
+
+<img width="1440" alt="Screenshot 2022-05-10 at 14 19 52" src="https://user-images.githubusercontent.com/25262722/167638471-b8f70c62-183f-43f3-98be-66463198b3d2.png">
+
+<img width="1440" alt="Screenshot 2022-05-10 at 14 18 39" src="https://user-images.githubusercontent.com/25262722/167638499-3d875424-6fbe-4248-9023-351210871f18.png">
+
