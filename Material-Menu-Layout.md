@@ -32,3 +32,4 @@ https://github.com/eliranwong/UniqueBible/wiki/Customise-Interface-Colours
 
 # Button Icon Size Customisation
 
+https://github.com/eliranwong/UniqueBible/wiki/Change-Icon-or-Widget-Size
