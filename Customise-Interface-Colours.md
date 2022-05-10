@@ -63,6 +63,8 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 
 2) Click on button on the left column to start editing individual values.
 
+<img width="516" alt="Screenshot 2022-05-10 at 13 54 37" src="https://user-images.githubusercontent.com/25262722/167638738-0912076a-d96c-4c1b-a0a5-209641f038fa.png">
+
 3) With Colour Picker dialog, you can either manually enter a value or use a mouse click to select a colour.
 
 <img width="534" alt="Screenshot 2022-05-10 at 13 55 04" src="https://user-images.githubusercontent.com/25262722/167639257-72d7b641-b611-4050-b84a-541c64730537.png">
