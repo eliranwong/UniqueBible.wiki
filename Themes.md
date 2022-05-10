@@ -23,9 +23,13 @@ screenshots for wiki pages:
 
 # Third-party Themes - Qt Material Themes
 
-DO NOT confuse third-party Qt Material Themes with built-in themes that work with Material menu layout, as described above.
-
 We also added support to use 3rd-party "Qt Material" themes (https://pypi.org/project/qt-material/)
+
+<b>IMPORTANT!</b>
+
+* DO NOT confuse third-party Qt Material Themes with built-in themes that work with Material menu layout, as described above.
+
+* You cannot use built-in Material menu layout and third-party Qt Material themes at the same time.
 
 Steps to enable Qt Material Themes in UBA
 
