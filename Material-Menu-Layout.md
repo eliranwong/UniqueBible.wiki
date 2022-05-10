@@ -14,7 +14,7 @@ It also offers the best experience for colour and widget size customisation, amo
 
 Select "Material" menu layout from menu.
 
-<img width="612" alt="Screenshot 2022-05-10 at 13 53 35" src="https://user-images.githubusercontent.com/25262722/167638743-5f697493-3e23-4e60-abf5-fd36d049ef6f.png">
+<img width="696" alt="Screenshot 2022-05-10 at 13 53 04" src="https://user-images.githubusercontent.com/25262722/167638744-6b66d46f-a084-470d-9d30-30c87ba16515.png">
 
 For current "Starter" menu layout users, go to UniqueBible > Select Menu Layout > Material
 
@@ -22,10 +22,13 @@ For current "Aleph" menu layout users, go to UniqueBible > UBA Preferences > Men
 
 For current "Classic" menu layout users, go to UniqueBible > Select Menu Layout > Material
 
-For current "Classic" menu layout users, go to UniqueBible > UBA Preferences > Select Menu Layout > Material
+For current "Focus" menu layout users, go to UniqueBible > UBA Preferences > Select Menu Layout > Material
 
 # Extra Features
 
 # Colour Customisation
 
+https://github.com/eliranwong/UniqueBible/wiki/Customise-Interface-Colours
+
 # Button Icon Size Customisation
+
