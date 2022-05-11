@@ -1,3 +1,21 @@
+# Compare New Material Menu Layout with Old Focus Menu Layout
+
+The latest Material menu layout is created, based on old Focus menu layout, with lots of improvements and additional features. 
+
+A screenshot of new Material menu layout top toolbars:
+
+<img width="1440" alt="toolbar" src="https://user-images.githubusercontent.com/25262722/167790370-299eec98-7783-42e0-8712-16d17a154942.png">
+
+A screenshot of old Focus menu layout top toolbars:
+
+<img width="1440" alt="old_Focus" src="https://user-images.githubusercontent.com/25262722/167790260-8059fed7-81e6-46cc-8a0d-c9c4cd20a410.png">
+
+# Preferences
+
+Preference settings are organised better in material menu layout.  Preferences are divided into two main sections, "Appearance" and "Other Preferences".
+
+<img width="615" alt="preference" src="https://user-images.githubusercontent.com/25262722/167790267-f4ea228e-db32-457e-af1a-02940743803b.png">
+
 # Bible Version Selection
 
 <img width="1440" alt="001_toolbar_bible_selection" src="https://user-images.githubusercontent.com/25262722/167786489-ce8ea567-9955-4f71-b48c-0c33cbe64549.png">
