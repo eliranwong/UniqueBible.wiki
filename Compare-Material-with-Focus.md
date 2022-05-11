@@ -18,6 +18,24 @@ Preference settings are organised better in material menu layout.  Preferences a
 
 <img width="615" alt="preference" src="https://user-images.githubusercontent.com/25262722/167790267-f4ea228e-db32-457e-af1a-02940743803b.png">
 
+# 45 Additional Themes
+
+Forty-five additional built-in themes are created for use with Material menu layout only.
+
+https://github.com/eliranwong/UniqueBible/wiki/Themes
+
+# Colour Customisation
+
+You can customise colour appearance on Material menu layout, but not on Focus menu layout.
+
+https://github.com/eliranwong/UniqueBible/wiki/Customise-Interface-Colours
+
+# Icon / Widget Size Customisation
+
+You can customise Icon / Widget size on Material menu layout, but not on Focus menu layout.
+
+https://github.com/eliranwong/UniqueBible/wiki/Change-Icon-or-Widget-Size
+
 # Bible Version Selection
 
 <img width="1440" alt="001_toolbar_bible_selection" src="https://user-images.githubusercontent.com/25262722/167786489-ce8ea567-9955-4f71-b48c-0c33cbe64549.png">
@@ -28,7 +46,7 @@ Preference settings are organised better in material menu layout.  Preferences a
 
 # Study Window Bible Selection
 
-Study Window bible selection button now opens passage selection menu.  If the "Study Bible Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the Study Bible passage selection button, secondary bible version on the currently selected verse is openly directly without selection.
+Study Window bible selection button now opens passage selection menu.  If the "Study Bible Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the Study Bible passage selection button, secondary bible version on the currently selected verse is opened directly without selection.
 
 Remarks: Study Bible Window bible reading is enabled only if you click the "PLUS" button, i.e. "Open Bible References on Study Window" to expand the options.  Clicking the "MINUS" button shown below disables the secondary bible feature.
 
@@ -42,7 +60,7 @@ On Material menu layout, you can swap between bibles in Bible Window and Study W
 
 # Commentary Selection
 
-Commentary selection menu now opens passage selection menu.  If the "Commentary Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the commentary selection drop down menu, commentary on the currently selected verse is openly directly without selection.
+Commentary selection menu now opens passage selection menu.  If the "Commentary Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the commentary selection drop down menu, commentary on the currently selected verse is opened directly without selection.
 
 <img width="1440" alt="004_toolbar_commentary" src="https://user-images.githubusercontent.com/25262722/167786516-59256cd3-9159-4fd4-9a50-903ba9bd137d.png">
 
