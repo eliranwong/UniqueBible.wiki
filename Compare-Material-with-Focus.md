@@ -28,23 +28,23 @@ Preference settings are organised better in material menu layout.  Preferences a
 
 # Study Window Bible Selection
 
+Study Window bible selection button now opens passage selection menu.  If the "Study Bible Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the Study Bible passage selection button, secondary bible version on the currently selected verse is openly directly without selection.
+
+Remarks: Study Bible Window bible reading is enabled only if you click the "PLUS" button, i.e. "Open Bible References on Study Window" to expand the options.  Clicking the "MINUS" button shown below disables the secondary bible feature.
+
 <img width="1440" alt="003_toolbar_study_bible_chapters" src="https://user-images.githubusercontent.com/25262722/167786506-c05a92a1-1455-4cb0-943e-b36d4219f160.png">
 
 # Swap Bible Window and Study Window Bibles
+
+On Material menu layout, you can swap between bibles in Bible Window and Study Window with a single click.
 
 <img width="1440" alt="003a_toolbar_swap" src="https://user-images.githubusercontent.com/25262722/167786510-d14831b1-a6ef-413a-8591-bb4ea7e5b76a.png">
 
 # Commentary Selection
 
+Commentary selection menu now opens passage selection menu.  If the "Commentary Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the commentary selection drop down menu, commentary on the currently selected verse is openly directly without selection.
+
 <img width="1440" alt="004_toolbar_commentary" src="https://user-images.githubusercontent.com/25262722/167786516-59256cd3-9159-4fd4-9a50-903ba9bd137d.png">
-
-# Filter
-
-<img width="1440" alt="008_toolbar_filter" src="https://user-images.githubusercontent.com/25262722/167786527-a9d022db-dd4c-42f1-9b5a-1e4c63e625c7.png">
-
-# Interlinear
-
-<img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167796300-775f9b8e-7cad-4f30-8a09-7c5a21f3fd83.png">
 
 # Control Buttons
 
@@ -59,6 +59,18 @@ The "search button below opens Master Control Search tab.
 On Focus menu layout the contrast button opens Master Control bible tab, where users can launch a comparison.  On Material menu layout, there is already an unfold button to launch Master Control bible tab, as described above.  To remove the duplication, the contrast button is now made more useful to display differences of difference bible versions compared with the currently selected version of the currently selected verse.
 
 <img width="48" alt="010_contrasts" src="https://user-images.githubusercontent.com/25262722/167786529-e07a08a4-172d-491d-82f0-097ceb1ed01b.png">
+
+# Filter
+
+A "Filter" button is placed next to the search button.  This opens "Live Filter" dialog instantly.  Read https://github.com/eliranwong/UniqueBible/wiki/Live-Filtering for more information about "Live Filter", or watch https://www.youtube.com/watch?v=A08KTzWLwDc for demonstration about "Live Filter" feature.
+
+<img width="1440" alt="008_toolbar_filter" src="https://user-images.githubusercontent.com/25262722/167786527-a9d022db-dd4c-42f1-9b5a-1e4c63e625c7.png">
+
+# Interlinear
+
+A "Flare" icon button opens "Interlinear Data" table of the currently selected verse.
+
+<img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167796300-775f9b8e-7cad-4f30-8a09-7c5a21f3fd83.png">
 
 # Open a Chapter Directly
 
