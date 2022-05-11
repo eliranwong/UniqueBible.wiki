@@ -78,6 +78,20 @@ The "search button below opens Master Control Search tab.
 
 <img width="1440" alt="007_toolbar_control" src="https://user-images.githubusercontent.com/25262722/167786524-441ec8c8-02c5-45f2-8c8d-7f86830ac011.png">
 
+# Note Button Relocated
+
+To make room for several new buttons added to the top tool bar of Material menu layout, note buttons are relocated from the top toolbar to the second top toolbar as screenshot indicated.
+
+<img width="1440" alt="toolbar_noteButtons" src="https://user-images.githubusercontent.com/25262722/167826696-e6f33bef-fb55-4445-9989-cf3e1387ee32.png">
+
+# Interact with Online UBA http-server
+
+Two buttons are added to material menu layout to interact with Online UBA http-server.  Users can run a UBA server online for public access (read https://github.com/eliranwong/UniqueBible/wiki/Setup-UBA-to-run-as-http-web-server-on-Apache).  We have an example server set up at https://bible.gospelchurch.uk
+
+The two buttons indicated below interact with a UBA http-server specified in config.py, "https://bible.gospelchurch.uk" by default.  The first "Go Online" button runs on the command entered in desktop version command field with UBA http-server.  A web browser opens its content accordingly.  The second button is created for "Share".  You can copy a web link and send to your friends so that they may view the same content on a web browser as you read on a desktop version.  Read more at: https://github.com/eliranwong/UniqueBible/wiki/Share-Button
+
+<img width="1440" alt="toolbar_online" src="https://user-images.githubusercontent.com/25262722/167826704-18c728b6-1bc0-4651-8141-00606472428f.png">
+
 # Contrasts
 
 On Focus menu layout the contrast button opens Master Control bible tab, where users can launch a comparison.  On Material menu layout, there is already an unfold button to launch Master Control bible tab, as described above.  To remove the duplication, the contrast button is now made more useful to display differences of difference bible versions compared with the currently selected version of the currently selected verse.
