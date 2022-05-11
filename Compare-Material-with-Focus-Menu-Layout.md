@@ -112,7 +112,7 @@ Below are brief description of the three buttons:
 * Side by Side Comparison button.  Display a verse-by-verse comparison of multiple selected bible versions, with a side by side layout.
 * Row by Row Comparison button.  Display a verse-by-verse comparison of multiple selected bible versions, with a row by row layout.
 
-Together with the "Single Version" button, they allow users to swap between single version and different layout of version comparison.  They enable / disable "enforceCompareParallel" feature automatically on Material menu layout.  In contrast, Focus menu layout users need to operates the enable / disable parallel feature manually.
+Together with the "Single Version" button, they allow users to swap between single version and different layout of version comparison.  They enable / disable "enforceCompareParallel" feature automatically on Material menu layout.  For example, after you open a comparison view with a button described above, and when you click the "Next Chapter" button UBA maintains the parallel view automatically, without extra configuration.  In contrast, Focus menu layout users need to operates the enable / disable parallel feature manually.
 
 A screenshot on Single Version display:
 
