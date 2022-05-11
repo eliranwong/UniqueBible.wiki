@@ -2,7 +2,7 @@
 
 The latest Material menu layout is created, based on old Focus menu layout, with lots of improvements and additional features. 
 
-This wiki page briefly describe newly added features on Material menu layout.
+This wiki page briefly describes the newly added features on Material menu layout.
 
 A screenshot of new Material menu layout top toolbars:
 
@@ -38,19 +38,25 @@ Preference settings are organised better in material menu layout.  Preferences a
 
 <img width="1440" alt="004_toolbar_commentary" src="https://user-images.githubusercontent.com/25262722/167786516-59256cd3-9159-4fd4-9a50-903ba9bd137d.png">
 
-# Control Buttons
-
-<img width="1440" alt="007_toolbar_control" src="https://user-images.githubusercontent.com/25262722/167786524-441ec8c8-02c5-45f2-8c8d-7f86830ac011.png">
-
 # Filter
 
 <img width="1440" alt="008_toolbar_filter" src="https://user-images.githubusercontent.com/25262722/167786527-a9d022db-dd4c-42f1-9b5a-1e4c63e625c7.png">
 
 # Interlinear
 
-<img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167786528-a3d61c5a-b8ce-405f-8fb0-7523f9aeaaff.png">
+<img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167796300-775f9b8e-7cad-4f30-8a09-7c5a21f3fd83.png">
+
+# Control Buttons
+
+The "unfold" button below opens Master Control Bible tab.  If "Control Preference" is set to "mini", it opens Mini Control Bible tab instead.
+
+The "search button below opens Master Control Search tab.
+
+<img width="1440" alt="007_toolbar_control" src="https://user-images.githubusercontent.com/25262722/167786524-441ec8c8-02c5-45f2-8c8d-7f86830ac011.png">
 
 # Contrasts
+
+On Focus menu layout the contrast button opens Master Control bible tab, where users can launch a comparison.  On Material menu layout, there is already an unfold button to launch Master Control bible tab, as described above.  To remove the duplication, the contrast button is now made more useful to display differences of difference bible versions compared with the currently selected version of the currently selected verse.
 
 <img width="48" alt="010_contrasts" src="https://user-images.githubusercontent.com/25262722/167786529-e07a08a4-172d-491d-82f0-097ceb1ed01b.png">
 
