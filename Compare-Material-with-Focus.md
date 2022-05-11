@@ -2,6 +2,8 @@
 
 The latest Material menu layout is created, based on old Focus menu layout, with lots of improvements and additional features. 
 
+This wiki page briefly describe newly added features on Material menu layout.
+
 A screenshot of new Material menu layout top toolbars:
 
 <img width="1440" alt="toolbar" src="https://user-images.githubusercontent.com/25262722/167790370-299eec98-7783-42e0-8712-16d17a154942.png">
