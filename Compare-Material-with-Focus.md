@@ -102,6 +102,14 @@ The following "Single Version" button directly opens a chapter of the currently 
 
 # Switch between Single Version and Multiple Version Comparison
 
+There are three buttons placed next to the "Single Version" button described above.  These three buttons work with the bible versions selected in the "Multiple Bible Version" drop-down menu, described at https://github.com/eliranwong/UniqueBible/wiki/Compare-Material-with-Focus#multiple-bible-version-selection.
 
+Below are brief description of the three buttons:
+
+* Parallel Versions button.  Open a parallel view of multiple selected bible versions on the same chapter.
+* Side by Side Comparison button.  Display a verse-by-verse comparison of multiple selected bible versions, with a side by side layout.
+* Row by Row Comparison button.  Display a verse-by-verse comparison of multiple selected bible versions, with a row by row layout.
+
+Together with the "Single Version" button, they allow users to swap between single version and different layout of version comparison.  They enable / disable "enforceCompareParallel" feature automatically on Material menu layout.  In contrast, Focus menu layout users need to operates the enable / disable parallel feature manually.
 
 <img width="755" alt="006_compare_parallel" src="https://user-images.githubusercontent.com/25262722/167786520-5c47948f-d376-4f32-aa30-ce78ef221c78.png">
