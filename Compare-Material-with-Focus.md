@@ -1,0 +1,43 @@
+# Bible Version Selection
+
+<img width="1440" alt="001_toolbar_bible_selection" src="https://user-images.githubusercontent.com/25262722/167786489-ce8ea567-9955-4f71-b48c-0c33cbe64549.png">
+
+# Bible Window Bible Selection
+
+<img width="1440" alt="002_toolbar_main_bible_chapters" src="https://user-images.githubusercontent.com/25262722/167786502-8555ffad-9d7f-4c47-b230-10adbab8aa94.png">
+
+# Study Window Bible Selection
+
+<img width="1440" alt="003_toolbar_study_bible_chapters" src="https://user-images.githubusercontent.com/25262722/167786506-c05a92a1-1455-4cb0-943e-b36d4219f160.png">
+
+# Swap Bible Window and Study Window Bibles
+
+<img width="1440" alt="003a_toolbar_swap" src="https://user-images.githubusercontent.com/25262722/167786510-d14831b1-a6ef-413a-8591-bb4ea7e5b76a.png">
+
+# Commentary Selection
+
+<img width="1440" alt="004_toolbar_commentary" src="https://user-images.githubusercontent.com/25262722/167786516-59256cd3-9159-4fd4-9a50-903ba9bd137d.png">
+
+# Control Buttons
+
+<img width="1440" alt="007_toolbar_control" src="https://user-images.githubusercontent.com/25262722/167786524-441ec8c8-02c5-45f2-8c8d-7f86830ac011.png">
+
+# Filter
+
+<img width="1440" alt="008_toolbar_filter" src="https://user-images.githubusercontent.com/25262722/167786527-a9d022db-dd4c-42f1-9b5a-1e4c63e625c7.png">
+
+# Interlinear
+
+<img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167786528-a3d61c5a-b8ce-405f-8fb0-7523f9aeaaff.png">
+
+# Contrasts
+
+<img width="48" alt="010_contrasts" src="https://user-images.githubusercontent.com/25262722/167786529-e07a08a4-172d-491d-82f0-097ceb1ed01b.png">
+
+# Open a Chapter Directly
+
+<img width="1440" alt="005_toolbar_direct" src="https://user-images.githubusercontent.com/25262722/167786517-dd55e187-75be-4a34-b588-6b12f15b877a.png">
+
+# Switch between Single Version and Multiple Version Comparison
+
+<img width="755" alt="006_compare_parallel" src="https://user-images.githubusercontent.com/25262722/167786520-5c47948f-d376-4f32-aa30-ce78ef221c78.png">
