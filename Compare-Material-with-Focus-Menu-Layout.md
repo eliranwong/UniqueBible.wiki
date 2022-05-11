@@ -64,9 +64,9 @@ On Material menu layout, you can swap between bibles in Bible Window and Study W
 
 # Commentary Selection
 
-In old Focus menu layout commentary buttons opens Master Control menu library tab.  In Material menu layout the commentary button is replaced by a commentary drop-down selection menu.
+In old Focus menu layout commentary buttons opens Master Control menu library tab.  That makes selection of commentary on a particular passage not straightforward as in Material menu layout.
 
-Commentary selection menu now opens passage selection menu.  If the "Commentary Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the commentary selection drop down menu, commentary on the currently selected verse is opened directly without selection.
+In the new Material menu layout the commentary button is replaced by a commentary drop-down selection menu.  It opens passage selection menu.  If the "Commentary Sync with Bible Window" feature is enabled, which is controlled by the "Sync" button right next to the commentary selection drop down menu, commentary on the currently selected verse is opened directly without selection.
 
 <img width="1440" alt="004_toolbar_commentary" src="https://user-images.githubusercontent.com/25262722/167786516-59256cd3-9159-4fd4-9a50-903ba9bd137d.png">
 
