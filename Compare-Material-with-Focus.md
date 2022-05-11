@@ -113,3 +113,11 @@ Below are brief description of the three buttons:
 Together with the "Single Version" button, they allow users to swap between single version and different layout of version comparison.  They enable / disable "enforceCompareParallel" feature automatically on Material menu layout.  In contrast, Focus menu layout users need to operates the enable / disable parallel feature manually.
 
 <img width="755" alt="006_compare_parallel" src="https://user-images.githubusercontent.com/25262722/167786520-5c47948f-d376-4f32-aa30-ce78ef221c78.png">
+
+<img width="1440" alt="001_single" src="https://user-images.githubusercontent.com/25262722/167808281-d6cfc71d-3356-4736-856c-433793c9b1df.png">
+
+<img width="1440" alt="002_parallel" src="https://user-images.githubusercontent.com/25262722/167808330-1be8ffd3-0b96-470b-a725-547e3d57910e.png">
+
+<img width="1440" alt="003_side-by-side" src="https://user-images.githubusercontent.com/25262722/167808324-84f95417-159a-4eba-a595-73bd3c3d55ee.png">
+
+<img width="1440" alt="004_row-by-row" src="https://user-images.githubusercontent.com/25262722/167808316-d520ffa8-9277-428a-b32f-6d50b16fc1e4.png">
