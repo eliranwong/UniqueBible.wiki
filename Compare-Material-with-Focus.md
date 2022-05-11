@@ -36,15 +36,15 @@ You can customise Icon / Widget size on Material menu layout, but not on Focus m
 
 https://github.com/eliranwong/UniqueBible/wiki/Change-Icon-or-Widget-Size
 
-# Bible Version Selection
+# Single Bible Version Selection
 
 The single version bible selection drop-down menu allows users to swap between version of the currently selected passage quickly.  If "Control Preference" is set to "Mini", a button, opening Mini Control Bible tab, is displayed instead.
 
 <img width="1440" alt="001_toolbar_bible_selection" src="https://user-images.githubusercontent.com/25262722/167786489-ce8ea567-9955-4f71-b48c-0c33cbe64549.png">
 
-# Bible Window Bible Selection
+# Multiple Bible Version Selection
 
-The second drop-down bible selection menu allows selection of multiple bible versions for comparison, read more below at 
+The second drop-down bible selection menu allows selection of multiple bible versions for comparison, read more below at https://github.com/eliranwong/UniqueBible/wiki/Compare-Material-with-Focus#switch-between-single-version-and-multiple-version-comparison
 
 <img width="1440" alt="002_toolbar_main_bible_chapters" src="https://user-images.githubusercontent.com/25262722/167786502-8555ffad-9d7f-4c47-b230-10adbab8aa94.png">
 
@@ -95,6 +95,8 @@ A "Flare" icon button opens "Interlinear Data" table of the currently selected v
 <img width="1440" alt="009_toolbar_interlinear" src="https://user-images.githubusercontent.com/25262722/167796300-775f9b8e-7cad-4f30-8a09-7c5a21f3fd83.png">
 
 # Open a Chapter Directly
+
+The following indicated button directly opens the currently selected verse of the bible version selected in the "Single Bible Selection" menu described at 
 
 <img width="1440" alt="005_toolbar_direct" src="https://user-images.githubusercontent.com/25262722/167786517-dd55e187-75be-4a34-b588-6b12f15b877a.png">
 
