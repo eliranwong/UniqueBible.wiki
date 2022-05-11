@@ -96,9 +96,9 @@ A "Flare" icon button opens "Interlinear Data" table of the currently selected v
 
 # Open a Chapter Directly
 
-The following indicated button directly opens the currently selected verse of the bible version selected in the "Single Bible Selection" menu described at 
+The following indicated button directly opens the currently selected verse of the bible version selected in the "Single Bible Selection" menu described at https://github.com/eliranwong/UniqueBible/wiki/Compare-Material-with-Focus#single-bible-version-selection
 
-<img width="1440" alt="005_toolbar_direct" src="https://user-images.githubusercontent.com/25262722/167786517-dd55e187-75be-4a34-b588-6b12f15b877a.png">
+<img width="1440" alt="005_toolbar_direct" src="https://user-images.githubusercontent.com/25262722/167804449-ac987b23-62dd-4150-aa8d-d9222a5e5252.png">
 
 # Switch between Single Version and Multiple Version Comparison
 
