@@ -26,6 +26,10 @@ For current "Focus" menu layout users, go to UniqueBible > UBA Preferences > Sel
 
 # Extra Features
 
+Read comparison between Material and Focus menu layouts at:
+
+https://github.com/eliranwong/UniqueBible/wiki/Compare-Material-with-Focus-Menu-Layout
+
 # 45 More Themes
 
 UBA offers 3 basic themes for all users, i.e. default / light, dark, and night.
