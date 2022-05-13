@@ -2,7 +2,7 @@
 
 Unique Bible App offers 3 basic built-in themes for all users, i.e. Light (default), Dark, and Night.
 
-There are additional 45 built-in themes are designed to work with Material menu layouts.
+There are additional 426 built-in themes are designed to work with Material menu layouts.
 
 <img width="1061" alt="Screenshot 2022-05-10 at 13 55 59" src="https://user-images.githubusercontent.com/25262722/167638730-3e968bde-0158-4f6b-b594-81d7ff33fbd1.png">
 
@@ -10,9 +10,11 @@ There are additional 45 built-in themes are designed to work with Material menu 
 
 We recommend built-in "Material" menu layout for better experience of colour and interface customisation.
 
-45 out of 48 built-in themes are created for use with material menu layout only.
+426 built-in themes are created for use with material menu layout only.
 
 To switch to Material menu layout, read https://github.com/eliranwong/UniqueBible/wiki/Material-Menu-Layout#switch-to-material-menu-layout
+
+<img width="1440" alt="color_options" src="https://user-images.githubusercontent.com/25262722/168261614-3af5276a-43bd-436b-a368-04f97ad4e1ea.png">
 
 # Built-in Theme Screenshots
 
