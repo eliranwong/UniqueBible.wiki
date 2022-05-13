@@ -18,9 +18,11 @@ Preference settings are organised better in material menu layout.  Preferences a
 
 <img width="615" alt="preference" src="https://user-images.githubusercontent.com/25262722/167790267-f4ea228e-db32-457e-af1a-02940743803b.png">
 
-# 45 Additional Themes
+# 426 Additional Themes
 
-Forty-five additional built-in themes are created for use with Material menu layout only.
+426 additional built-in themes are created for use with Material menu layout only.
+
+<img width="1440" alt="color_options" src="https://user-images.githubusercontent.com/25262722/168261614-3af5276a-43bd-436b-a368-04f97ad4e1ea.png">
 
 https://github.com/eliranwong/UniqueBible/wiki/Themes
 
