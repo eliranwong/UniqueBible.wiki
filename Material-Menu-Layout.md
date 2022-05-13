@@ -30,11 +30,13 @@ Read comparison between Material and Focus menu layouts at:
 
 https://github.com/eliranwong/UniqueBible/wiki/Compare-Material-with-Focus-Menu-Layout
 
-# 45 More Themes
+# 426 More Themes
 
 UBA offers 3 basic themes for all users, i.e. default / light, dark, and night.
 
-There are 45 more built-in themes designed to work with Material menu layout.
+There are 426 more built-in themes designed to work with Material menu layout.
+
+<img width="1440" alt="color_options" src="https://user-images.githubusercontent.com/25262722/168261614-3af5276a-43bd-436b-a368-04f97ad4e1ea.png">
 
 Read more at: https://github.com/eliranwong/UniqueBible/wiki/Themes
 
