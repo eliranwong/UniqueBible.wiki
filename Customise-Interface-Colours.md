@@ -1,3 +1,5 @@
+<img width="1440" alt="colours" src="https://user-images.githubusercontent.com/25262722/168187975-e4fe844d-1be7-4991-bf62-f55adabbefd6.png">
+
 # Switch to Material Menu Layout FIRST
 
 Our latest Material menu layout supports colour customisation.  To proceed, switch to Material menu layout first.
