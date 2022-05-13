@@ -47,6 +47,7 @@ Optional Configuration
 * [Control Panel](https://github.com/eliranwong/UniqueBible/wiki/Control-Panel)
 * [Themes](https://github.com/eliranwong/UniqueBible/wiki/Themes)
 * [Menu Layout](https://github.com/eliranwong/UniqueBible/wiki/Menu-Layout)
+* [Material Menu Layout](https://github.com/eliranwong/UniqueBible/wiki/Material-Menu-Layout)
 * [Colours](https://github.com/eliranwong/UniqueBible/wiki/Customise-Interface-Colours)
 * [Button / Widget Size](https://github.com/eliranwong/UniqueBible/wiki/Change-Icon-or-Widget-Size)
 * [Shortcut Keys](https://github.com/eliranwong/UniqueBible/wiki/Shortcut-Keys)
