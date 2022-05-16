@@ -83,7 +83,9 @@ With "Save as" and "Load my settings" buttons, you can save a copy or different 
 
 <img width="500" alt="color_customisation_dialog_export" src="https://user-images.githubusercontent.com/25262722/168558796-1cb34b74-c8f9-4a15-a175-cfd744aab288.png">
 
-For demonstration purpose, we provide a sample file, made available in UBA directory, UniqueBible/sample.color, which is the same file you can file in the zip file below.  This is a sample set of colours chosen by a 10-year-old kid.
+For demonstration purpose, we provide a sample file, made available in UBA directory, UniqueBible/sample.color.  This is a sample set of colours chosen by a 10-year-old kid.
+
+You can find the same file we put in this zip file below:
 
 [sample.color.zip](https://github.com/eliranwong/UniqueBible/files/8698641/sample.color.zip)
 
