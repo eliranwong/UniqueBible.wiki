@@ -61,11 +61,11 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 
 1) To open the GUI dialog for colour customisation, open from menu: UniqueBible > Appearance > Customise Colour
 
-<img width="500" alt="color_customisation_dialog" src="https://user-images.githubusercontent.com/25262722/168558803-a9282b37-3f37-420c-8262-40185df1ce6d.png">
+<img width="601" alt="Screenshot 2022-05-16 at 10 19 17" src="https://user-images.githubusercontent.com/25262722/168560730-d56e581d-8113-4db7-b677-9452ba05d4ff.png">
 
 2) Click on button on the left column to start editing individual values.
 
-<img width="516" alt="Screenshot 2022-05-10 at 13 54 37" src="https://user-images.githubusercontent.com/25262722/167638738-0912076a-d96c-4c1b-a0a5-209641f038fa.png">
+<img width="500" alt="color_customisation_dialog" src="https://user-images.githubusercontent.com/25262722/168558803-a9282b37-3f37-420c-8262-40185df1ce6d.png">
 
 3) With Colour Picker dialog, you can either manually enter a value or use a mouse click to select a colour or pick a screen colour.
 
