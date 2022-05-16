@@ -61,17 +61,37 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 
 1) To open the GUI dialog for colour customisation, open from menu: UniqueBible > Appearance > Customise Colour
 
-<img width="612" alt="Screenshot 2022-05-10 at 13 53 35" src="https://user-images.githubusercontent.com/25262722/167638743-5f697493-3e23-4e60-abf5-fd36d049ef6f.png">
+<img width="500" alt="color_customisation_dialog" src="https://user-images.githubusercontent.com/25262722/168558803-a9282b37-3f37-420c-8262-40185df1ce6d.png">
 
 2) Click on button on the left column to start editing individual values.
 
 <img width="516" alt="Screenshot 2022-05-10 at 13 54 37" src="https://user-images.githubusercontent.com/25262722/167638738-0912076a-d96c-4c1b-a0a5-209641f038fa.png">
 
-3) With Colour Picker dialog, you can either manually enter a value or use a mouse click to select a colour.
+3) With Colour Picker dialog, you can either manually enter a value or use a mouse click to select a colour or pick a screen colour.
 
 <img width="534" alt="Screenshot 2022-05-10 at 13 55 04" src="https://user-images.githubusercontent.com/25262722/167639257-72d7b641-b611-4050-b84a-541c64730537.png">
 
 You may check colour codes at https://htmlcolorcodes.com/color-names/ if you want do manual entries.
+
+# Save a Copy of Your Own Choices
+
+With "Save as" and "Load my settings" buttons, you can save a copy or different copies of your own colour choices and load it as you want.
+
+<img width="500" alt="color_customisation_dialog_export" src="https://user-images.githubusercontent.com/25262722/168558796-1cb34b74-c8f9-4a15-a175-cfd744aab288.png">
+
+To demonstrate this feature, unzip the following file and you will find a file "sample.color".  This is a colour set, defined by a 10-year-old kid:
+
+[sample.color.zip](https://github.com/eliranwong/UniqueBible/files/8698641/sample.color.zip)
+
+Click "Load my settings" and select the unzipped "sample.color", and you will see the changes as below:
+
+<img width="1440" alt="Screenshot 2022-05-16 at 10 03 52" src="https://user-images.githubusercontent.com/25262722/168558417-ee9d94d3-e8ee-4a21-bba7-1a57cb297297.png">
+
+# Go Back to Default Colours
+
+If anything goes wrong, you can always go back to the default colours by clicking the "Default" button, as indicated below:
+
+<img width="500" alt="color_customisation_dialog_default" src="https://user-images.githubusercontent.com/25262722/168560326-137ee964-1495-4bad-a5d2-cac57480a135.png">
 
 # Screenshots
 
