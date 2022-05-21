@@ -38,7 +38,9 @@ Colour appearance of Material menu layout icons are controlled by the following 
 
 > maskMaterialIconBackground - Use this color for masking material icons.
 
-> activeVerseColorDark / activeVerseColorLight - Active verse colour displayed on dark / light theme.
+> lightThemeTextColor / darkThemeTextColor - Text colour displayed on dark / light theme.
+
+> lightThemeActiveVerseColor / darkThemeActiveVerseColor - Active verse colour displayed on dark / light theme.
 
 > textSelectionColour - Colour for text selection
 
