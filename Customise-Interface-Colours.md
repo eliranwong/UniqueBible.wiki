@@ -69,7 +69,7 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 
 2) Click on button on the left column to start editing individual values.
 
-<img width="500" alt="color_customisation_dialog" src="https://user-images.githubusercontent.com/25262722/168558803-a9282b37-3f37-420c-8262-40185df1ce6d.png">
+<img width="513" alt="colour_customisation_dialog" src="https://user-images.githubusercontent.com/25262722/169650139-778ed78f-7c08-4c60-b307-61fcd5500b92.png">
 
 3) With Colour Picker dialog, you can either manually enter a value or use a mouse click to select a colour or pick a screen colour.
 
@@ -83,11 +83,20 @@ With "Save as" and "Load my settings" buttons, you can save a copy or different 
 
 <img width="500" alt="color_customisation_dialog_export" src="https://user-images.githubusercontent.com/25262722/168558796-1cb34b74-c8f9-4a15-a175-cfd744aab288.png">
 
-For demonstration purpose, we provide a sample file, made available in UBA directory, UniqueBible/sample.color.  This is a sample set of colours chosen by a 10-year-old kid.
+For demonstration purpose, we provide two colour customisation sample files, "sample.color" and "sample_eliran.color".  You can find them in UBA home directory, UniqueBible/.
 
-Click "Load my settings" and select "sample.color", and you will see the changes as below:
+* "sample.color" - a sample set of colours chosen by a 10-year-old kid.
+* "sample_eliran.color" - a sample set of colours chosen by Eliran Wong.
+
+Click "Load my settings" and select "sample.color" or "sample_eliran.color", and you will see the changes as below:
+
+Load "sample.color" to get the following result:
 
 <img width="1440" alt="Screenshot 2022-05-16 at 10 03 52" src="https://user-images.githubusercontent.com/25262722/168558417-ee9d94d3-e8ee-4a21-bba7-1a57cb297297.png">
+
+Load "sample_eliran.color" to get the following result:
+
+<img width="1440" alt="sample_eliran" src="https://user-images.githubusercontent.com/25262722/169650136-e5cf6c6f-cf8b-48ec-a6f4-7e1cd5e84b6c.png">
 
 # Go Back to Default Colours
 
