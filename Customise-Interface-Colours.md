@@ -81,7 +81,7 @@ You may check colour codes at https://htmlcolorcodes.com/color-names/ if you wan
 
 With "Save as" and "Load my settings" buttons, you can save a copy or different copies of your own colour choices and load it as you want.
 
-<img width="500" alt="color_customisation_dialog_export" src="https://user-images.githubusercontent.com/25262722/168558796-1cb34b74-c8f9-4a15-a175-cfd744aab288.png">
+<img width="513" alt="colour_customisation_dialog_import" src="https://user-images.githubusercontent.com/25262722/169650466-b11a4962-0845-4fc3-a62a-ef7eae2bad90.png">
 
 For demonstration purpose, we provide two colour customisation sample files, "sample.color" and "sample_eliran.color".  You can find them in UBA home directory, UniqueBible/.
 
@@ -102,7 +102,7 @@ Load "sample_eliran.color" to get the following result:
 
 If anything goes wrong, you can always go back to the default colours by clicking the "Default" button, as indicated below:
 
-<img width="500" alt="color_customisation_dialog_default" src="https://user-images.githubusercontent.com/25262722/168560326-137ee964-1495-4bad-a5d2-cac57480a135.png">
+<img width="513" alt="colour_customisation_dialog_default" src="https://user-images.githubusercontent.com/25262722/169650469-4bcb86b3-46ea-4489-8a37-21cf5de7c0ca.png">
 
 # Screenshots
 
