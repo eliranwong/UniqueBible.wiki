@@ -85,18 +85,15 @@ With "Save as" and "Load my settings" buttons, you can save a copy or different 
 
 <img width="513" alt="colour_customisation_dialog_import" src="https://user-images.githubusercontent.com/25262722/169650466-b11a4962-0845-4fc3-a62a-ef7eae2bad90.png">
 
-For demonstration purpose, we provide two colour customisation sample files, "sample.color" and "sample_eliran.color".  You can find them in UBA home directory, UniqueBible/.
+For demonstration purpose, we provide two colour customisation sample files, "sample.color" and "sample2.color".  You can find them in UBA home directory, UniqueBible/.
 
-* "sample.color" - a sample set of colours chosen by a 10-year-old kid.
-* "sample_eliran.color" - a sample set of colours chosen by Eliran Wong.
-
-Click "Load my settings" and select "sample.color" or "sample_eliran.color", and you will see the changes as below:
+Click "Load my settings" and select "sample.color" or "sample2.color", and you will see the changes as below:
 
 Load "sample.color" to get the following result:
 
 <img width="1440" alt="Screenshot 2022-05-16 at 10 03 52" src="https://user-images.githubusercontent.com/25262722/168558417-ee9d94d3-e8ee-4a21-bba7-1a57cb297297.png">
 
-Load "sample_eliran.color" to get the following result:
+Load "sample2.color" to get the following result:
 
 <img width="1440" alt="sample_eliran" src="https://user-images.githubusercontent.com/25262722/169650136-e5cf6c6f-cf8b-48ec-a6f4-7e1cd5e84b6c.png">
 
