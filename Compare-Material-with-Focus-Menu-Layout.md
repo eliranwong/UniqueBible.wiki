@@ -12,6 +12,20 @@ A screenshot of old Focus menu layout top toolbars:
 
 <img width="1440" alt="old_Focus" src="https://user-images.githubusercontent.com/25262722/167790260-8059fed7-81e6-46cc-8a0d-c9c4cd20a410.png">
 
+# Newer Features First
+
+As we continue to improve the Material menu layout, on-going changes are expected.
+
+The following description is ordered with newer features placed higher than the others.
+
+# Instant Highlights
+
+An "Instant Highlight" button is added, right next to command entry.  You can toggle the "Instant Highlight" feature by toggling the button.
+
+For example, enter "son" in command entry, click the "Instant Highlight" button, and you will get the following result.
+
+<img width="1440" alt="instant_highlight" src="https://user-images.githubusercontent.com/25262722/170000863-2ef45d7d-3bd4-417f-950e-f92cb6fc5987.png">
+
 # Preferences
 
 Preference settings are organised better in material menu layout.  Preferences are divided into two main sections, "Appearance" and "Other Preferences".
