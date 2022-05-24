@@ -50,12 +50,24 @@ This section works with clipboard or direct content for usage with other applica
 
 > Search Currently Opened Bible Version - search for selected text in the currently opened bible version
 
-> Search Currently Opened Bible Book - search for selected text in the currently opened bible book
-
 > Other - other search options are quite self-explanatory.  They search for selected text from various kinds of biblical resources.
 
 # 5 - Work with Text-to-speech Features
 
+> Speak - The first item in this section use default text-to-speech voice to read selected text.  Users can define default text-to-speech voice from menu, UniqueBible > Other Preferences > Select Default Text-to-speech Voice.
+
+> Text-to-speech - select a voice here to read selected text
+
+> Save as MP3 - this feature is available only if you use Google Cloud text-to-speech service or gTTS python package.
+
 # 6 - Work with Translation Features
 
+This section uses Watson translator and Google translate to translate selected text.
+
 # 7 - Work with Context Plugins
+
+This section uses context plugins to work on selected text.
+
+Users can add context plugin via menu Resources > Add > Github Context Plugins.
+
+Users can also enable or disable plugins via menu Plugins > Enable Individual Plugins
