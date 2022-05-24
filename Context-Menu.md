@@ -42,6 +42,16 @@ This section works with clipboard or direct content for usage with other applica
 
 # 4 - Work with Search Features
 
+> Instant Highlight - search for and highlight selected text in the opened content.
+
+> Search - search for selected text with various search options via Master Control Search tab.
+
+> Search Currently Opened Bible Version - search for selected text in the currently opened bible version
+
+> Search Currently Opened Bible Book - search for selected text in the currently opened bible book
+
+> Other - other search options are quite self-explanatory.  They search for selected text from various kinds of biblical resources.
+
 # 5 - Work with Text-to-speech Features
 
 # 6 - Work with Translation Features
