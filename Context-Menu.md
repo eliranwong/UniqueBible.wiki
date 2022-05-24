@@ -1,5 +1,7 @@
 # Context Menu
 
+Context menu features help users to study selected tect or content further.
+
 <img width="349" alt="context_menu_sections" src="https://user-images.githubusercontent.com/25262722/170014453-458845a6-8687-40ff-9dc7-46b01d64b3fb.png">
 
 # 1 - Work with Content Display
