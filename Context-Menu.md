@@ -26,6 +26,10 @@ This sections work with selected verse references.  Users can open in different 
 
 > Compare Reference Row by Row - open selected reference in row-by-row comparison layout
 
+Remarks: When comparison features are triggered, the following bible versions are used for comparison:
+* for Material menu layout users, versions selected in "Multiple Bible Version Selection" drop down menu are used.
+* for other menu layout users, favourite bibles defined in config.py are used. 
+
 Example 1 - Select a few verse references from a pdf file opened on Study Window, then right-click and select Open Reference in > Bible Window:
 
 <img width="1440" alt="open_reference" src="https://user-images.githubusercontent.com/25262722/170020186-f1058e67-8414-43f6-abab-a212f58ad099.png">
