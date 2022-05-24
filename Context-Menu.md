@@ -18,6 +18,10 @@ This sections work with selected verse references.  Users can open in different 
 
 > Open Bookless Reference with Bible Book - open selected bookless reference (see example 2 below) in a chosen book.
 
+> Compare Reference Side by Side - open selected reference in side-by-side comparison layout
+
+> Compare Reference Row by Row - open selected reference in row-by-row comparison layout
+
 Example 1 - Select a few verse references from a pdf file opened on Study Window, then right-click and select Open Reference in > Bible Window:
 
 <img width="1440" alt="open_reference" src="https://user-images.githubusercontent.com/25262722/170020186-f1058e67-8414-43f6-abab-a212f58ad099.png">
@@ -27,6 +31,14 @@ Example 2 - In the following screenshot, references indicated do not contain a b
 <img width="536" alt="bookless_reference" src="https://user-images.githubusercontent.com/25262722/170018779-1ae63ee0-cb9d-4ad9-ad4c-43f4ba028522.png">
 
 # 3 - Work with Clipboard / Third-party Applications
+
+This section works with clipboard or direct content for usage with other applications.
+
+> Copy - copy selected text.  Users can include verse reference with selected text or copy only bible references within selected text.
+
+> Copy all - copy all content either in plain text or html codes.
+
+> Export to - either plain text, pdf file, word document or html file.
 
 # 4 - Work with Search Features
 
