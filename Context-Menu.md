@@ -1,6 +1,8 @@
 # Context Menu
 
-Context menu features help users to study selected tect or content further.
+Context menu features help users to study selected text or content further.
+
+Most features this menu offer work on the text selected by users.
 
 <img width="349" alt="context_menu_sections" src="https://user-images.githubusercontent.com/25262722/170014453-458845a6-8687-40ff-9dc7-46b01d64b3fb.png">
 
@@ -48,9 +50,17 @@ This section works with clipboard or direct content for usage with other applica
 
 > Search - search for selected text with various search options via Master Control Search tab.
 
-> Search Currently Opened Bible Version - search for selected text in the currently opened bible version
+> Search [currently opened bible version] - search for selected text in the currently opened bible version
 
-> Other - other search options are quite self-explanatory.  They search for selected text from various kinds of biblical resources.
+> Search [currently opened bible book] - search for selected text in the currently opened bible book
+
+> Search Other Bible Books - search for selected text in other bible books
+
+> Search Other Bible Versions - search for selected text in other bible versions
+
+> ...
+
+Other search options are quite self-explanatory.  They search for selected text from various kinds of biblical resources.
 
 # 5 - Work with Text-to-speech Features
 
