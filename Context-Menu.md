@@ -4,7 +4,7 @@
 
 # 1 - Work with Content Display
 
-Display Content in Different Ways:
+Display content in different ways:
 
 Options - Console, New Window, Full Screen
 
@@ -12,11 +12,17 @@ Options - Console, New Window, Full Screen
 
 This sections work with selected verse references.  Users can open in different locations, open with different bible versions, or open in comparison layouts.
 
+> Open References in - open selected references in a location users choose
+
+> Open Full Reference with Bible Version - open selected reference with a chosen version.
+
+> Open Bookless Reference with Bible Book - open selected bookless reference (see example 2 below) in a chosen book.
+
 Example 1 - Select a few verse references from a pdf file opened on Study Window, then right-click and select Open Reference in > Bible Window:
 
 <img width="1440" alt="open_reference" src="https://user-images.githubusercontent.com/25262722/170020186-f1058e67-8414-43f6-abab-a212f58ad099.png">
 
-Example 2 - In the following screenshot, references indicated do not contain a book name.  According to context, the author refer to the Fourth Gospel, i.e. John.  In this case, users can select those bookless references, then right-click and select "Open Bookless Reference with Bible Book > John.
+Example 2 - In the following screenshot, references indicated do not contain a book name.  According to the context, the author refers to the Fourth Gospel, i.e. John.  In this case, users can select a reference, e.g. 6:37, then right-click and select "Open Bookless Reference with Bible Book > John.
 
 <img width="536" alt="bookless_reference" src="https://user-images.githubusercontent.com/25262722/170018779-1ae63ee0-cb9d-4ad9-ad4c-43f4ba028522.png">
 
