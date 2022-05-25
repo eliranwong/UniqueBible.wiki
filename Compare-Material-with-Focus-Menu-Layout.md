@@ -18,6 +18,12 @@ As we continue to improve the Material menu layout, on-going changes are expecte
 
 The following description is ordered with newer features placed higher than the others.
 
+# Library Catalog
+
+A library catalog button is newly added to Material menu layout.
+
+<img width="1440" alt="library_catalog_button" src="https://user-images.githubusercontent.com/25262722/170257114-c30716b3-d125-4c9c-836a-0b4aec1f119e.png">
+
 # Instant Highlights
 
 An "Instant Highlight" button is added, right next to command entry.  You can toggle the "Instant Highlight" feature by toggling the button.
