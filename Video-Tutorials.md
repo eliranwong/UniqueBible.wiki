@@ -16,6 +16,8 @@
 
 [Bible Collections](https://www.youtube.com/watch?v=osCKLUft9zQ)
 
+[Library Catalog](https://www.youtube.com/watch?v=8m2reoTtgvY)
+
 
 
 
