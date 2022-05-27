@@ -83,3 +83,18 @@ As mentioned above, all text-to-speech engines, supported by UBA, except python 
 You can make use of multi-line editor in note editor and text-to-speech features together.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/tts_note_editor.png">
+
+# MP3 File Export
+
+These feature is supported only if you use the online tts engines UBA supports.
+
+1) Select text
+
+2) Right-click > select "Save as MP3"
+
+<img width="1264" alt="Screenshot 2022-05-27 at 12 46 34" src="https://user-images.githubusercontent.com/25262722/170693464-eddc5c1f-2d82-406d-bfbf-733107492de1.png">
+
+3) Specify file location and file name
+
+<img width="631" alt="Screenshot 2022-05-27 at 12 47 19" src="https://user-images.githubusercontent.com/25262722/170693443-a396f1ae-3e77-4971-b82c-ee152986ac3e.png">
+
