@@ -32,7 +32,7 @@ Google Cloud Text-to-speech offers more features than the rest of the engines UB
 
 You may set config flags via menu UniqueBible > Config Flags:
 
-<img width="831" alt="Screenshot 2022-05-27 at 12 25 53" src="https://user-images.githubusercontent.com/25262722/170690960-d2a454a6-72d4-44b1-95e2-556091e19ecd.png">
+<img width="310" alt="Screenshot 2022-05-27 at 12 26 45" src="https://user-images.githubusercontent.com/25262722/170690864-dc8ab513-1219-46fa-85ea-7b6987d1cff3.png">
 
 If "credentials_GoogleCloudTextToSpeech.json" is in place, UBA uses Google Cloud Text-to-speech engine automatically.
 
@@ -44,25 +44,23 @@ If "credentials_GoogleCloudTextToSpeech.json" is in not place, the follow config
 
 Enter "speech" in search field to quickly locate the two items mentioned above.
 
-<img width="310" alt="Screenshot 2022-05-27 at 12 26 45" src="https://user-images.githubusercontent.com/25262722/170690864-dc8ab513-1219-46fa-85ea-7b6987d1cff3.png">
+<img width="831" alt="Screenshot 2022-05-27 at 12 25 53" src="https://user-images.githubusercontent.com/25262722/170690960-d2a454a6-72d4-44b1-95e2-556091e19ecd.png">
 
-# Specify Default Text-to-Speech Language:
+# Select Default Text-to-Speech Voice:
 
-Default Text-to-Speech Language applies to "Speak" feature from right-click context menu, if config flag "useLangDetectOnTts" is set to False.
+Default Text-to-Speech Voice is uses with "Speak" feature triggered from right-click context menu:
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/speak.png">
+<img width="635" alt="Screenshot 2022-05-27 at 12 42 10" src="https://user-images.githubusercontent.com/25262722/170692746-e8735c93-9920-4d1b-93f1-c619440ff01e.png">
 
-Default text-to-speech language is configurable via Focus menu layout: UniqueBible > Language Settings > Text-to-Speech Language
+Default text-to-speech language is configurable via Material menu layout: UniqueBible > Other Preferences > Select Default Text-to-speech Voice.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/defat_text-to-speech_language.png">
+<img width="1165" alt="Screenshot 2022-05-27 at 12 36 40" src="https://user-images.githubusercontent.com/25262722/170692060-68b81780-33d5-4e64-b519-bdac362cde6a.png">
 
-# espeak for Linux users
+# Select non-default Voices
 
-Qt text-to-speech engine is used for running text-to-speech feature in UBA.  Linux users can have an extra option to use espeak.
+You can select non-default voices via right-click context menu, master control "Miscellaneous" tab or note editor.
 
-You may read the following link about setup of espeak (some languages, e.g. Chinese & Russian, need an extra step for installation):
-
-https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
+<img width="1280" alt="Screenshot 2022-05-27 at 12 41 25" src="https://user-images.githubusercontent.com/25262722/170692678-0704002a-3f0e-4379-aee5-d9dfbb08c80f.png">
 
 # Changing Text-to-Speech Language on Miscellaneous Tab
 
@@ -77,6 +75,8 @@ Therefore, users can allow quickly change the default text-to-speech language by
 You can adjust speed via Master Control Miscellaneous tab.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/tts_adjust_speed.png">
+
+As mentioned above, all text-to-speech engines, supported by UBA, except python gTTS package, supports speed adjustment.
 
 # Multi-line Editing
 
