@@ -28,17 +28,23 @@ Google Cloud Text-to-speech offers more features than the rest of the engines UB
 
 3) Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in UniqueBibleApp folder.
 
-If "credentials_GoogleCloudTextToSpeech.json" is in place, UBA uses Google Cloud Text-to-speech engine automatically.
-
 # Config flags
 
-We added a config flag "useLangDetectOnTts" in version 21.77, It is set to False by default, because the feature is not always reliable.
-    - Turning it on will use python module "langdetect" to detect language on selected text when user uses "Speak" feature from right-click context menu.
-    - Turning it off will use Default Text-to-Speech language specified by user.
+You may set config flags via menu UniqueBible > Config Flags:
 
-There are several other config flags related to text-to-speech features.
+<img width="831" alt="Screenshot 2022-05-27 at 12 25 53" src="https://user-images.githubusercontent.com/25262722/170690960-d2a454a6-72d4-44b1-95e2-556091e19ecd.png">
 
-You may open "Set Config Flags" Window and hover related flags and read description from tooltips.
+If "credentials_GoogleCloudTextToSpeech.json" is in place, UBA uses Google Cloud Text-to-speech engine automatically.
+
+If "credentials_GoogleCloudTextToSpeech.json" is in not place, the follow config flags control which text-to-speech engine is used.
+
+> forceOnlineTts - in case both online and offline engines are available, UBA uses offline engines by default unless users set this option on to instruct UBA to use online tts engines instead.
+
+> espeak - enable this option on Linux to uses espeak tts engine when "forceOnlineTts" is disabled.
+
+Enter "speech" in search field to quickly locate the two items mentioned above.
+
+<img width="310" alt="Screenshot 2022-05-27 at 12 26 45" src="https://user-images.githubusercontent.com/25262722/170690864-dc8ab513-1219-46fa-85ea-7b6987d1cff3.png">
 
 # Specify Default Text-to-Speech Language:
 
