@@ -1,0 +1,30 @@
+If you have a MP3 audio file of the Bible and want to split it into verse files, follow the below instructions.
+
+1. Install ffmpeg
+
+* [How to Install FFmpeg on Windows](https://www.wikihow.com/Install-FFmpeg-on-Windows)
+* [How to install FFmpeg on Ubuntu 14.04](https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04)
+
+2. Create a data directory in the UBA folder
+
+3. Put the mp3 file and verse info files in the data folder
+
+* The verse info file should contain lines with the following format:
+
+   `{ label: "1", start: 6, end: 10.99 },`
+
+   The label is the verse number and start where the verse starts
+
+   The file can contain other lines (such as html or javascript code), so you can just include an entire html file that
+   has the above info in a javascript block.
+
+4. In the UBA folder, run:
+
+  * python -m tools.SplitMp3File data/your_mp3_file data/your_data_file [Bible] [Book number] [Chapter number]
+
+  Example:
+  * python -m tools.SplitMp3File data/40_Matthew001.mp3 data/40_1.data KJV 40 1
+
+  The verse files will then be created under the /audio/bible directory
+
+
