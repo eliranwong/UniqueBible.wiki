@@ -1,4 +1,4 @@
-If you have a MP3 audio file of the Bible and want to split it into verse files, follow the below instructions.
+If you have a MP3 audio chapter file of the Bible and want to split it into verse files, follow the below instructions.
 
 1. Install ffmpeg
 
