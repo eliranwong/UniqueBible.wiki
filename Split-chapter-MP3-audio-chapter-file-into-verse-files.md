@@ -24,19 +24,19 @@ If you have a MP3 audio chapter file of the Bible and want to split it into vers
 
 4. In the UBA folder, run:
 
-  If your mp3 file is in the data folder:
-
-  * python -m tools.SplitMp3File data/your_mp3_file data/your_data_file [Bible] [Book number] [Chapter number]
-
   If your mp3 file is under the audio/bibles folder:
 
   * python -m tools.SplitMp3File audio/bibles/[Bible]/[Book number]/your_mp3_file data/your_data_file [Bible] [Book number] [Chapter number]
+
+  If your mp3 file is in the data folder:
+
+  * python -m tools.SplitMp3File data/your_mp3_file data/your_data_file [Bible] [Book number] [Chapter number]
 
   Examples:
   * python -m tools.SplitMp3File audio/bibles/MOV/default/41/41_Mark001.mp3 data/mal-41-MRK-001.html MOV 41 1
   * python -m tools.SplitMp3File data/40_Matthew001.mp3 data/40_1.data KJV 40 1
 
-  The verse files will then be created under the /audio/bible directory
+  The verse files will then be created under the /audio/bible/[Bible]/default directory
 
 ## Links
 
