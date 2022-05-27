@@ -98,3 +98,10 @@ These feature is supported only if you use the online tts engines UBA supports.
 
 <img width="631" alt="Screenshot 2022-05-27 at 12 47 19" src="https://user-images.githubusercontent.com/25262722/170693443-a396f1ae-3e77-4971-b82c-ee152986ac3e.png">
 
+# Micron shortcuts
+
+Micron shortcut users can use the following key combo:
+
+> Ctrl+Shift+T - read selected text with default text-to-speech voice
+
+> Ctrl+Shift+Q - close media player, so stop playing
