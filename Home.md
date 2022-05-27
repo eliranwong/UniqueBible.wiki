@@ -51,7 +51,8 @@ Optional Configuration
 * [Colours](https://github.com/eliranwong/UniqueBible/wiki/Customise-Interface-Colours)
 * [Button / Widget Size](https://github.com/eliranwong/UniqueBible/wiki/Change-Icon-or-Widget-Size)
 * [Shortcut Keys](https://github.com/eliranwong/UniqueBible/wiki/Shortcut-Keys)
-* [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-sensitive-features)
+* [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-Menu)
+* [Text-to-speech](https://github.com/eliranwong/UniqueBible/wiki/Text-to-Speech)
 
 ## Command/Searching
 
