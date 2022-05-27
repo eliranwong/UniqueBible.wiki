@@ -1,6 +1,34 @@
 # Text-to-Speech Feature
 
-UBA users can access text-to-speech through right-click context menu "Speak" feature, Master Control "Miscellaneous" tab and Note Editor "Text Utility" toolbar.
+UBA users can access text-to-speech through right-click context menu, Master Control "Miscellaneous" tab and Note Editor "Text Utility" toolbar.
+
+# Text-to-speech Engines
+
+Unique Bible App supports four different text-to-speech engines or modules.  Two of them requires internet connection and two of them does not.
+
+Online Text-to-speech engines:
+
+1) Google Cloud Text-to-speech service - personal credential required (see below); nice voices with support of many languages; voice setup is not required; support speed adjustment and mp3 file export.  Read more at https://cloud.google.com/text-to-speech
+
+2) Python gTTS package - UBA installs this package for users on startup; no setup is required; support mp3 file export. However, this package does not support speed adjustment.  Read more at https://pypi.org/project/gTTS/
+
+Offline Text-to-speech engines:
+
+3) Espeak - online tts engine for Linux users; support speed adjustment and multiple languages; setup is required, e.g. https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
+
+4) QTextToSpeech - support multiple languages on Windows and macOS; setup of non-default voices is required; support speed adjustment.  However, its behaviour varies across different platforms.  In addition, it does not support mp3 file export.
+
+# Setup of Google Cloud Text-to-speech
+
+Google Cloud Text-to-speech offers more features than the rest of the engines UBA supports.  However, it requires extra steps for setup:
+
+1) Create a credential key for Google Cloud text-to-speech service and download it. Read for details at https://cloud.google.com/text-to-speech/docs/before-you-begin
+
+2) Rename the credential key file to "credentials_GoogleCloudTextToSpeech.json"
+
+3) Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in UniqueBibleApp folder.
+
+If "credentials_GoogleCloudTextToSpeech.json" is in place, UBA uses Google Cloud Text-to-speech engine automatically.
 
 # Config flags
 
