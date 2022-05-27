@@ -16,7 +16,7 @@ Offline Text-to-speech engines:
 
 3) Espeak - online tts engine for Linux users; support speed adjustment and multiple languages; setup is required, e.g. https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
 
-4) QTextToSpeech - support multiple languages on Windows and macOS; setup of non-default voices is required; support speed adjustment.  However, its behaviour varies across different platforms.  In addition, it does not support mp3 file export.
+4) QTextToSpeech - built-in qt tts engine; support multiple languages on Windows and macOS; setup of non-default voices is required; support speed adjustment.  However, its behaviour varies across different platforms.  In addition, it does not support mp3 file export.
 
 # Setup of Google Cloud Text-to-speech
 
