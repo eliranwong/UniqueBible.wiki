@@ -27,4 +27,10 @@ If you have a MP3 audio file of the Bible and want to split it into verse files,
 
   The verse files will then be created under the /audio/bible directory
 
+## Links
+
+[Jump directly to part of mp3 when playing a chapter file](https://github.com/eliranwong/UniqueBible/issues/1034)
+
+
+
 
