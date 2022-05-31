@@ -1,3 +1,9 @@
+# Requirement for running UBA desktop version on macOS with Apple chip:
+
+Python version 3.10.4
+
+Unique Bible Apple version 30.12
+
 # Install UBA on macOS Big Sur with Latest M1 Chip
 
 Basically, you simply need to download UBA and run it if you have Python and git in place.
@@ -6,11 +12,9 @@ Steps to set up for a fresh installation:
 
 1) Install Python Library
 
-We found an issue with Python 3.9.6 at the time of writing this page, but we managed to run UBA with Python 3.8.10, available for download at https://www.python.org/downloads/mac-osx/. Under "Python 3.8.10 - May 3, 2021", you should see two options:
+We managed to run UBA desktop version with python version 3.10.4 on macOS with Apple chip:
 
-Choose "<a href='https://www.python.org/ftp/python/3.8.10/python-3.8.10-macos11.pkg'>Download macOS 64-bit universal2 installer</a>" if you use latest Apple M1 chip on your device.
-
-Choose "<a href='https://www.python.org/ftp/python/3.8.10/python-3.8.10-macosx10.9.pkg'>Download macOS 64-bit Intel installer</a>" if you use Intel chip on your device.
+The python version 3.10.4 installer, which we use, was downloaded from https://www.python.org/downloads/
 
 2) Download git
 
