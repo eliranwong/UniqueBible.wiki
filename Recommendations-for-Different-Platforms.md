@@ -18,9 +18,13 @@ webtop version is better unless you know very well how to manage python library,
 
 # macOS (Apple chip, e.g. M1)</u></b>
 
-webtop version is definitely the best option for Apple chip users, read:
+webtop version may save users time from setup, read:
 
 > https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED
+
+for desktop version installation, read:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur-with-Latest-M1-Chip
 
 # Chrome OS
 
