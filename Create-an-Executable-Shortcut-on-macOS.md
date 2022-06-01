@@ -54,19 +54,18 @@ Select "Save" from "File" menu.
 
 <img width="1039" alt="save1" src="https://user-images.githubusercontent.com/25262722/171370608-a396e70d-f7a6-4954-9e30-dc13813e161b.png">
 
-Enter "UniqueBible" next to "Save As:".
+Enter "UniqueBible" next to "Save As:" and change "Where" option to "Applications"
 
 <img width="420" alt="save2" src="https://user-images.githubusercontent.com/25262722/171370602-d1b84819-5826-429d-b1f7-315264d013f0.png">
-
-Change "Where" option to "Applications"
+Select "Save".
 
 <img width="349" alt="save3" src="https://user-images.githubusercontent.com/25262722/171370610-7e782bc7-b796-4c10-901a-a741357f3b03.png">
 
-Select "Save".
+# 4 - Change Icon
+
+Locate "UniqueBible" app in Applications directory.
 
 <img width="757" alt="save4" src="https://user-images.githubusercontent.com/25262722/171370611-dbb4d009-9013-4444-af6f-e72465fbf6c8.png">
-
-# 4 - Change Icon
 
 Right-click the UniqueBible app in Applications directory, and select "Get Info".
 
