@@ -36,9 +36,15 @@ In search field, enter "open", and drag "Open Finder Items" to the area on the r
 
 <img width="1440" alt="workflow2" src="https://user-images.githubusercontent.com/25262722/171370417-12e58c79-98c3-4873-b344-960ba99f3207.png">
 
+Change the "Open with" option to "other"
+
 <img width="238" alt="workflow3" src="https://user-images.githubusercontent.com/25262722/171370414-bcb85992-bef7-4fe8-ad51-1315f856d3c6.png">
 
+Locate and open "Utilities"
+
 <img width="812" alt="workflow4" src="https://user-images.githubusercontent.com/25262722/171370408-5f155680-ad61-49bd-b6b7-0bc1eabbaf61.png">
+
+Select "Terminal"
 
 <img width="809" alt="workflow5" src="https://user-images.githubusercontent.com/25262722/171370405-aa128662-a66e-4398-9da3-a29313b73757.png">
 
