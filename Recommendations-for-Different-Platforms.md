@@ -24,7 +24,7 @@ webtop version may save users time from setup, read:
 
 for desktop version installation, read:
 
-https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-with-Latest-M1-Chip
+> https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-with-Latest-M1-Chip
 
 # Chrome OS
 
