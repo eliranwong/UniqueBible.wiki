@@ -57,6 +57,7 @@ Select "Save" from "File" menu.
 Enter "UniqueBible" next to "Save As:" and change "Where" option to "Applications"
 
 <img width="420" alt="save2" src="https://user-images.githubusercontent.com/25262722/171370602-d1b84819-5826-429d-b1f7-315264d013f0.png">
+
 Select "Save".
 
 <img width="349" alt="save3" src="https://user-images.githubusercontent.com/25262722/171370610-7e782bc7-b796-4c10-901a-a741357f3b03.png">
