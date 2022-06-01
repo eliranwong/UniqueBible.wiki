@@ -10,6 +10,14 @@ Steps:
 
 1. Open Automator
 
+2. Create a workflow
+
+3. Save as an Application
+
+4. Change Icon
+
+# 1 - Open Automator
+
 Launch Automator from Applications directory
 
 <img width="804" alt="automator1" src="https://user-images.githubusercontent.com/25262722/171370447-ed96aad7-6d12-4ef3-9bf0-c8df969c7cbb.png">
@@ -18,7 +26,7 @@ Choose "Application"
 
 <img width="1012" alt="automator2" src="https://user-images.githubusercontent.com/25262722/171370442-c1b2817e-451a-4b76-b0f1-548a970335b6.png">
 
-2. Create a workflow
+# 2 - Create a workflow
 
 Drag the file UniqueBible/uba.py to the Automator.
 
@@ -33,13 +41,6 @@ In search field, enter "open", and drag "Open Finder Items" to the area on the r
 <img width="812" alt="workflow4" src="https://user-images.githubusercontent.com/25262722/171370408-5f155680-ad61-49bd-b6b7-0bc1eabbaf61.png">
 
 <img width="809" alt="workflow5" src="https://user-images.githubusercontent.com/25262722/171370405-aa128662-a66e-4398-9da3-a29313b73757.png">
-
-
-3. Save as an Application
-
-4. Change Icon
-
-# 1 - Open Automator
 
 # 4 - Change Icon
 
