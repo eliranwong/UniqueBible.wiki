@@ -77,3 +77,11 @@ Drag the UniqueBible.app icon from UniqueBible/htmlResources/UniqueBibleApp.png 
 <img width="1012" alt="replace_icon1" src="https://user-images.githubusercontent.com/25262722/171368887-04782bc1-97e2-4747-9906-02ee98803d1f.png">
 
 <img width="997" alt="replace_icon2" src="https://user-images.githubusercontent.com/25262722/171368908-8c626213-4512-4a88-bee5-7c588f0871ce.png">
+
+# Done!
+
+You can now launch Unique Bible app from Applications directory or spotlight search.
+
+<img width="806" alt="Applications_folder" src="https://user-images.githubusercontent.com/25262722/171364973-213166b7-2c2f-41e6-895d-d67f5c2d2735.png">
+
+<img width="1440" alt="open" src="https://user-images.githubusercontent.com/25262722/171365509-b66e8a1d-b917-4216-b068-5a3ee442018f.png">
