@@ -10,7 +10,30 @@ Steps:
 
 1. Open Automator
 
+Launch Automator from Applications directory
+
+<img width="804" alt="automator1" src="https://user-images.githubusercontent.com/25262722/171370447-ed96aad7-6d12-4ef3-9bf0-c8df969c7cbb.png">
+
+Choose "Application"
+
+<img width="1012" alt="automator2" src="https://user-images.githubusercontent.com/25262722/171370442-c1b2817e-451a-4b76-b0f1-548a970335b6.png">
+
 2. Create a workflow
+
+Drag the file UniqueBible/uba.py to the Automator.
+
+<img width="1440" alt="workflow1" src="https://user-images.githubusercontent.com/25262722/171370426-3bed5bfb-3c4b-41bf-ac01-346e16cad420.png">
+
+In search field, enter "open", and drag "Open Finder Items" to the area on the right side.
+
+<img width="1440" alt="workflow2" src="https://user-images.githubusercontent.com/25262722/171370417-12e58c79-98c3-4873-b344-960ba99f3207.png">
+
+<img width="238" alt="workflow3" src="https://user-images.githubusercontent.com/25262722/171370414-bcb85992-bef7-4fe8-ad51-1315f856d3c6.png">
+
+<img width="812" alt="workflow4" src="https://user-images.githubusercontent.com/25262722/171370408-5f155680-ad61-49bd-b6b7-0bc1eabbaf61.png">
+
+<img width="809" alt="workflow5" src="https://user-images.githubusercontent.com/25262722/171370405-aa128662-a66e-4398-9da3-a29313b73757.png">
+
 
 3. Save as an Application
 
