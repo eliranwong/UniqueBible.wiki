@@ -37,3 +37,7 @@ Open your "Terminal" app located in "Applications > Utilites" and run:
 Open your "Terminal" app located in "Applications > Utilites" and run:
 
 > python3 UniqueBible/uba.py
+
+# Application shortcut
+
+https://github.com/eliranwong/UniqueBible/wiki/Create-an-Executable-Shortcut-on-macOS
