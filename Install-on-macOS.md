@@ -26,7 +26,7 @@ macOS Sierra (version 10.12) or later
 
 # To macOS Big Sur Users with Latest Apple M1 Chip
 
-https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-Big-Sur-with-Latest-M1-Chip
+https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS-with-Latest-M1-Chip
 
 # To macOS Big Sur Users with Intel Chip
 
