@@ -22,6 +22,26 @@ Select text and right-click to use context menu for reading with non-default voi
 
 You can add more voices via macOS "System Preferences".
 
+Open "System Preferences" with spotlight.
+
+<img width="961" alt="voice1" src="https://user-images.githubusercontent.com/25262722/171614182-73d2da07-e23f-40ff-9268-0a7750226ef9.png">
+
+Select "Accessibility.
+
+<img width="669" alt="voice2" src="https://user-images.githubusercontent.com/25262722/171613856-a72a96c2-6637-41bf-8d9a-dd7e1cb1b7cc.png">
+
+<img width="674" alt="voice3" src="https://user-images.githubusercontent.com/25262722/171613859-9e24fa61-3d54-46b3-9cc6-9092b41d114d.png">
+
+<img width="671" alt="voice4" src="https://user-images.githubusercontent.com/25262722/171613864-9fea4359-792f-4953-b9ef-6b34fd9bbc1b.png">
+
+<img width="671" alt="voice5" src="https://user-images.githubusercontent.com/25262722/171613866-809d40f6-184b-4188-b2d7-a31e17aa709e.png">
+
+# Speed Adjustment
+
+You can also adjust voice speed via "System Preferences"
+
+<img width="674" alt="speed" src="https://user-images.githubusercontent.com/25262722/171613868-66c0c640-4351-40c9-bb42-5e9c9093f6e1.png">
+
 # A Note about MP3 Export
 
 MP3 export with macOS tts is only available if users have "ffmpeg" package installed.
