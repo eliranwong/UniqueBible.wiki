@@ -26,13 +26,19 @@ Open "System Preferences" with spotlight.
 
 <img width="961" alt="voice1" src="https://user-images.githubusercontent.com/25262722/171614182-73d2da07-e23f-40ff-9268-0a7750226ef9.png">
 
-Select "Accessibility.
+Select "Accessibility".
 
 <img width="669" alt="voice2" src="https://user-images.githubusercontent.com/25262722/171613856-a72a96c2-6637-41bf-8d9a-dd7e1cb1b7cc.png">
 
+Select "Spoken Content".
+
 <img width="674" alt="voice3" src="https://user-images.githubusercontent.com/25262722/171613859-9e24fa61-3d54-46b3-9cc6-9092b41d114d.png">
 
+To add more voices, select "Customise".
+
 <img width="671" alt="voice4" src="https://user-images.githubusercontent.com/25262722/171613864-9fea4359-792f-4953-b9ef-6b34fd9bbc1b.png">
+
+For example, to add more Greek voices, enter "Greek" to filter available voice, and select the voices you want.
 
 <img width="671" alt="voice5" src="https://user-images.githubusercontent.com/25262722/171613866-809d40f6-184b-4188-b2d7-a31e17aa709e.png">
 
