@@ -58,6 +58,16 @@ Default text-to-speech language is configurable via Material menu layout: Unique
 
 <img width="1165" alt="Screenshot 2022-05-27 at 12 36 40" src="https://user-images.githubusercontent.com/25262722/170692060-68b81780-33d5-4e64-b519-bdac362cde6a.png">
 
+# Select Second and Third Text-to-speech Voices
+
+Users can have two more handy text-to-speech buttons displayed on the second top toolbar.  With three buttons in place, users can quickly use three different voices to read selected or entered text.  For example, users who study original bible languages may like to select English, Hebrew and Greek voices for the three buttons.
+
+<img width="434" alt="second_voice" src="https://user-images.githubusercontent.com/25262722/171733797-6fe73c12-a261-47f6-b0a2-5539248f16f0.png">
+
+The second and the third instant TTS buttons are visible only if you define the second and the third voices via material menu layout menu.
+
+<img width="689" alt="second_voice2" src="https://user-images.githubusercontent.com/25262722/171733801-8a799d28-5f16-42d3-88d6-ac0fdec7e527.png">
+
 # Select non-default Voices
 
 You can select non-default voices via right-click context menu, master control "Miscellaneous" tab or note editor.
