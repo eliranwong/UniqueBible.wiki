@@ -59,3 +59,9 @@ MP3 export with macOS tts is only available if users have "ffmpeg" package insta
 Users may use homebrew (https://brew.sh) to install "ffmpeg" by running:
 
 > brew install ffmpeg
+
+# Setup Three Buttons for Three Different Voices
+
+Users can setup three buttons for three different voices, for example, on macOS, '[en_GB] Daniel' for English voice, '[he_IL] Carmit' for Hebrew voice, and '[el_GR] Melina' for Greek voice.
+
+Read more at: https://github.com/eliranwong/UniqueBible/wiki/Text-to-Speech#select-second-and-third-text-to-speech-voices
