@@ -1,5 +1,9 @@
 # Use Apple macOS Built-in Text-to-speech
 
+Unique Bible App now support use of Apple macOS built-in text-to-speech and file export.
+
+This wiki page describe how users may use these features.
+
 # Select Default Text-to-speech Voice
 
 Select default text-to-speech voice to work with instant text-to-speech feature.
