@@ -4,7 +4,7 @@ UBA users can access text-to-speech through right-click context menu, Master Con
 
 # Text-to-speech Engines
 
-Unique Bible App supports four different text-to-speech engines or modules.  Two of them requires internet connection and two of them does not.
+Unique Bible App supports five different text-to-speech engines or modules.  Two of them require internet connection, and the rest does not.
 
 Online Text-to-speech engines:
 
@@ -14,9 +14,11 @@ Online Text-to-speech engines:
 
 Offline Text-to-speech engines:
 
-3) Espeak - online tts engine for Linux users; support speed adjustment and multiple languages; setup is required, e.g. https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
+3) Apple macOS built-in tts engine - read https://github.com/eliranwong/UniqueBible/wiki/Use-Apple-macOS-Built-in-Text-to-speech
 
-4) QTextToSpeech - built-in qt tts engine; support multiple languages on Windows and macOS; setup of non-default voices is required; support speed adjustment.  However, its behaviour varies across different platforms.  In addition, it does not support mp3 file export.
+4) Espeak - online tts engine for Linux users; support speed adjustment and multiple languages; setup is required, e.g. https://github.com/eliranwong/ChromeOSLinux/blob/main/multimedia/espeak.md
+
+5) QTextToSpeech - built-in qt tts engine; support multiple languages on Windows and macOS; setup of non-default voices is required; support speed adjustment.  However, its behaviour varies across different platforms.  In addition, it does not support mp3 file export.
 
 # Setup of Google Cloud Text-to-speech
 
