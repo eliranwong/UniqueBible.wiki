@@ -48,9 +48,9 @@ For example, to add more Greek voices, enter "Greek" to filter available voice, 
 
 # Speed Adjustment
 
-You can also adjust voice speed via "System Preferences"
+Speaking rate can be adjusted via Master Control Miscellaneous tab:
 
-<img width="674" alt="speed" src="https://user-images.githubusercontent.com/25262722/171613868-66c0c640-4351-40c9-bb42-5e9c9093f6e1.png">
+<img width="769" alt="speaking_rate" src="https://user-images.githubusercontent.com/25262722/171687373-880a297c-7da3-4061-a2df-834dfe08c4b7.png">
 
 # A Note about MP3 Export
 
