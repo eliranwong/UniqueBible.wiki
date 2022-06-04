@@ -1,7 +1,7 @@
 # Overview
 
-* Create a local repository
 * Create a blank repository in GitHub
+* Create a local repository
 * Upload data from local repository to GitHub repository
 
 Prerequisites:
@@ -12,11 +12,26 @@ Naming convention:
 * Name your repo as UBA-type-description, where type can be Bibles, Books, Commentary, Devotionals, EPUB, PDF, Plugins-Menu, Plugins-Context.
 * Example: UBA-PDF-Ancient-Israel-History
 
+## Create a repository in GitHub
+
+1. If you don't have a GitHub account, [create an account]](https://github.com/join)
+
+2. In the top right, select the "+" button and select "New Repository"
+
+3. Fill out the data
+* Enter Repository name using above naming convention
+* Add optional description
+* Select "Public" 
+* Select "Creative Commons" license
+
+
 ## Create a local repository
 
-1. Create a local directory using the above naming convention
+1. Clone the repo from GitHub
 
-`mkdir UBA-PDF-Ancient-Israel-History`
+You can get the url to clone from the main page of your repo and click on the green "Code" button.
+
+`git git@github.com:otseng/UBA-PDF-Ancient-Israel-History.git`
 
 2. Copy all your files into the directory
 
@@ -32,9 +47,8 @@ Naming convention:
 
 6. Commit the files into the local repo
 
-`git commit -m "Init"`
+`git commit -m "Add files"`
 
-## Create a blank repository in GitHub
 
 ## Upload data from local repository to GitHub repository
 
