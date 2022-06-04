@@ -4,13 +4,13 @@ Unique Bible App support system tray in desktop version.
 
 With system tray enabled, users can run UBA in the background or call UBA anytime they need it.
 
-<img width="367" alt="system_tray_macOS1" src="https://user-images.githubusercontent.com/25262722/172002427-2e4cde5e-5c3a-4b15-9fac-d0ef965f1271.png">
+<img width="344" alt="system_tray_macOS2" src="https://user-images.githubusercontent.com/25262722/172002430-bc1bf565-0313-4e27-a7d9-dbd757f7f5b5.png">
 
 # Work with Clipboard
 
 The system tray enables users to work with the copied text in the clipboard.  For example, users may copy a bible reference, select "Open Clipboard Text Bible References" to open the reference in UBA.  Remarks: The keyboard shortcut combo for copying text is "Cmd+C" on macOS, and "Ctrl+C" on Windows, Linux, and ChromeOS.
 
-<img width="344" alt="system_tray_macOS2" src="https://user-images.githubusercontent.com/25262722/172002430-bc1bf565-0313-4e27-a7d9-dbd757f7f5b5.png">
+<img width="367" alt="system_tray_macOS1" src="https://user-images.githubusercontent.com/25262722/172002427-2e4cde5e-5c3a-4b15-9fac-d0ef965f1271.png">
 
 # Use Context Plugin with System Tray
 
@@ -28,7 +28,17 @@ Users can change app icon colour via Material menu layout menu UniqueBible > App
 
 System tray is enabled automatically on Windows and macOS.  As not all Linux desktop support system tray, Linux users need to enable UBA manually on their own choice.
 
-To enable system try on Linux desktop, go to material menu "UniqueBible > Set Config Flags"
+To enable system try on Linux desktop:
+
+1) Go to material menu "UniqueBible > Set Config Flags" to open Config Flags Window
+
+2) Enter "Linux" in search field to filter available options.
+
+3) Check the option "enableSystemTrayOnLinux"
+
+4) Restart UBA.
+
+![enableSystemTrayOnLinux](https://user-images.githubusercontent.com/25262722/172003965-042c97df-0162-4ad8-a7e1-61b3ac6843d2.png)
 
 Below is a screenshot of UBA system tray taken from Linux Ubuntu desktop.
 
