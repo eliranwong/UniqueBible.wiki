@@ -53,6 +53,7 @@ Optional Configuration
 * [Shortcut Keys](https://github.com/eliranwong/UniqueBible/wiki/Shortcut-Keys)
 * [Context menu](https://github.com/eliranwong/UniqueBible/wiki/Context-Menu)
 * [Text-to-speech](https://github.com/eliranwong/UniqueBible/wiki/Text-to-Speech)
+* [System Tray](https://github.com/eliranwong/UniqueBible/wiki/UBA-System-Tray)
 
 ## Command/Searching
 
