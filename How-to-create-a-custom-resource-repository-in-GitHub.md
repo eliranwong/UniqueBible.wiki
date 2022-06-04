@@ -49,7 +49,11 @@ You can get the url to clone from the main page of your repo and click on the gr
 
 `git commit -m "Add files"`
 
-
 ## Upload data from local repository to GitHub repository
 
+1. Run git push
+
+`git push -u origin main`
+
+2. Go to your repo in your browser and verify all the files are there.
 
