@@ -9,8 +9,8 @@ Prerequisites:
 * [Setup SSH git access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 Naming convention:
-* Name your repo as UBA-type-description, where type can be Bibles, Books, Commentary, Devotionals, EPUB, PDF, Plugins-Menu, Plugins-Context.
-* Example: UBA-PDF-Ancient-Israel-History
+* Name your repo as UBA-type-description, where type can be Bibles, Books, Commentaries, Devotionals, EPUB, PDF, Plugins-Context, Plugins-Layout, Plugins-Menu, Plugins-Startup, Plugins-Shutdown.
+* Examples: UBA-PDF-Ancient-Israel-History, UBA-Books-My-personal-sermons, UBA-Commentaries-Foreign-langages, UBA-Plugins-Menu-Custom-Settings
 
 ## Create a repository in GitHub
 
@@ -24,6 +24,7 @@ Naming convention:
 * Select "Public" 
 * Select "Creative Commons" license
 
+![](https://i.imgur.com/J3XkS8k.png)
 
 ## Create a local repository
 
