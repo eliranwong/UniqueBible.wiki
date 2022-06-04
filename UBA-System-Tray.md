@@ -44,7 +44,9 @@ To enable system try on Linux desktop:
 
 ![system_tray_ubuntu](https://user-images.githubusercontent.com/25262722/172002508-06daa594-facf-413f-bf68-256f8a30998b.png)
 
-# Screenshot of UBA System Tray on Windows Desktop
+# Use UBA System Tray on Windows Desktop
+
+System tray menu comes up when users click the system tray icons on macOS or Linux.  However, on Windows, users right-clicks, instead of click, on the system icon in order to open the menu.
 
 ![Windows_system_tray](https://user-images.githubusercontent.com/25262722/172006018-9fa7696e-3909-4e8f-aae0-ddd4c3809c2f.png)
 
