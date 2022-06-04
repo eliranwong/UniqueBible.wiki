@@ -40,6 +40,12 @@ To enable system try on Linux desktop:
 
 ![enableSystemTrayOnLinux](https://user-images.githubusercontent.com/25262722/172003965-042c97df-0162-4ad8-a7e1-61b3ac6843d2.png)
 
-Below is a screenshot of UBA system tray taken from Linux Ubuntu desktop.
+# Screenshot of UBA System Tray on Linux Ubuntu Desktop
 
 ![system_tray_ubuntu](https://user-images.githubusercontent.com/25262722/172002508-06daa594-facf-413f-bf68-256f8a30998b.png)
+
+# Screenshot of UBA System Tray on Windows Desktop
+
+![Windows_system_tray](https://user-images.githubusercontent.com/25262722/172006018-9fa7696e-3909-4e8f-aae0-ddd4c3809c2f.png)
+
+
