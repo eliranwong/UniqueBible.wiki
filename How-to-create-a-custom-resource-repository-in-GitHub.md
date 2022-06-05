@@ -58,3 +58,7 @@ You can get the url to clone from the main page of your repo and click on the gr
 
 2. Go to your repo in your browser and verify all the files are there.
 
+## Add custom resource repo to UBA
+
+See [User Customer Repos](https://github.com/eliranwong/UniqueBible/wiki/User-Custom-Repos)
+
