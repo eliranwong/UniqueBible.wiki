@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 * Create a blank repository in GitHub
 * Create a local repository
