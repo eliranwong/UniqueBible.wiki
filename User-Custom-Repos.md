@@ -3,7 +3,7 @@
 UBA has the ability to support custom resource repos for Bibles, Books, Commentaries, Devotionals, PDF, DOCX, MP3, and MP4 files.  This allows anyone to publish their own resources and allows another UBA user to download them.
 
 Use cases:
-* Build your own personal library and store them in GitHub and be able to access those files from any of your computers
+* Build your own personal library and store them in GitHub and be able to access those files from any computer
 * Create Bible study material and share them with your Bible study group
 * Create a music or video repository and access them from any computer
 * Build a PDF collection of your favorite topic and share with others
