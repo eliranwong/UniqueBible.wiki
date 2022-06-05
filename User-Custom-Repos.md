@@ -17,4 +17,11 @@ Click Add to add a repository.  For example, enter "Ancient Israel History" for 
 
 ## Creating your own custom repo in GitHub
 
-See https://github.com/eliranwong/UniqueBible/wiki/How-to-create-a-custom-resource-repository-in-GitHub
+See [How to create a custom resource repository in GitHub](https://github.com/eliranwong/UniqueBible/wiki/How-to-create-a-custom-resource-repository-in-GitHub)
+
+## Public user custom repos
+
+|Name|Type|Repo|
+|---|---|---|
+|Ancient Israel history | pdf | otseng/UBA-PDF-Ancient-Israel-History |
+
