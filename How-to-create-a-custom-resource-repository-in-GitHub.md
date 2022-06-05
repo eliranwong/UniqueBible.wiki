@@ -60,5 +60,5 @@ You can get the url to clone from the main page of your repo and click on the gr
 
 ## Add custom resource repo to UBA
 
-See [User Customer Repos](https://github.com/eliranwong/UniqueBible/wiki/User-Custom-Repos)
+See [User Custom Repos](https://github.com/eliranwong/UniqueBible/wiki/User-Custom-Repos)
 
