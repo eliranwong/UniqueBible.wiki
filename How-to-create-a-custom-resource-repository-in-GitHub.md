@@ -9,8 +9,8 @@ Prerequisites:
 * [Setup SSH git access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 Naming convention:
-* Name your repo as UBA-type-description, where type can be Bibles, Books, Commentaries, Devotionals, EPUB, PDF, Plugins-Context, Plugins-Layout, Plugins-Menu, Plugins-Startup, Plugins-Shutdown.
-* Examples: UBA-PDF-Ancient-Israel-History, UBA-Books-My-personal-sermons, UBA-Commentaries-Foreign-langages, UBA-Plugins-Menu-Custom-Settings
+* Name your repo as UBA-type-description, where type can be Bibles, Books, Commentaries, Devotionals, EPUB, PDF, MP3, MP4.
+* Examples: UBA-PDF-Ancient-Israel-History, UBA-Books-My-personal-sermons, UBA-Commentaries-Foreign-langages, UBA-MP3-Worship-Music
 
 ## Create a repository in GitHub
 
