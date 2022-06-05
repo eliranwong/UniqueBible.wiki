@@ -14,7 +14,7 @@ Naming convention:
 
 ## Create a repository in GitHub
 
-1. If you don't have a GitHub account, [create an account]](https://github.com/join)
+1. If you don't have a GitHub account, [create an account](https://github.com/join)
 
 2. In the top right, select the "+" button and select "New Repository"
 
