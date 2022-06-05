@@ -8,6 +8,7 @@ Use cases:
 * Create a music or video repository and access them from any computer
 * Build a PDF collection of your favorite topic and share with others
 * Create a devotional and allow others to use it
+* Create your own Bible translation and share it with the world
 
 ## Adding a custom repo to download from
 
