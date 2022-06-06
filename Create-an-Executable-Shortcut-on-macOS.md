@@ -52,7 +52,7 @@ Select "Terminal"
 
 Select "Save" from "File" menu.
 
-<img width="268" alt="appShortcut4" src="https://user-images.githubusercontent.com/25262722/172221074-8db96f6c-a6f4-4f9f-9304-70ba1fcfd7ca.png">
+<img width="1056" alt="appShortcut3" src="https://user-images.githubusercontent.com/25262722/172221072-f5879353-2a94-4716-8d89-0f7a0f14f21f.png">
 
 Enter "UniqueBible" next to "Save As:" and change "Where" option to "Applications"
 
