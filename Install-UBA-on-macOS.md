@@ -102,9 +102,14 @@ In the first run, Unique Bible App automatically install all required and featur
 
 Select "OK" to update required files.
 
-<img width="1440" alt="finish1" src="https://user-images.githubusercontent.com/25262722/172212947-d9cf3eed-e826-49ee-a0bc-caa5d9ce368a.png">
+<img width="1440" alt="finish1" src="https://user-images.githubusercontent.com/25262722/172214699-d95fe1c4-5e9d-4710-803d-e70d7783eff9.png">
 
 Congratulations!  With steps above, you should finally see Unique Bible App loaded with bible content.
 
 <img width="1440" alt="finish2" src="https://user-images.githubusercontent.com/25262722/172212953-b6401fa5-1583-4a10-b2b2-3c5ea5a325fa.png">
 
+# Run Unique Bible App after initial Setup
+
+The steps above are required to be done once.
+
+For future run, simply double-click the shortcut file "uba.sh". 
