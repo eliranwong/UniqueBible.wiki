@@ -56,6 +56,6 @@ To enable system try on Linux desktop:
 
 System tray menu comes up when users click the system tray icons on macOS or Linux.  However, on Windows, users right-clicks, instead of click, on the system icon in order to open the menu.
 
-![Windows_system_tray](https://user-images.githubusercontent.com/25262722/172006018-9fa7696e-3909-4e8f-aae0-ddd4c3809c2f.png)
+<img width="900" alt="clipboard_monitoring_open" src="https://user-images.githubusercontent.com/25262722/172105655-88718c03-5cc9-44cc-a353-900694fa7fd6.png">
 
 
