@@ -1,4 +1,18 @@
-There are several different ways to install Unique Bible App.  We would like to give you a quick overview on what, in our opinions, is the easiest installation method on each platform:
+There are many different ways to install Unique Bible App.  We would like to give you a quick overview on what, in our opinions, is the easiest installation method on each platform:
+
+# For Non-technical Users
+
+For non-technical users who do not want to handle command-line tools, we provide step-by-step guide for installing Unique Bible App on Windows and macOS without any command entry.
+
+* Windows: https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows
+
+* macOS: https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS
+
+# For Technical Users
+
+For technical users, who are comfortable to handle command line tools, please read instructions below.
+
+Unique Bible App desktop version also runs on Linux and ChromeOS, please read links below.
 
 # Windows
 
@@ -64,6 +78,14 @@ If internet access is not an issue to you, you may want to check one of our web 
 
 > https://bible.gospelchurch.uk
 
-# A Note on Storage Requirement
+# Help about choice between Desktop and Webtop version.
 
-Though webtop version is easier to be installed on most OSs, it requires more storage space than other installation methods do.
+Webtop version has the same interface across different platforms.
+
+With webtop version, users can install UBA on a single device and access it on the same network.
+
+Webtop version requires less handling of command-line tools and less steps to set up libraries.
+
+However, Webtop version requires larger storage size.
+
+In addition, use of clipboard with webtop version is not straightforward as webtop is a standalone os environment.  Copying and pasting across apps outside the webtop requires an extra step.
