@@ -30,7 +30,7 @@ Choose "Application"
 
 Drag the file UniqueBible/uba.sh to the Automator.
 
-[Please note the file we work on here is "uba.sh" not "uba.py"]
+[Please note that the file we work on here is "uba.sh" not "uba.py"]
 
 <img width="1440" alt="appShortcut1" src="https://user-images.githubusercontent.com/25262722/172221045-e5094c6f-1a9e-49e7-b74b-3a71aefbc859.png">
 
