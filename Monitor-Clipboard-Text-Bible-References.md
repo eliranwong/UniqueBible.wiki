@@ -97,7 +97,9 @@ Remarks: the "Dock" icon locates at the bottom of the screen by default.  Click 
 
 <img width="723" alt="clipboard_monitor_macOS4" src="https://user-images.githubusercontent.com/25262722/172105388-5697b05f-9aa0-469d-828a-6dc60cf8f7cd.png">
 
-# A note about macOS
+# Notification on macOS
+
+<img width="367" alt="notification_open" src="https://user-images.githubusercontent.com/25262722/172148808-97116e04-5618-49a4-b0bb-5870489614db.png">
 
 To receive notification on macOS about opening copied reference, users need to enable notification in system preferences.
 
