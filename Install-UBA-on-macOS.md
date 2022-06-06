@@ -46,9 +46,9 @@ You may want to move the UBA folder "UniqueBible-main" to where you want to stor
 
 # Step 3 - Create a shortcut file
 
-Inside the downloaded folder, locate file "uba.py" and double-click it.
+Inside the downloaded folder, locate file "uba.py" and double-click it or right-click and select "Python Launcher" of the latest python version you installed in the step above.
 
-<img width="667" alt="runShortcut1" src="https://user-images.githubusercontent.com/25262722/172206341-a8661ac5-809c-4a5b-b54a-e05f2b8af436.png">
+<img width="755" alt="createShortcut1" src="https://user-images.githubusercontent.com/25262722/172205572-10b0b97f-a4b2-4c0a-8e8f-3a450f10f8fa.png">
 
 At first, it does nothing, because you need to lift off security restriction before you can create a shortcut file with this method.
 
@@ -60,16 +60,21 @@ As you can see from the following screenshot, "uba.py" was blocked ...
 
 Simply select "Open Anyway".
 
-<img width="670" alt="allowOpen1" src="https://user-images.githubusercontent.com/25262722/172205023-0741563c-4a73-4228-9f6d-5cddcccd3dd3.png">
+<img width="670" alt="allowOpen1" src="https://user-images.githubusercontent.com/25262722/172206872-1fb5cf04-a995-4e70-84a8-5d004eb7c362.png">
 
 Then, select "Open"
 
 <img width="670" alt="allowOpen2" src="https://user-images.githubusercontent.com/25262722/172205027-f27219ca-3555-4f6e-8fe1-580df4b65ef4.png">
 
+Open the file "uba.py" again with "Python Launcher" of the latest python version you installed in step two.
+
 <img width="755" alt="createShortcut1" src="https://user-images.githubusercontent.com/25262722/172205572-10b0b97f-a4b2-4c0a-8e8f-3a450f10f8fa.png">
 
-<img width="1118" alt="createShortcut2" src="https://user-images.githubusercontent.com/25262722/172205587-89852d67-1832-484a-86c2-c6e8419003fb.png">
+After you see "Process completed", you should see a new file "uba.sh" is created in the same folder.
 
+The "uba.sh" is the file, which we would use to run Unique Bible App on macOS.
+
+<img width="1118" alt="createShortcut2" src="https://user-images.githubusercontent.com/25262722/172205587-89852d67-1832-484a-86c2-c6e8419003fb.png">
 
 
 # Step 4 - Double-click the created shortcut file
