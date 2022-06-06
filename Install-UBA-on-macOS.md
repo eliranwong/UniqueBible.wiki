@@ -113,3 +113,9 @@ Congratulations!  With steps above, you should finally see Unique Bible App load
 The steps above are required to be done once.
 
 For future run, simply double-click the shortcut file "uba.sh". 
+
+# Executable App Shortcut
+
+Instead of running UBA with uba.sh, you can create an executable app shortcut.  
+
+Read https://github.com/eliranwong/UniqueBible/wiki/Create-an-Executable-Shortcut-on-macOS
