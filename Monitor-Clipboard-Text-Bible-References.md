@@ -1,0 +1,3 @@
+# Monitor Clipboard Text Bible References
+
+... in progress ...
