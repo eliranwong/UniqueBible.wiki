@@ -1,6 +1,6 @@
 # Install UBA on Windows
 
-Installation on Windows is quite straightforward and easy.  We suggest the following steps for non-technical users, as they do not require handling of command line tools.  There are other installation methods which technical users may prefer, read other methods at https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows 
+Installation on Windows is quite straightforward and easy.  We suggest the following steps for non-technical users, as they do not require handling of command line tools.  There are other installation methods which technical users may prefer, read command-line installation methods at https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows 
 
 # For Non-technical Users
 
