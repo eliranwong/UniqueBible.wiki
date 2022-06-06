@@ -29,7 +29,7 @@ Users can also use keyboard combination below to quickly copy selected text:
 * "Ctrl+C" on Windows and Linux
 * "Cmd+C" on macOS
 
-# When Main Window is Opened
+# When UBA Main Window is Opened
 
 Copy selected bible references to open those references on Bible Window directly.
 
