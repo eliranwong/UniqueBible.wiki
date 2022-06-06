@@ -28,13 +28,15 @@ Choose "Application"
 
 # 2 - Create a workflow
 
-Drag the file UniqueBible/uba.py to the Automator.
+Drag the file UniqueBible/uba.sh to the Automator.
 
-<img width="1440" alt="workflow1" src="https://user-images.githubusercontent.com/25262722/171370426-3bed5bfb-3c4b-41bf-ac01-346e16cad420.png">
+[Please note the file we work on here is "uba.sh" not "uba.py"]
+
+<img width="1440" alt="appShortcut1" src="https://user-images.githubusercontent.com/25262722/172221045-e5094c6f-1a9e-49e7-b74b-3a71aefbc859.png">
 
 In search field, enter "open", and drag "Open Finder Items" to the area on the right side.
 
-<img width="1440" alt="workflow2" src="https://user-images.githubusercontent.com/25262722/171370417-12e58c79-98c3-4873-b344-960ba99f3207.png">
+<img width="1060" alt="appShortcut2" src="https://user-images.githubusercontent.com/25262722/172221068-5990a4f1-3ae1-4def-b737-2560b7ed9e61.png">
 
 Change the "Open with" option to "Other"
 
