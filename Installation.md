@@ -1,3 +1,17 @@
+# For Non-technical Users
+
+For non-technical users who do not want to handle command-line tools, we provide step-by-step guide for installing Unique Bible App on Windows and macOS without any command entry.
+
+* Windows: https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows
+
+* macOS: https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-macOS
+
+# For Technical Users
+
+For technical users, who are comfortable to handle command line tools, please read instructions below.
+
+Unique Bible App desktop version also runs on Linux and ChromeOS, please read links below.
+
 # Our Recommendations
 
 Even on a single operation systems, there are various different ways to get Unique Bible App installed.  This may make it difficult for new UBA users to choose an installation method.  To help you start it quick, we give our recommendations for different platforms at:
