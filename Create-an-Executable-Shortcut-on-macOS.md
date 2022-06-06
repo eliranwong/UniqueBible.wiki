@@ -78,6 +78,12 @@ Drag the UniqueBible.app icon from UniqueBible/htmlResources/UniqueBibleApp.png 
 
 <img width="997" alt="replace_icon2" src="https://user-images.githubusercontent.com/25262722/171368908-8c626213-4512-4a88-bee5-7c588f0871ce.png">
 
+# Launching the Shortcut for the First Time
+
+System asks users for access permission for the first run.  Simply select "OK"
+
+<img width="268" alt="appShortcut4" src="https://user-images.githubusercontent.com/25262722/172221074-8db96f6c-a6f4-4f9f-9304-70ba1fcfd7ca.png">
+
 # Done!
 
 You can now launch Unique Bible app from Applications directory or spotlight search.
