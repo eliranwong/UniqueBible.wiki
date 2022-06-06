@@ -46,7 +46,7 @@ You may want to move the UBA folder "UniqueBible-main" to where you want to stor
 
 # Step 3 - Create a shortcut file
 
-Inside the downloaded folder, locate file "uba.py" and double-click it or right-click and select "Python Launcher" of the latest python version you installed in the step above.
+Inside the downloaded folder, locate file "uba.py" and right-click and select "Python Launcher" of the latest python version you installed in the step above.
 
 <img width="755" alt="createShortcut1" src="https://user-images.githubusercontent.com/25262722/172205572-10b0b97f-a4b2-4c0a-8e8f-3a450f10f8fa.png">
 
@@ -76,5 +76,37 @@ The "uba.sh" is the file, which we would use to run Unique Bible App on macOS.
 
 <img width="1118" alt="createShortcut2" src="https://user-images.githubusercontent.com/25262722/172205587-89852d67-1832-484a-86c2-c6e8419003fb.png">
 
+# Step 4 - Launch Unique Bible App
 
-# Step 4 - Double-click the created shortcut file
+Right click the file "uba.sh" (NOT "uba.py") and select "Open With" > "Other"
+
+<img width="667" alt="runShortcut1" src="https://user-images.githubusercontent.com/25262722/172212924-d69ed76f-078d-4ae9-bd47-08fa40d05171.png">
+
+Select directory "Applications" and double-click to open "Utilities".
+
+<img width="805" alt="runShortcut2" src="https://user-images.githubusercontent.com/25262722/172212934-616854be-4162-460e-9fe0-e75e49cdb27a.png">
+
+Change "Recommended Applications" to "All Applications".
+
+Select "Terminal".
+
+Select "Always Open With"
+
+Select "Open"
+
+<img width="803" alt="runShortcut3" src="https://user-images.githubusercontent.com/25262722/172212937-ce455852-c55c-41d6-9334-857c59bc36e9.png">
+
+In the first run, Unique Bible App automatically install all required and featured packages for users.  Therefore, the first run takes more time than a regular setup.
+
+<img width="1440" alt="finish1" src="https://user-images.githubusercontent.com/25262722/172212947-d9cf3eed-e826-49ee-a0bc-caa5d9ce368a.png">
+
+Select "OK" to update required files.
+
+<img width="1440" alt="finish2" src="https://user-images.githubusercontent.com/25262722/172212953-b6401fa5-1583-4a10-b2b2-3c5ea5a325fa.png">
+
+Congratulations!  Unique Bible App is installed!
+
+<img width="510" alt="finish0" src="https://user-images.githubusercontent.com/25262722/172212942-e5398156-2055-4cdd-b6db-06bed15ffd30.png">
+
+
+
