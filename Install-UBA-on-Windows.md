@@ -1,16 +1,28 @@
 # Install UBA on Windows
 
+Installation on Windows is quite straightforward and easy.  We suggest the following steps for non-technical users, as they do not require handling of command line tools.  There are other installation methods which technical users may prefer, read other methods at https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows 
+
+# For Non-technical Users
+
+Three steps only to set up Unique Bible App desktop version on Windows.
+
+1. Download and Install Python Library
+2. Download and Unpack Unique Bible App zip package
+3. Double-click the file "uba.py"
+
 # Step 1 - Download and Install Python Library
 
-Go to official website:
+Go to https://www.python.org/downloads/ to download official python installer:
+
+[We do recommend the full python package provided by the link above instead of the one downloadable via Microsoft Store app.]
 
 <img width="900" alt="pythonorg" src="https://user-images.githubusercontent.com/25262722/172241689-3a8bef59-046a-4d06-8c8b-53a23c7bd845.png">
 
-You can locate the downloaded installed in "Downloads" folder.
+Locate the downloaded installed in "Downloads" folder.
 
 <img width="524" alt="downloadFolder" src="https://user-images.githubusercontent.com/25262722/172241677-77638a6e-98df-460d-b248-40fed211e284.png">
 
-Double-click the python installer and walk through the installation dialog until python library is installed.
+Double-click the python installer and walk through the installation dialog to install the Python library.
 
 <img width="498" alt="installingpy" src="https://user-images.githubusercontent.com/25262722/172241681-1ba878ce-b486-4265-b946-0a6f07774d28.png">
 
