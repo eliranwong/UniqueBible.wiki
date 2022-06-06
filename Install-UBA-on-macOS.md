@@ -10,7 +10,7 @@ Step 1) Download and install Python Library
 
 Step 2) Download the UBA zip package and Unzip
 
-Step 3) Double click to run uba.py
+Step 3) Double click to run Unique Bible App
 
 # Step 1 - Download and install Python Library
 
@@ -22,4 +22,4 @@ Click the link below and download:
 
 After download, locate it from download folder and unzip it.
 
-# Step 3 - Double click to run uba.py
+# Step 3 - Double click to run Unique Bible App
