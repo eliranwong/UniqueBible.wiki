@@ -77,4 +77,33 @@ Select and copy bible reference(s) opens the verse(s) on Unique Bible App.
 
 ![ubuntu3](https://user-images.githubusercontent.com/25262722/172106039-1868ce57-a797-454c-8862-0f7c5655e5e0.png)
 
-# On macOS and Linux
+# One More Click on macOS and ChromeOS
+
+Clipboard Monitoring feature works on macOS and ChromeOS when UBA main window is active or re-activated.
+
+To enable clipboard monitoring via material menu. (available on both macOS and ChromeOS)
+
+<img width="305" alt="clipboard_monitor_macOS2" src="https://user-images.githubusercontent.com/25262722/172105398-0c6afde9-ccf2-42fa-be12-0e2ad1e17a16.png">
+
+To enable clipboard monitoring via system tray. (available on macOS)
+
+<img width="394" alt="clipboard_monitor_macOS" src="https://user-images.githubusercontent.com/25262722/172105399-1de94cd4-c9ad-464a-8b59-a2564897de4f.png">
+
+After copying bible reference(s) on a third-party application, users need to re-activate Unique Bible App by clicking the "Dock" icon, to open the copied reference(s).
+
+Remarks: the "Dock" icon locates at the bottom of the screen by default.  Click the "Dock" icon, not the system tray icon.
+
+<img width="496" alt="clipboard_monitor_macOS3" src="https://user-images.githubusercontent.com/25262722/172105395-91c96a6e-db34-46a3-889e-4ce60941d6c5.png">
+
+<img width="723" alt="clipboard_monitor_macOS4" src="https://user-images.githubusercontent.com/25262722/172105388-5697b05f-9aa0-469d-828a-6dc60cf8f7cd.png">
+
+# A note about macOS
+
+To receive notification on macOS about opening copied reference, users need to enable notification in system preferences.
+
+<img width="669" alt="notification_on_macOS" src="https://user-images.githubusercontent.com/25262722/172061372-ad93c8ea-c602-44a6-91f3-04c9d247e2bc.png">
+
+# A note about webtop version
+
+UBA clipboard monitoring works with other webtop applications only, as webtop UBA runs within a Linux webtop environment.
+
