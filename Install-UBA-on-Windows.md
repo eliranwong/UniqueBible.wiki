@@ -48,6 +48,8 @@ Browse a location you want to store Unique Bible App home folder and select "Ext
 
 <img width="441" alt="unzip1" src="https://user-images.githubusercontent.com/25262722/172241697-c86a6f41-46ee-426d-b717-77d745fb38e3.png">
 
+In this example, we select "Desktop" as the destination.  You may choose other locations you like.
+
 <img width="459" alt="unzip2" src="https://user-images.githubusercontent.com/25262722/172241698-57c84a80-9315-4f10-a27d-9cdad0807a2f.png">
 
 <img width="441" alt="unzip3" src="https://user-images.githubusercontent.com/25262722/172241699-cb0aa1fe-e4a5-47a5-b29a-c0b36d57ac91.png">
