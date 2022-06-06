@@ -1,6 +1,6 @@
 # UBA System Tray
 
-Unique Bible App support system tray in desktop version.
+Unique Bible App supports system tray in desktop version.
 
 With system tray enabled, users can run UBA in the background or call UBA anytime they need it.
 
