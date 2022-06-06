@@ -2,7 +2,7 @@
 
 This wiki page describes how to install Unique Bible App on macOS.
 
-The instructions below are written for non-technical users.  Technical users may also read: https://github.com/eliranwong/UniqueBible/wiki/installation
+The set up method given below are written for non-technical.  With this method, users do not require typing any command line entry, but it may takes a few more steps, when compared with methods running with command lines.  Technical users may also read command-line installation methods at https://github.com/eliranwong/UniqueBible/wiki/installation
 
 Instructions below do not require command entry:
 
@@ -10,7 +10,9 @@ Step 1) Download and install Python Library
 
 Step 2) Download the UBA zip package and Unzip
 
-Step 3) Double click to run Unique Bible App
+Step 3) Create a shortcut file
+
+Step 4) Double-click the created shortcut file
 
 # Step 1 - Download and install Python Library
 
@@ -42,4 +44,32 @@ You may want to move the UBA folder "UniqueBible-main" to where you want to stor
 
 <img width="1044" alt="ubazip2" src="https://user-images.githubusercontent.com/25262722/172160309-0696c40c-88e0-488c-a8aa-dc46dc60e529.png">
 
-# Step 3 - Double click to run Unique Bible App
+# Step 3 - Create a shortcut file
+
+Inside the downloaded folder, locate file "uba.py" and double-click it.
+
+<img width="667" alt="runShortcut1" src="https://user-images.githubusercontent.com/25262722/172206341-a8661ac5-809c-4a5b-b54a-e05f2b8af436.png">
+
+At first, it does nothing, because you need to lift off security restriction before you can create a shortcut file with this method.
+
+Open macOS "System Preferences", enter "security" to filter out available options.  Select "Security & Privacy".
+
+<img width="842" alt="allowOpen0" src="https://user-images.githubusercontent.com/25262722/172205017-31edf365-6a87-459c-9c79-e54a4d23cc1f.png">
+
+As you can see from the following screenshot, "uba.py" was blocked ...
+
+Simply select "Open Anyway".
+
+<img width="670" alt="allowOpen1" src="https://user-images.githubusercontent.com/25262722/172205023-0741563c-4a73-4228-9f6d-5cddcccd3dd3.png">
+
+Then, select "Open"
+
+<img width="670" alt="allowOpen2" src="https://user-images.githubusercontent.com/25262722/172205027-f27219ca-3555-4f6e-8fe1-580df4b65ef4.png">
+
+<img width="755" alt="createShortcut1" src="https://user-images.githubusercontent.com/25262722/172205572-10b0b97f-a4b2-4c0a-8e8f-3a450f10f8fa.png">
+
+<img width="1118" alt="createShortcut2" src="https://user-images.githubusercontent.com/25262722/172205587-89852d67-1832-484a-86c2-c6e8419003fb.png">
+
+
+
+# Step 4 - Double-click the created shortcut file
