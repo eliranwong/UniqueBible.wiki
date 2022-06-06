@@ -12,6 +12,14 @@ The system tray enables users to work with the copied text in the clipboard.  Fo
 
 <img width="367" alt="system_tray_macOS1" src="https://user-images.githubusercontent.com/25262722/172002427-2e4cde5e-5c3a-4b15-9fac-d0ef965f1271.png">
 
+# Clipboard Monitoring
+
+We have added "Clipboard Monitoring" feature recently.
+
+Read https://github.com/eliranwong/UniqueBible/wiki/Monitor-Clipboard-Text-Bible-References
+
+<img width="394" alt="clipboard_monitor_macOS" src="https://user-images.githubusercontent.com/25262722/172105399-1de94cd4-c9ad-464a-8b59-a2564897de4f.png">
+
 # Use Context Plugin with System Tray
 
 UBA supports use of installed context plugins.  On Bible window and Study window, context plugins work on selected text.  With system tray, triggered context plugins work on the copied text in the clipboard.
