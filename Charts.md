@@ -1,16 +1,16 @@
-# Charts
+# Charts and Table
 
-You can generate a pie chart and a bar chart from bible verse references via context plugin "Charts".
+With context plugin "Charts and Table", you can generate:
 
-The generated charts display distribution of bible references by books.
+* a bar chart
+* a pie chart
+* a table
+
+based on bible references found in the text selection.
+
+The generated charts and table show bible reference distribution by books.
 
 This feature work on any text content displayed on Bible / Study Window.
-
-# Screenshot
-
-In this exmaple, a pie chart and a bar chart are generated from cross-references of Genesis 1:1.
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/charts.png">
 
 # With text selection
 
@@ -20,7 +20,9 @@ With text selection, charts generated are based on bible verse reference(s) in t
 
 2) Right-click
 
-3) Select "plugins > Charts"
+3) Select "plugins > Charts and Table"
+
+<img width="1440" alt="table_charts1" src="https://user-images.githubusercontent.com/25262722/173030797-8d45b7bd-ac26-46b2-8d8d-757c968708fe.png">
 
 # Without text selection
 
@@ -28,4 +30,10 @@ Without text selection, charts generated are based on bible verse reference(s) i
 
 1) Right-click on a Bible / Study Window tab
 
-2) Select "plugins > Charts"
+2) Select "plugins > Charts and Table"
+
+# Screenshot
+
+In this examaple, a table, a pie chart and a bar chart are generated from cross-references result of Psalm 72:2.
+
+<img width="1437" alt="table_charts2" src="https://user-images.githubusercontent.com/25262722/173030781-5a84638c-2fc1-4bb1-8e3c-67bff259ff4f.png">
