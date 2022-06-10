@@ -44,3 +44,22 @@ When PySide2 or PyQt5 is used, UBA uses HTML to display pie chart and bar chart.
 
 <img width="1440" alt="table_charts3" src="https://user-images.githubusercontent.com/25262722/173044927-30462f65-90f1-4006-98e4-1ee47e93cb30.png">
 
+# Compare books or chapters
+
+When selected text contains bible references from more than one book, the plugins generates charts and a table to compare occurrence in books.
+
+When selected text contains references of a single book only, the plugin generates charts and table to compare occurrence in chapters instead.
+
+# Quick Access with Material menu layout toolbar
+
+Material menu layout toolbar provides an icon button for quick access of "Charts and Table" feature.
+
+<img width="1440" alt="charts_table4" src="https://user-images.githubusercontent.com/25262722/173124524-f8b1c9b2-1aca-4a61-8078-b7cd2aa4526e.png">
+
+Clicking this button to generate charts and table based on text in the following priority:
+1. Text selection in the Bible Window
+1. Text selection in the Study Window
+1. Text content in the Study Window
+
+
+
