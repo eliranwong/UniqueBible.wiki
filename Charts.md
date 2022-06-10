@@ -34,6 +34,13 @@ Without text selection, charts generated are based on bible verse reference(s) i
 
 # Screenshot
 
-In this examaple, a table, a pie chart and a bar chart are generated from cross-references result of Psalm 72:2.
+For example, a table, a pie chart and a bar chart are generated from cross-references result of Psalm 72:2.
+
+When PySide6 is used, UBA uses QChart to display pie chart and bar chart.
 
 <img width="1437" alt="table_charts2" src="https://user-images.githubusercontent.com/25262722/173030781-5a84638c-2fc1-4bb1-8e3c-67bff259ff4f.png">
+
+When PySide2 or PyQt5 is used, UBA uses HTML to display pie chart and bar chart.
+
+<img width="1440" alt="table_charts3" src="https://user-images.githubusercontent.com/25262722/173044927-30462f65-90f1-4006-98e4-1ee47e93cb30.png">
+
