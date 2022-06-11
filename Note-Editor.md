@@ -27,7 +27,6 @@ This button below provides a handy way to show or hide UBA Note Editor.
 
 <img width="609" alt="toggle_NoteEditor" src="https://user-images.githubusercontent.com/25262722/173203376-f60980f1-c5ab-40cf-b1e5-3c8dc0d269c6.png">
 
-
 # Quick Insertion of Text or Bible References
 
 To insert text quickly, select text and click the button indicated in the following screenshot.
@@ -53,6 +52,14 @@ From version 30.61, users can dock around the main window or undock from it.
     - When "Note Editor" if first opened, it is docked on the right side of the main window.
     - The "Note Editor" can be undocked from the main window by dragging the "Note Editor" menu bar out of the main window.
     - The docking position of the "Note Editor" can also be changed to the left, top, right or bottom of the main window by dragging.
+
+* config.dockNoteEditorOnStartupOnStartup
+
+Option config.dockNoteEditorOnStartupOnStartup is configurable via "Set Config Flags" window.
+
+    - Note Editor can be docked around the main window whether config.dockNoteEditorOnStartupOnStartup is set to True or False.
+    - The only difference is that Note Editor launches with a docked position when config.dockNoteEditorOnStartupOnStartup is set to True.
+    - In contrast, Note Editor launches as a floating window when config.dockNoteEditorOnStartupOnStartup is set to False.
 
 # Screenshots
 
