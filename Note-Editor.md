@@ -53,7 +53,7 @@ From version 30.61, users can dock around the main window or undock from it.
     - The "Note Editor" can be undocked from the main window by dragging the "Note Editor" menu bar out of the main window.
     - The docking position of the "Note Editor" can also be changed to the left, top, right or bottom of the main window by dragging.
 
-* config.dockNoteEditorOnStartupOnStartup
+# config.dockNoteEditorOnStartupOnStartup
 
 Option config.dockNoteEditorOnStartupOnStartup is configurable via "Set Config Flags" window.
 
