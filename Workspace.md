@@ -12,6 +12,6 @@ The added content, which can be read-only or editable, is shown as individual wi
 
 # Add content to Workspace as editable text
 
-# Workspace Window Arrangement
+# Arrange Workspace Windows
 
 # Additional Text Editor
