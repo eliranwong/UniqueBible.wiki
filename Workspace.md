@@ -38,6 +38,36 @@ You can launch Workspace of add clipboard text to Workspace via System Tray
 
 # Side Bar Buttons
 
+From top to bottom:
+
+- Load Workspace from Directory: Workspace default directory is "workspace", you can save workspace files into multiple different directories for different study materials and load them with this button.
+
+- Save Workspace in Directory: You can make use of this feature to save different grouped content into different directories.
+
+- Tile: Arrange windows with "Tile" style.
+
+- Cascade: Arrange windows with "Cascade" style.
+
+- Clear All: Close all opened windows.
+
+- Text Editor: launch the Workspace built-in mini text editor.
+
+- Open Document in Reader: Open Document in Reader.  Supported formats: "txt", "uba", "csv", "doc", "docx", "eml", "epub", "gif", "jpg", "jpeg", "json", "html", "htm", "mp3", "msg", "odt", "ogg", "pdf", "png", "pptx", "ps", "rtf", "tiff", "tif", "wav", "xlsx", "xls".  If selected file is an image, text is extract from the image via OCR feature.
+
+- Open Document in Editor: See description above, the only difference is that the content is opened in editor instead of reader.
+
+- Insert Image into Reader: Insert image into reader without text extraction mentioned above.
+
+- Insert Image into Editor: Insert image into editor.
+
+- Instant Highlight: Search for words and highlight them in all windows.
+
+- Remove Instant Highlight: Remove all instant highlights.
+
+- Main Window: Show UBA main window.
+
+- Help button: Launch web browser to open this wiki page.
+
 <img width="37" alt="sidebar" src="https://user-images.githubusercontent.com/25262722/174283866-4c792f1c-98f5-4711-90c8-ab690a21555a.png">
 
 # Mini Text Editor
