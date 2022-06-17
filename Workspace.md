@@ -50,7 +50,7 @@ From top to bottom:
 
 - Save Workspace in Directory: You can make use of this feature to save different grouped content into different directories.
 
-- Create Reference Book from Workspace: Create a UBA reference book.  Users can locate or open the created book via Master Control Library 1 tab.
+- Create Reference Book from Workspace: Create a UBA reference book.  Users can locate or open the created book via Master Control Library 1 tab.  Created file is named as the name of directory which contains the Workspace files.  By default, Workspace directory is "workspace".  Therefore, the reference book created by default is named as "workspace.book".
 
 - Tile: Arrange windows with "Tile" style.
 
