@@ -30,11 +30,15 @@ Right-click and select "Add to Workspace".  This work also on the bottom window.
 
 <img width="497" alt="ws4" src="https://user-images.githubusercontent.com/25262722/173866623-847ed50d-f1fa-41f6-b575-7c3a8c82e77c.png">
 
-# Arrange Workspace Windows
+# System Tray Integration
 
-Windows can be arranged with "Tile" or "Cascade" style, with buttons indicated below:
+You can launch Workspace of add clipboard text to Workspace via System Tray
 
-<img width="83" alt="ws6" src="https://user-images.githubusercontent.com/25262722/173866639-f2251bf2-d967-43ef-ad8e-a68a85c27977.png">
+<img width="616" alt="SystemTray" src="https://user-images.githubusercontent.com/25262722/174283868-a3ba2255-046e-4645-a137-a3e1a7ba9168.png">
+
+# Side Bar Buttons
+
+<img width="37" alt="sidebar" src="https://user-images.githubusercontent.com/25262722/174283866-4c792f1c-98f5-4711-90c8-ab690a21555a.png">
 
 # Mini Text Editor
 
@@ -52,4 +56,12 @@ Buttons from left to right:
 
 <img width="472" alt="mini_text_editor" src="https://user-images.githubusercontent.com/25262722/174283863-137799a4-96b1-4c6e-b83b-19906b1cb5ed.png">
 
+# Search Text
 
+You can use instant highlight feature to search for words and highlight them in all windows.
+
+<img width="1440" alt="workspace_search" src="https://user-images.githubusercontent.com/25262722/174284242-189b2973-d7b3-49d4-abfa-42e4f4b3ad5e.png">
+
+# Auto-Save
+
+<img width="740" alt="savingOrder" src="https://user-images.githubusercontent.com/25262722/174283877-3c3d4d4d-9101-4e0f-bbb7-369634700e2f.png">
