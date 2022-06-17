@@ -64,4 +64,12 @@ You can use instant highlight feature to search for words and highlight them in 
 
 # Auto-Save
 
+Workspace has auto-save feature.  As there are multiple windows, users can choose the following options for saving window content.  This affects how content is loaded and arranged next time Workspace is launched.
+
+If order is CreationOrder (the default), the windows are sorted in the order in which they were inserted into the workspace. 
+
+If order is StackingOrder , the windows are listed in their stacking order, with the topmost window as the last item in the list. 
+
+If order is ActivationHistoryOrder , the windows are listed according to their recent activation history.
+
 <img width="740" alt="savingOrder" src="https://user-images.githubusercontent.com/25262722/174283877-3c3d4d4d-9101-4e0f-bbb7-369634700e2f.png">
