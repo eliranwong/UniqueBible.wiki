@@ -40,6 +40,8 @@ You can launch Workspace of add clipboard text to Workspace via System Tray
 
 # Side Bar Buttons
 
+<img width="34" alt="workspace_sidebar" src="https://user-images.githubusercontent.com/25262722/174391960-6c35643a-5884-43ab-af15-f23904ccf818.png">
+
 From top to bottom:
 
 - Refresh: Reload all windows according to <a href="https://github.com/eliranwong/UniqueBible/wiki/Workspace#auto-save-and-saving-order">saving order</a>.
@@ -73,8 +75,6 @@ From top to bottom:
 - Main Window: Show UBA main window.
 
 - Help button: Launch web browser to open this wiki page.
-
-<img width="34" alt="workspace_sidebar" src="https://user-images.githubusercontent.com/25262722/174391960-6c35643a-5884-43ab-af15-f23904ccf818.png">
 
 # Mini Text Editor
 
