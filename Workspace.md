@@ -26,9 +26,11 @@ Study Window content can be quickly added to Workspace via the left toolbar [Mat
 
 # Add content via Context menu
 
-Right-click and select "Add to Workspace".  This work also on the bottom window.
+More options to add content to Workspace via right-click context menu.  These options are accessible via most windows including the bottom window.
 
-<img width="497" alt="ws4" src="https://user-images.githubusercontent.com/25262722/173866623-847ed50d-f1fa-41f6-b575-7c3a8c82e77c.png">
+You can add all content, text selection only or bible references in text selection.
+
+<img width="752" alt="via_context_menu" src="https://user-images.githubusercontent.com/25262722/174290829-ba3457de-51e9-4cdd-a5d5-3e3761abfba5.png">
 
 # System Tray Integration
 
