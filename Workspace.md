@@ -42,6 +42,8 @@ You can launch Workspace of add clipboard text to Workspace via System Tray
 
 From top to bottom:
 
+- Refresh: Reload all windows according to <a href="https://github.com/eliranwong/UniqueBible/wiki/Workspace#auto-save">saving order</a>.
+
 - Load Workspace from Directory: Workspace default directory is "workspace", you can save workspace files into multiple different directories for different study materials and load them with this button.
 
 - Save Workspace in Directory: You can make use of this feature to save different grouped content into different directories.
@@ -70,7 +72,7 @@ From top to bottom:
 
 - Help button: Launch web browser to open this wiki page.
 
-<img width="37" alt="sidebar" src="https://user-images.githubusercontent.com/25262722/174283866-4c792f1c-98f5-4711-90c8-ab690a21555a.png">
+<img width="34" alt="workspace_sidebar" src="https://user-images.githubusercontent.com/25262722/174391960-6c35643a-5884-43ab-af15-f23904ccf818.png">
 
 # Mini Text Editor
 
@@ -94,7 +96,7 @@ You can use instant highlight feature to search for words and highlight them in 
 
 <img width="1440" alt="workspace_search" src="https://user-images.githubusercontent.com/25262722/174284242-189b2973-d7b3-49d4-abfa-42e4f4b3ad5e.png">
 
-# Auto-Save
+# Auto-Save and Saving Order
 
 Workspace has auto-save feature.  As there are multiple windows, users can choose the following options for saving window content.  This affects how content is loaded and arranged next time Workspace is launched.
 
