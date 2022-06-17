@@ -6,7 +6,7 @@ From version 30.69, UBA added a Workspace window, to which users can add multipl
 
 The added content, which can be read-only or editable, is shown as individual window within the Workspace window.
 
-<img width="1440" alt="ws5" src="https://user-images.githubusercontent.com/25262722/173866633-a0f5a40c-d116-4547-ba58-93cc29eecc2c.png">
+<img width="1440" alt="overview" src="https://user-images.githubusercontent.com/25262722/174283873-32e9d7db-cde0-4441-a616-218314b0f659.png">
 
 # Show Workspace
 
@@ -36,10 +36,20 @@ Windows can be arranged with "Tile" or "Cascade" style, with buttons indicated b
 
 <img width="83" alt="ws6" src="https://user-images.githubusercontent.com/25262722/173866639-f2251bf2-d967-43ef-ad8e-a68a85c27977.png">
 
-# Additional Text Editor
+# Mini Text Editor
 
-Users can only an additional "Text Editor" on workspace with the button indicated below.  This may help users to draft ideas.
+Workspace has a built-in mini "Text Editor".
 
-<img width="84" alt="ws7" src="https://user-images.githubusercontent.com/25262722/173866640-a59d8511-d433-49f8-971b-793567db329c.png">
+Buttons from left to right:
+
+* Change Window Title
+
+* Save as UBA note file
+
+* Swap between HTML format or plain text style
+
+* Search field for finding text quickly
+
+<img width="472" alt="mini_text_editor" src="https://user-images.githubusercontent.com/25262722/174283863-137799a4-96b1-4c6e-b83b-19906b1cb5ed.png">
 
 
