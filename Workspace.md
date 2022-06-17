@@ -42,11 +42,13 @@ You can launch Workspace of add clipboard text to Workspace via System Tray
 
 From top to bottom:
 
-- Refresh: Reload all windows according to <a href="https://github.com/eliranwong/UniqueBible/wiki/Workspace#auto-save">saving order</a>.
+- Refresh: Reload all windows according to <a href="https://github.com/eliranwong/UniqueBible/wiki/Workspace#auto-save-and-saving-order">saving order</a>.
 
 - Load Workspace from Directory: Workspace default directory is "workspace", you can save workspace files into multiple different directories for different study materials and load them with this button.
 
 - Save Workspace in Directory: You can make use of this feature to save different grouped content into different directories.
+
+- Create Reference Book from Workspace: Create a UBA reference book.  Users can locate or open the created book via Master Control Library 1 tab.
 
 - Tile: Arrange windows with "Tile" style.
 
