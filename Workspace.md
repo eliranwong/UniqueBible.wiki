@@ -72,4 +72,6 @@ If order is StackingOrder , the windows are listed in their stacking order, with
 
 If order is ActivationHistoryOrder , the windows are listed according to their recent activation history.
 
+You can configure it via Material menu "Other Preferences > Select Workspace Saving Order"
+
 <img width="740" alt="savingOrder" src="https://user-images.githubusercontent.com/25262722/174283877-3c3d4d4d-9101-4e0f-bbb7-369634700e2f.png">
