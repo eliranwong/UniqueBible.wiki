@@ -32,6 +32,32 @@ else
 . displayMessage not 0 or 1
 fi
 ```
+Note: if commands cannot be nested
+
+Access config values with curly brace
+
+```
+. displayMessage {mainText}
+. displayMessage {commentaryText}
+
+```
+
+Getting selected text
+
+```
+. getSelectedText
+if config.selectedText
+CONCORDANCE:::KJVx:::{selectedText}
+fi
+```
+
+Getting clipboard text
+
+```
+if config.clipboardText
+CONCORDANCE:::KJVx:::{clipboardText}
+fi
+```
 
 ## UBA commands
 
