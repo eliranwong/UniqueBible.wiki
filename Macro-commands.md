@@ -32,7 +32,7 @@ else
 . displayMessage not 0 or 1
 fi
 ```
-Note: if commands cannot be nested
+Note: if commands can be nested
 
 Access config values with curly brace
 
