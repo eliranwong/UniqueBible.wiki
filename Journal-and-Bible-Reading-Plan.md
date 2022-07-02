@@ -2,6 +2,27 @@
 
 "Journal and Bible Reading Plan" is a UBA menu plugin, installed by default, available from version 31.02.
 
+<img width="960" alt="Journal_and_Bible Reading_Plan" src="https://user-images.githubusercontent.com/25262722/177005980-5d6d337a-dd9d-455a-a70c-f64c013b9069.png">
+
+# When it is first launched
+
+On the left side,
+
+* A calendar is displayed on the left, with today selected by default.
+* Jewish day, month and festival of the selected day is displayed under the calendar.  Festival information is only available if the selected day falls within a Jewish festival.
+* Buttons at the left column bottom open, edit or search journal.
+
+In the middle,
+
+* A list is of saved journals is displayed in the middle.  Only entries within the month being shown on the calendar is displayed.  Therefore, the list changes when users change the month of the calendar.
+* The list also changes when users preform a search for journals.
+* The refresh button at the bottom helps users quickly display available journals within a month after doing a search.
+
+On the Right,
+
+* A 365-Day Bible Reading Plan is displayed.  Read more about it in the rest of this wiki page.
+* Clicking the today information text quickly select today on the calendar.  This is useful when users manually select a day different from today and want to select today again.
+
 # 365 Reading Portions
 
 The reading plan is provided by https://www.biblica.com/resources/reading-plans/ online.
