@@ -1,6 +1,6 @@
 # Introduction
 
-Unique Bible App Desktop version support use of Google API Key
+Unique Bible App Desktop version support use of Google API Key for displaying Google Maps
 
 # Configuration
 
