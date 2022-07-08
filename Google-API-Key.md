@@ -35,6 +35,27 @@ With UBA closed,
 
 # Setting Key Restrictions
 
-To enhance security and protect your API key from being misuse, you may want to set up key restrictions.
+To enhance security and protect your API key from being potential misuse from others, you may want to set up key restrictions.
 
 Below shows steps to allow your Maps API key to be used with Unique Bible App desktop / webtop version.
+
+1. Go to https://console.cloud.google.com/apis/dashboard
+2. Select "Credentials"
+3. Select your newly created "Maps API Key"
+
+<img width="1440" alt="Locate_maps_api_key" src="https://user-images.githubusercontent.com/25262722/178034335-f1b480f0-4116-487e-ba20-ad14e972de5d.png">
+
+4. In section "Application Restrictions", select HTTP referrers (web sites)"
+5. Select "Add Item"
+6. Enter __file_url__/[UniqueBibleApp_home_folder_path]/htmlResources/*
+
+For example, in our example shown below, our Unique Bible App home folder path is "/Users/username/uniquebibleapp-webtop/UniqueBible".
+
+Therefore, we entered "__file_url__//Users/username/uniquebibleapp-webtop/UniqueBible/htmlResources/*"
+
+<img width="1440" alt="setup_key_restrictions" src="https://user-images.githubusercontent.com/25262722/178034366-ed3f41c6-e5ea-427b-919e-6b308ad48e86.png">
+
+7. Do not forget to select "Save" to save the restriction you defined.
+
+<img width="601" alt="save_settings" src="https://user-images.githubusercontent.com/25262722/178034411-6007c56b-42ce-4818-9558-9dd1f1e34580.png">
+
