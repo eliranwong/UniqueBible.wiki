@@ -42,6 +42,16 @@ With location(s) selected, users can:
 
 * click "Web Browser" button to display a Google map on web browser.
 
+# Clear All Button
+
+Users can use the "Clear All" button to remove all selection in the multiple location selection drop menu menu.
+
+# Select All Button
+
+Users can use the "Select All" button to select all locations mentioned in the bible and display a bible map, like the one below:
+
+<img width="1440" alt="all_bible_locations" src="https://user-images.githubusercontent.com/25262722/178078992-ccc63726-7cea-4b5d-8643-307f76a2a30e.png">
+
 # Add Locations According to Bible Reference
 
 When "Bible Locations" is launched, the bible reference field is set to the currently bible reference opened on the Bible Window.
@@ -50,7 +60,9 @@ Users can manually edit the reference.
 
 The four buttons "Book", "Chapter", "Verse", "Range", help users quickly add locations to the drop down menu mentioned above, according to the bible reference entered.
 
-* Book - Add all locations of the book of the bible reference.  For example, if Acts 16:1 is entered as reference, all locations mentioned in the book of Acts are added to the drop down menu.
+* Book - Add all locations of the book of the bible reference.  For example, if Genesis 1:1 is entered as reference, all locations mentioned in the book of Genesis are added to the drop down menu.
+
+<img width="1440" alt="all_locations_in_Genesis" src="https://user-images.githubusercontent.com/25262722/178082911-cf4dac52-9f64-4cbd-a3ac-5bf75d7bd53b.png">
 
 * Chapter - Add all locations of the chapter of the bible reference.  For example, if Acts 16:1 is entered as reference, all locations mentioned in Acts 16 are added to the drop down menu.
 
@@ -90,9 +102,9 @@ For example, to display Jericho and Jerusalem on a Google Maps:
 
 4) Open a Google map.
 
-<img width="1440" alt="locations_search_02" src="https://user-images.githubusercontent.com/25262722/178103644-0a0e3eca-bb01-4abf-8444-eb01f8bc5120.png">
-
 <img width="786" alt="locations_search_01" src="https://user-images.githubusercontent.com/25262722/178103657-53afb88b-76bc-4ee3-93d6-1eadfd0be5bf.png">
+
+<img width="1440" alt="locations_search_02" src="https://user-images.githubusercontent.com/25262722/178103644-0a0e3eca-bb01-4abf-8444-eb01f8bc5120.png">
 
 # More
 
