@@ -18,35 +18,35 @@ Enhancement on top of the original database:
 1. Select Search > Bible Locations from menu to insert search keywords for bible locations "SEARCHTOOL:::EXLBL:::" into the command line field.
 2. Enter a bible location after the keywords to perform a search, e.g. SEARCHTOOL:::EXLBL:::Jerusalem.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_menu_search.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_menu_search.png">
 
 # To search a bible location as you read
 
 Select a bible location, right-click and select "Bible Locations" from context menu.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_context_menu.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_context_menu.png">
 
 # Exact match of Search Result
 
 e.g. search for "Jerusalem"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_exact_match.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_exact_match.png">
 
 # Partial match of Search Result
 
 e.g. search for "Beth"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_partial_match.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_partial_match.png">
 
 # To list all topics
 
 Do not enter a name for search of bible locations to list all locations available, i.e. simply enter "SEARCHTOOL:::EXLBL:::"
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_list_all_topics.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_list_all_topics.png">
 
 # Content
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_content.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_content.png">
 
 1. Open a bible map, which is smaller in size but larger in scale, on a new window.
 2. Open a bible map, which is larger both in size and scale, on a new window.
@@ -58,4 +58,4 @@ Do not enter a name for search of bible locations to list all locations availabl
 
 Open a bible map with either left or right upper button in a new window.  At the bottom, click the link to open the image with an external application.
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bl_open_in_default_app.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bl_open_in_default_app.png">
