@@ -11,7 +11,7 @@ Enhancement on top of the original database:
 
 # How it looks like?
 
-<img src="https://github.com/eliranwong/UniqueBible/blob/master/screenshots/screenshot_bible_maps_enhanced.png">
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot_bible_maps_enhanced.png">
 
 # To launch a search for bible locations from menu bar
 
