@@ -55,6 +55,8 @@ Optional Configuration
 * [Text-to-speech](https://github.com/eliranwong/UniqueBible/wiki/Text-to-Speech)
 * [System Tray](https://github.com/eliranwong/UniqueBible/wiki/UBA-System-Tray)
 * [Workspace](https://github.com/eliranwong/UniqueBible/wiki/Workspace)
+* [Bible Maps & Locations](https://github.com/eliranwong/UniqueBible/wiki/Bible-Locations)
+* [Journal and Bible Reading Plan](https://github.com/eliranwong/UniqueBible/wiki/Journal-and-Bible-Reading-Plan)
 
 ## Command/Searching
 
