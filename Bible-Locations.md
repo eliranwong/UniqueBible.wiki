@@ -42,6 +42,58 @@ With location(s) selected, users can:
 
 * click "Web Browser" button to display a Google map on web browser.
 
+# Add Locations According to Bible Reference
+
+When "Bible Locations" is launched, the bible reference field is set to the currently bible reference opened on the Bible Window.
+
+Users can manually edit the reference.
+
+The four buttons "Book", "Chapter", "Verse", "Range", help users quickly add locations to the drop down menu mentioned above, according to the bible reference entered.
+
+* Book - Add all locations of the book of the bible reference.  For example, if Acts 16:1 is entered as reference, all locations mentioned in the book of Acts are added to the drop down menu.
+
+* Chapter - Add all locations of the chapter of the bible reference.  For example, if Acts 16:1 is entered as reference, all locations mentioned in Acts 16 are added to the drop down menu.
+
+* Verse - Add all locations of the verse of the bible reference.  For example, if Acts 16:1 is entered as reference, all locations mentioned in Acts 16:1 are added to the drop down menu.
+
+* Range - Add all locations of a range of verses.  For example, to study locations in Paul's second missionary journey:
+
+1. Enter "Act 15:36-18:22" in the bible reference field.
+
+2. Click "Range"
+
+3. Open a Google map
+
+<img width="784" alt="range_locations" src="https://user-images.githubusercontent.com/25262722/178103474-48e0f7e5-fcb4-4f5f-9829-74b10d6564dd.png">
+
+<img width="1440" alt="Act 15_36-18_22" src="https://user-images.githubusercontent.com/25262722/178103272-6a95c21c-78c8-4fb5-8e06-a211355251a0.png">
+
+# Hover and Click Location Pins
+
+Both hover and clicking location pins show labels of the places.
+
+Clicking location pins also display links for opening exhaustive library of bible locations content of the places.
+
+<img width="1440" alt="example_info_links" src="https://user-images.githubusercontent.com/25262722/178103340-a0aaed88-4539-475c-9294-fc909cc9e62d.png">
+
+# Search for Locations
+
+Users can also search and add locations to the multiple location selection dropdown menu.
+
+For example, to display Jericho and Jerusalem on a Google Maps:
+
+1) Enter "Jer" in the search field
+
+2) Select "Jericho" and "Jerusalem" on the search result list.
+
+3) Click "Add Selected Locations" button.
+
+4) Open a Google map.
+
+<img width="1440" alt="locations_search_02" src="https://user-images.githubusercontent.com/25262722/178103644-0a0e3eca-bb01-4abf-8444-eb01f8bc5120.png">
+
+<img width="786" alt="locations_search_01" src="https://user-images.githubusercontent.com/25262722/178103657-53afb88b-76bc-4ee3-93d6-1eadfd0be5bf.png">
+
 # More
 
 Bible Locations are also integrated into smart indexes and context menu.
