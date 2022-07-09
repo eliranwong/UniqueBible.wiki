@@ -52,11 +52,11 @@ Below shows steps to allow your Maps API key to be used with Unique Bible App de
 
 4. In section "Application Restrictions", select HTTP referrers (web sites)"
 5. Select "Add Item"
-6. Enter __file_url__/[UniqueBibleApp_home_folder_path]/htmlResources/*
+6. Enter \_\_file_url\_\_/[UniqueBibleApp_home_folder_path]/htmlResources/*
 
 For example, in our example shown below, our Unique Bible App home folder path is "/Users/username/uniquebibleapp-webtop/UniqueBible".
 
-Therefore, we entered "__file_url__//Users/username/uniquebibleapp-webtop/UniqueBible/htmlResources/*"
+Therefore, we entered "\_\_file_url\_\_//Users/username/uniquebibleapp-webtop/UniqueBible/htmlResources/*"
 
 <img width="1440" alt="setup_key_restrictions" src="https://user-images.githubusercontent.com/25262722/178034366-ed3f41c6-e5ea-427b-919e-6b308ad48e86.png">
 
