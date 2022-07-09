@@ -22,6 +22,26 @@ On the right, the interface helps users to select multiple locations mentioned i
 
 At the bottom, the button gives users a quick access to this wiki page.
 
+# Calculate Distance between Two Locations
+
+<img width="997" alt="distance_calculate" src="https://user-images.githubusercontent.com/25262722/178105887-8e43c83c-2dff-4f35-9e95-f31eea9db273.png">
+
+The interface on the left is quite self-explanatory.  Simply select two different locations to see the distance between them in kilometre or mile.
+
+# Select Multiple Locations
+
+<img width="784" alt="manual_selection" src="https://user-images.githubusercontent.com/25262722/178104005-923e81bf-14e5-4dc6-95af-0bc854c47b23.png">
+
+Users can manually select multiple bible locations using the drop down menu indicated above.
+
+With location(s) selected, users can:
+
+* click "Library Links" button to display Exhaustive Library links on Study Window.
+
+* click "Study Window" button to display a Google map on Study Window.
+
+* click "Web Browser" button to display a Google map on web browser.
+
 # More
 
 Bible Locations are also integrated into smart indexes and context menu.
