@@ -28,6 +28,16 @@ At the bottom, the button gives users a quick access to this wiki page.
 
 The interface on the left is quite self-explanatory.  Simply select two different locations to see the distance between them in kilometre or mile.
 
+# Open Google Maps
+
+The rest of the page will describe how to generate Google Maps with multiple bible locations pinned on it.
+
+A Google API key is optional, but it is nice to have a Google API key, which you may find more information about it at the following wiki page:
+
+https://github.com/eliranwong/UniqueBible/wiki/Google-API-Key
+
+With a Google API key, Google maps created display lots of marks showing "For development purposes only"
+
 # Select Multiple Locations
 
 <img width="784" alt="manual_selection" src="https://user-images.githubusercontent.com/25262722/178104005-923e81bf-14e5-4dc6-95af-0bc854c47b23.png">
