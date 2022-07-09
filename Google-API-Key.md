@@ -27,15 +27,18 @@ After you created a Google Maps API key:
 
 <img width="1440" alt="Locate_maps_api_key" src="https://user-images.githubusercontent.com/25262722/178034335-f1b480f0-4116-487e-ba20-ad14e972de5d.png">
 
-With UBA closed,
-1. Manually edit config.py
-2. Locate and edit myGoogleApiKey = ''
-3. Paste your Maps API Key <b>INSIDE</b> the quotation marks
-4. Save config.py
+5. Select from menu "UniqueBible > Other Preferences > Enter Google API Key"
+
+<img width="562" alt="enter_api_key" src="https://user-images.githubusercontent.com/25262722/178118042-1b35c1c0-bd8d-4624-af58-3fc8bf2c6308.png">
+
+6. Paste your Google Maps API Key into the entry field
+7. Select "OK".
+
+<img width="204" alt="enter_api_key2" src="https://user-images.githubusercontent.com/25262722/178118045-d3256db9-f175-4b85-aef2-3aa2b7550614.png">
 
 # Setting Key Restrictions
 
-To enhance security and protect your API key from being potential misuse from others, you may want to set up key restrictions.
+This is optional, but to enhance security and protect your API key from being potential misuse from others, you may want to set up key restrictions.
 
 Below shows steps to allow your Maps API key to be used with Unique Bible App desktop / webtop version.
 
