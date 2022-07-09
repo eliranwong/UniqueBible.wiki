@@ -1,8 +1,10 @@
 # Introduction
 
-Unique Bible App Desktop version support use of Google API Key for displaying Google Maps.
+Unique Bible App Desktop version support use of Google API Key for displaying Google Maps when users:
 
-This is especially useful when users use menu plugin "Bible Locations" to display multiple bible locations on Google maps.
+* Read Exhaustive Library of Bible Locations articles with config flag "alwaysDisplayStaticMaps" disabled.  With config."alwaysDisplayStaticMaps" set to False, UBA embeds a Google maps within Exhaustive Library of Bible Locations articles.
+
+* Create customised Google Maps with multiple bible locations pinned via UBA menu plugin "<a href='https://github.com/eliranwong/UniqueBible/wiki/Bible-Locations'>Bible Locations</a>".
 
 It is optional to get a Google Maps.  Without an API key, created bible maps, which use Google Maps Platform, show marks "For development purposes only".  It would be nice to get an API key to get rid of the marks.
 
