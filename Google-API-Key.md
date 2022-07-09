@@ -6,7 +6,7 @@ Unique Bible App Desktop version support use of Google API Key for displaying Go
 
 * Create customised Google Maps with multiple bible locations pinned via UBA menu plugin "<a href='https://github.com/eliranwong/UniqueBible/wiki/Bible-Locations'>Bible Locations</a>".
 
-It is optional to get a Google Maps.  Without an API key, created bible maps, which use Google Maps Platform, show marks "For development purposes only".  It would be nice to get an API key to get rid of the marks.
+It is optional to get a Google Maps API Key.  Without an API key, google maps can still be displayed, but with marks "For development purposes only" on it.  It would be nice to get an API key to get rid of the marks.
 
 # Get a Google Maps API Key
 
