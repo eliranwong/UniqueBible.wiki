@@ -16,6 +16,8 @@ At the time of writing this wiki page, Google offers $200 monthly usage credit f
 
 <img width="638" alt="get_200_ussage_montly_credit_for_free" src="https://user-images.githubusercontent.com/25262722/178036598-dc92a110-d609-4366-994e-7a0e685fc7c1.png">
 
+![enable_google_map_platform](https://user-images.githubusercontent.com/25262722/178160848-1097b27d-eb55-4979-8a51-3efa20955971.png)
+
 The monthly usage credit should be enough for general use of UBA menu plugin "Bible Locations".
 
 # Configuration
