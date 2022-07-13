@@ -56,6 +56,7 @@ Optional Configuration
 * [System Tray](https://github.com/eliranwong/UniqueBible/wiki/UBA-System-Tray)
 * [Workspace](https://github.com/eliranwong/UniqueBible/wiki/Workspace)
 * [Bible Maps & Locations](https://github.com/eliranwong/UniqueBible/wiki/Bible-Locations)
+* [Bible Characters](https://github.com/eliranwong/UniqueBible/wiki/Bible-Characters)
 * [Journal and Bible Reading Plan](https://github.com/eliranwong/UniqueBible/wiki/Journal-and-Bible-Reading-Plan)
 
 ## Command/Searching
