@@ -36,6 +36,12 @@ When a person is selected for study, related people of the selected person are d
 
 When a person is selected for study, verses containing the selected person are displayed in this section.
 
+Select a verse reference in this section displays its verse text in the text view located below the verse list.
+
+The "Open" button at the bottom opens the selected verse reference on Bible Window.
+
 # Section 5 - Display Exhaustive Library Article
 
 When a person is selected for study, an Exhaustive Library of Bible People article on the selected person is displayed in this section.
+
+The "Display on Study Window" button at the bottom opens the article on Study Window.
