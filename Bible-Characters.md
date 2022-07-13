@@ -1,6 +1,6 @@
-# Bible People
+# Bible Characters
 
-This wiki page introduces how to use UBA menu plugin "Bible People".
+This wiki page introduces how to use Unique Bible App menu plugin "Bible Characters".
 
 # Screenshot
 
