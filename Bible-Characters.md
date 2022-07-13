@@ -6,6 +6,12 @@ This wiki page introduces how to use Unique Bible App menu plugin "Bible Charact
 
 <img width="1440" alt="bible_people" src="https://user-images.githubusercontent.com/25262722/178841308-3a5b9645-ac00-4753-b379-d6172564e50b.png">
 
+# How to Launch
+
+<img width="1440" alt="menu" src="https://user-images.githubusercontent.com/25262722/178849310-8639f2ee-b175-49c6-92a2-1978d9de66ec.png">
+
+You can select from menu "Plugins" > "Bible Characters" or click the button indicated in the screenshot above.
+
 # Layout
 
 From left to right, there are five main sections, as illustrated below:
