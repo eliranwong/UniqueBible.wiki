@@ -40,60 +40,6 @@ The file "note.sqlite" saved in your Google Drive account is downloaded back to 
 
 To offer an extra backup, UBA saves a copy of an the current notes as "note.sqlite_backup" before it is replaced by the google drive file being downloaded.  In case the restored notes are not what you want, you can go back to an earlier version simply by deleting the restored notes and renaming "note.sqlite_backup" back to "note.sqlite".
 
-# You need to setup
+# How to setup the Google Drive API.
 
-Before you can use this plugin, you need to set up once.
-
-# Enable Google Drive API
-
-Go to: https://developers.google.com/drive/api/v3/quickstart/python
-
-<b>Select "Enable the Drive API"
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes1.png">
-
-<b>Select "Next"
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes2.png">
-
-<b>Select "Desktop app" and "Create"
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes3.png">
-
-<b>Select "Download Client Configurations</b>
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes4.png">
-
-# credentials.json
-
-Locate the file "credentials.json" from your Download folder and move it to <b>UniqueBible root directory</b>.
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes5.png">
-
-# The 1st Run
-
-<b>Choose your google account
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes6.png">
-
-<b>Select "Advanced"
-
-(Do not worry! Our app do NOT collect any of your information.)
-
-(Remarks: You credentials is stored locally on your device.  It is used only for communicating with google-drive.)
-
-(UBA does NOT collect your data.)
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes7.png">
-
-<b>Select "Go to ..."
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes8.png">
-
-<b>Select "Allow"</b>
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes9.png">
-
-<b>Select "Allow"</b>
-
-<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes10.png">
+See [Setting up Google Drive API](https://github.com/eliranwong/UniqueBible/wiki/Setting-up-Google-Drive-API)
