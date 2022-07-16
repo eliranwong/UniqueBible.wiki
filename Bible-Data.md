@@ -6,6 +6,16 @@ Unique Bible App menu plugin "Bible Data" offers a graphical interface for users
 
 <img width="830" alt="bibleData" src="https://user-images.githubusercontent.com/25262722/179348617-5e68f60c-17f3-4dd7-a3be-7e7576f09824.png">
 
+# Launch "Bible Data"
+
+Launch "Bible Data" with either one of the following methods:
+
+1. Select from menu "Plugins" > "Bible Data"
+
+2. Click the following button from material menu
+
+<img width="1440" alt="toolbar" src="https://user-images.githubusercontent.com/25262722/179351379-0cfcebd0-a785-4747-bdec-ce89dc0a872c.png">
+
 # Select a Dataset
 
 Select a dataset from the drop down menu to display data in a list.
