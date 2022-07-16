@@ -40,6 +40,6 @@ The file "note.sqlite" saved in your Google Drive account is downloaded back to 
 
 To offer an extra backup, UBA saves a copy of an the current notes as "note.sqlite_backup" before it is replaced by the google drive file being downloaded.  In case the restored notes are not what you want, you can go back to an earlier version simply by deleting the restored notes and renaming "note.sqlite_backup" back to "note.sqlite".
 
-# How to setup the Google Drive API.
+# How to setup the Google Drive API
 
 See [Setting up Google Drive API](https://github.com/eliranwong/UniqueBible/wiki/Setting-up-Google-Drive-API)
