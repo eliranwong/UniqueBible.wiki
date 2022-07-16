@@ -14,7 +14,7 @@ Select a dataset from the drop down menu to display data in a list.
 
 # Bible Reference
 
-<img width="830" alt="bibleData" src="https://user-images.githubusercontent.com/25262722/179348617-5e68f60c-17f3-4dd7-a3be-7e7576f09824.png">
+<img width="830" alt="bibleReference" src="https://user-images.githubusercontent.com/25262722/179349946-37c559d2-1409-4a0f-afed-861facfa643c.png">
 
 With an item selected on the data list, bible references are extracted and displayed on the right side.
 
