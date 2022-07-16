@@ -24,6 +24,16 @@ Click "Import" button to import a dataset save in a plain text file with an exte
 
 <img width="832" alt="Screenshot 2022-07-16 at 10 26 25" src="https://user-images.githubusercontent.com/25262722/179349163-6a9696fd-e1a5-4c46-9ff5-9f6564c065f0.png">
 
+# Data Editor
+
+<img width="831" alt="dataEditor" src="https://user-images.githubusercontent.com/25262722/179349509-0d0d1925-1996-4afe-a44e-47532bc01fa3.png">
+
+Click "New" or "Edit" button opens the built-in "Data Editor".  Its layout is quite self-explanatory.
+
+Simply enter "Name" and "Content".
+
+Click "Save" button to save the data.
+
 # Where Are the Data Stored?
 
 Individual datasets are stored in separate plain text files in the following directory:
