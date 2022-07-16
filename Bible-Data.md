@@ -6,6 +6,24 @@ Unique Bible App menu plugin "Bible Data" offers a graphical interface for users
 
 <img width="830" alt="bibleData" src="https://user-images.githubusercontent.com/25262722/179348617-5e68f60c-17f3-4dd7-a3be-7e7576f09824.png">
 
+# Select a Dataset
+
+Select a dataset from the drop down menu to display data in a list.
+
+<img width="573" alt="dataselection" src="https://user-images.githubusercontent.com/25262722/179349722-213c4481-2625-4cdc-8042-15bed3f35ddb.png">
+
+# Bible Reference
+
+<img width="830" alt="bibleData" src="https://user-images.githubusercontent.com/25262722/179348617-5e68f60c-17f3-4dd7-a3be-7e7576f09824.png">
+
+With an item selected on the data list, bible references are extracted and displayed on the right side.
+
+Click individual bible references to display their content below the bible reference list.
+
+Click "Open" to open the selected bible reference on Bible Window.
+
+Click "Open All" to open all bible references on Bible Window.
+
 # Search
 
 Enter text into the search field to perform a search.
