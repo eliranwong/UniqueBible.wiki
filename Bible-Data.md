@@ -32,6 +32,8 @@ Enter text into the search field to perform a search.
 
 # Customise Data
 
+Users can customise data or add their own data.
+
 Click "Edit" button to launch "Data Editor" to modify the currently selected dataset.
 
 Click "Remove" button to remove the currently selected dataset.
