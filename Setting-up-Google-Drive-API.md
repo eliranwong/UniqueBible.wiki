@@ -44,6 +44,36 @@ Click on "Oauth consent screen" in the left menu. Verify Publishing status is "I
 
 ![Screenshot from 2022-07-15 20-29-11](https://user-images.githubusercontent.com/806056/179327098-cdf00110-e7b3-491d-9405-04847a52898b.png)
 
+## Start UBA and run Plugins/Google Drive Notes Backup
+
+When you first run this, it will ask for the Google account to use.
+
+Choose your google account
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes6.png">
+
+Select "Advanced"
+
+(Do not worry! Our app do NOT collect any of your information.)
+
+(Remarks: You credentials is stored locally on your device.  It is used only for communicating with google-drive.)
+
+(UBA does NOT collect your data.)
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes7.png">
+
+Select "Go to ..."
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes8.png">
+
+Select "Allow"</b>
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes9.png">
+
+Select "Allow"</b>
+
+<img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/GDrive_notes10.png">
+
 ## Troubleshooting
 
 If you get "Failed to upload bible notes!".  Try stopping UBA, delete the file "token.pickle", then restart UBA.
