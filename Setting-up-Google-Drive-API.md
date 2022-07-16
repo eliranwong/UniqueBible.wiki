@@ -2,6 +2,8 @@ These steps are required for [Notes Backup with Google Drive](https://github.com
 
 ## 1. Create a [Google Cloud project](https://developers.google.com/workspace/guides/create-project)
 
+Go to [Google Cloud Console](https://console.cloud.google.com) and click on "New Project".
+
 Call the project "Unique Bible App"
 
 ![Screenshot from 2022-07-15 19-42-33](https://user-images.githubusercontent.com/806056/179325006-4311b936-a3a5-4640-8edf-adbc36465ddc.png)
@@ -24,7 +26,7 @@ It will then show a window that says "OAuth client created".  Click on the "Down
 
 Go to [Menu > APIs & Services > Library](https://console.cloud.google.com/apis/library)
 
-Search for "google drive api" and click on "Google Drive API"
+Search for "google drive api" and click on "[Google Drive API](https://console.cloud.google.com/apis/library/drive.googleapis.com)"
 
 ![Screenshot from 2022-07-15 19-59-45](https://user-images.githubusercontent.com/806056/179325882-fa1b1ffc-1e7e-405e-8fa9-2b094f154301.png)
 
