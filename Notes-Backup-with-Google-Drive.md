@@ -4,7 +4,7 @@ This plugin allows you to backup bible notes to your Google Drive account or res
 
 Bible book, chapter and verse notes are stored in file "note.sqlite", located in folder "marvelData".
 
-The plugins describing here backup the file "note.qilite" to user's Google Drive account, where it can be used for restoration at any time.
+The plugins describing here backup the file "note.sqlite" to user's Google Drive account, where it can be used for restoration at any time.
 
 Obviously, this feature requires internet connection.
 
@@ -18,7 +18,7 @@ Check the item "enablePlugins"
 
 You can access these plugins through the main menu.
 
-It is only visible after you turn on "enablePlugsins" mentioned above.
+It is only visible after you turn on "enablePlugins" mentioned above.
 
 <img src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/notes_backup_plugin.png">
 
