@@ -36,6 +36,10 @@ Under "Credentials", verify the "Unique Bible App" Oauth is selected.
 
 ![Screenshot from 2022-07-15 20-25-12](https://user-images.githubusercontent.com/806056/179326941-d38ff926-aa58-4e09-8af2-12ebf46afb5b.png)
 
-  
+4. Set Oauth consent screen to production
+
+Click on "Oauth consent screen" in the left menu. Verify Publishing status is "In Production".
+
+![Screenshot from 2022-07-15 20-29-11](https://user-images.githubusercontent.com/806056/179327098-cdf00110-e7b3-491d-9405-04847a52898b.png)
 
 
