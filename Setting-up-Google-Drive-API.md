@@ -20,7 +20,22 @@ Enter "Unique Bible App" for name.
 
 It will then show a window that says "OAuth client created".  Click on the "Download JSON" link.  It will download a file like "client_secret_1234567890.apps.googleusercontent.com.json".  Rename this file to "credentials.json" and place it in the UBA root folder.
 
-3. 
+3. Enable the Google Drive API with the Oauth credentials.
+
+Go to [Menu > APIs & Services > Library](https://console.cloud.google.com/apis/library)
+
+Search for "google drive api" and click on "Google Drive API"
+
+![Screenshot from 2022-07-15 19-59-45](https://user-images.githubusercontent.com/806056/179325882-fa1b1ffc-1e7e-405e-8fa9-2b094f154301.png)
+
+Click on "Manage", then click on "Enable"
+
+![Screenshot from 2022-07-15 19-59-45](https://user-images.githubusercontent.com/806056/179325937-b5a1cbf1-d510-43f7-a6d6-4cfe73ebeef3.png)
+
+Under "Credentials", verify the "Unique Bible App" Oauth is selected.
+
+![Screenshot from 2022-07-15 20-25-12](https://user-images.githubusercontent.com/806056/179326941-d38ff926-aa58-4e09-8af2-12ebf46afb5b.png)
+
   
 
 
