@@ -14,7 +14,7 @@ Launch "Bible Data" with either one of the following methods:
 
 2. Click the following button from material menu
 
-<img width="1440" alt="toolbar" src="https://user-images.githubusercontent.com/25262722/179351379-0cfcebd0-a785-4747-bdec-ce89dc0a872c.png">
+<img width="1440" alt="bibleDataonToolbar" src="https://user-images.githubusercontent.com/25262722/179373109-f506ee2e-b6c6-4bc4-a70a-0a7893d43f91.png">
 
 # Select a Dataset
 
