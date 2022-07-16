@@ -44,4 +44,7 @@ Click on "Oauth consent screen" in the left menu. Verify Publishing status is "I
 
 ![Screenshot from 2022-07-15 20-29-11](https://user-images.githubusercontent.com/806056/179327098-cdf00110-e7b3-491d-9405-04847a52898b.png)
 
+## Troubleshooting
+
+If you get "Failed to upload bible notes!".  Try stopping UBA, delete the file "token.pickle", then restart UBA.
 
