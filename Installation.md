@@ -122,4 +122,4 @@ https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%
 
 # Installation issues
 
-If you have any installation issues, please first refer to [Installation issues](https://github.com/eliranwong/UniqueBible/wiki/Installation-issues).  If that does not address it, please [create a new issue](https://github.com/eliranwong/UniqueBible/issues/new).
+If you have any installation issues, please first refer to [Installation and startup issues](https://github.com/eliranwong/UniqueBible/wiki/Installation-and-startup-issues).  If that does not address it, please [create a new issue](https://github.com/eliranwong/UniqueBible/issues/new).
