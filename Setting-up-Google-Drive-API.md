@@ -86,5 +86,5 @@ Select "Allow"</b>
 
 If you get "Failed to upload bible notes!", look in the console logs to see error messages.
 
-If you get "The OAuth client was deleted", that means you had either deleted or regenerated the credentials.  Try stopping UBA, delete the file "token.pickle", then restart UBA.
+If you see "The OAuth client was deleted" in the console error messages, that means you had either deleted or regenerated the credentials.  If you deleted it, go through the above process to recreate then credentials.  If you regenerate the credentials, delete the file "token.pickle" (this file caches the old credentials), then restart UBA.
 
