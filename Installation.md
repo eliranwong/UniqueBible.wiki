@@ -119,3 +119,7 @@ https://github.com/eliranwong/UniqueBible/wiki/Running-telnet-server-on-Android
 Web version runs on all platforms with a web browser.  It is able to run OFFLINE too.
 
 https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
+
+# Installation issues
+
+If you have any installation issues, please first refer to [Installation issues](https://github.com/eliranwong/UniqueBible/wiki/Installation-issues).  If that does not address it, please [create a new issue](https://github.com/eliranwong/UniqueBible/issues/new).
