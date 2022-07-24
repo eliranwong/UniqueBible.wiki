@@ -23,15 +23,11 @@ To restore files to UBA from Google drive, run the plugin "Google Drive Restore"
 
 # Automate Restoration on Startup
 
-In case you want to automate file restoration from google drive each time UBA starts up,
-
-you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Google Drive Restore.py" to "UniqueBible/plugins/startup/".
+In case you want to automate file restoration from google drive each time UBA starts up, you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Google Drive Restore.py" to "UniqueBible/plugins/startup/".
 
 # Automate Backup on Shutdown
 
-In case you want to automate file backup to google drive each time UBA shuts down,
-
-you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Google Drive Backup.py" to "UniqueBible/plugins/shutdown/".
+In case you want to automate file backup to google drive each time UBA shuts down, you can simply copy (copy, not move) the file "UniqueBible/plugins/menu/Google Drive Backup.py" to "UniqueBible/plugins/shutdown/".
 
 # Remarks on File Restoration
 
