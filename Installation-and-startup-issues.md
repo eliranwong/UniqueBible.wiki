@@ -14,3 +14,7 @@ So, for the example above, the file would contain:
 ```
 chinese-english-lookup
 ```
+
+## Some of your files are old. We are helping you to upgrade those files. You will receive another message when the operation is done.
+
+Some of your files in marvelData has become corrupt, most likely be copying from another folder.  Do a full reinstall and let UBA download the the marvelData files and do not copy over them.  See https://github.com/eliranwong/UniqueBible/issues/1135.
