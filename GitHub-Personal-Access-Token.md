@@ -10,6 +10,12 @@ Enter "UBA" for note and select unlimited expiration.  Check "Full control of pr
 
 To see if it gets loaded correctly, set config.developer config value to True.  When UBA starts up, it should print "Using secrets/github/pat.txt".
 
+## Links
+
+[User Custom Repos](https://github.com/eliranwong/UniqueBible/wiki/User-Custom-Repos)
+
+[How to create a custom resource repository in GitHub](https://github.com/eliranwong/UniqueBible/wiki/How-to-create-a-custom-resource-repository-in-GitHub)
+
 
 
 
