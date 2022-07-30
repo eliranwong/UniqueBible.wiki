@@ -58,6 +58,10 @@ You can get the url to clone from the main page of your repo and click on the gr
 
 2. Go to your repo in your browser and verify all the files are there.
 
+## Private custom repo
+
+If you do not wish all UBA users to be able to access your repository, you can make your repository private.  But, in order for you to access it, you will need to [setup a personal access token](https://github.com/eliranwong/UniqueBible/wiki/GitHub-Personal-Access-Token).
+
 ## Add custom resource repo to UBA
 
 See [User Custom Repos](https://github.com/eliranwong/UniqueBible/wiki/User-Custom-Repos)
