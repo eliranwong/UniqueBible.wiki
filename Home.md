@@ -2,7 +2,7 @@
 
 UniqueBible.app is a free cross-platform, multi-lingual Bible study application that has extensive features for serious study of the Bible.
 
-UBA is able to [run in several modes](https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes) - webtop mode, desktop mode, web server mode, CLI mode, and telnet server mode.
+UBA is able to [run in several modes](https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes) - binary mode, webtop mode, desktop mode, web server mode, CLI mode, and telnet server mode.
 
 For iOS / Android users, you may either:
 
