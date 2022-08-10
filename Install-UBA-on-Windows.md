@@ -14,7 +14,7 @@ The binary installation does not require Python or any libraries to be pre-insta
 
 ## Python code installation
 
-Running the Python code is a bit more complicated, but you are able to the latest code and use all the features of UBA.
+Running the Python code is a bit more involved, but you are able run the latest code and use all the features of UBA.
 
 See [Install UBA on Windows using Python](https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows-using-Python)
 
