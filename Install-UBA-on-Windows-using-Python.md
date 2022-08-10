@@ -1,5 +1,3 @@
-# Install UBA on Windows using Python
-
 To set up Unique Bible App desktop version on Windows using Python:
 
 1. Download and Install Python Library
