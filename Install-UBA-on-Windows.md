@@ -6,9 +6,7 @@ There are two methods to install UBA on Windows:
 
 The binary installation does not require Python or any libraries to be pre-installed on your computer.  All files have been prepackaged into a binary file and you can run it directly.  
 
-1. Download the zip file from the releases.
-
-https://github.com/eliranwong/UniqueBible/releases
+1. Download the zip file from the [releases](https://github.com/eliranwong/UniqueBible/releases)
 
 2. Unzip UBA.zip
 
