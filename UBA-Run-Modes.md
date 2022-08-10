@@ -1,5 +1,7 @@
 UniqueBibleApp is able to run in various modes:
 
+* [Binary mode for Windows](https://github.com/eliranwong/UniqueBible/releases) - Run UBA without needing to pre-install Python
+
 * Webtop mode - [Run UBA using docker](https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED)
 
 * GUI mode - A desktop application using the [Qt library](https://www.qt.io/).  Runs on Windows / macOS / Linux / Chrome OS platforms.
