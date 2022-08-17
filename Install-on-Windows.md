@@ -120,9 +120,9 @@ Alternatively,
 
 4) Right-click the shortcut file and select "Properties" (see screenshot at the bottom)
 
-5) Change Icon..., browse and select "theText.ico" in folder "UniqueBible\htmlResources", i.e.:
+5) Change Icon..., browse and select "UniqueBibleApp.png" in folder "UniqueBible\htmlResources", i.e.:
 
-> %USERPROFILE%\Documents\UniqueBible\htmlResources\theText.ico
+> %USERPROFILE%\Documents\UniqueBible\htmlResources\UniqueBibleApp.png
 
 # Run with Desktop Shortcut
 
