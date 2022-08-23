@@ -10,8 +10,6 @@ https://github.com/eliranwong/UniqueBible/wiki/Themes
 
 Further Colour Customisation is possible, in addition to theme selection.
 
-# Basics
-
 Colour appearance of Material menu layout icons are controlled by the following configuration values.
 
 > widgetBackgroundColor - Widget background color in 'material' menu layout.
@@ -36,29 +34,7 @@ Colour appearance of Material menu layout icons are controlled by the following 
 
 > textSelectionColour - Colour for text selection
 
-# Manual Modification
-
-You can edit the configuration values manually.
-
-Customization is loaded either in config.py file or custom configurations in /plugin/config directory.  
-
-1) Exit UBA first, and make sure UBA is not running when you edit configuration values.
-
-2) Use a text editor to edit values in files in the directory /plugins/config.  If color customization files do not
-exist in /plugins/config, then edit the config.py file.
-
-> materialIconMaskColor = 'red'<br>
-> maskBackground = False<br>
-> pushButtonBackgroundColor = 'black'<br>
-> pushButtonForegroundColor = 'red'
-
-3) Start UBA and you should see the values above give you the following result.
-
-<img width="1002" alt="Screenshot 2022-04-27 at 21 41 24" src="https://user-images.githubusercontent.com/25262722/165627820-9c583836-cc78-45cb-857b-3228776641f2.png">
-
 # Customise Colour with GUI Dialog
-
-Even you can edit config.py manually, we recommend you to use GUI dialog instead.
 
 1) To open the GUI dialog for colour customisation, open from menu: UniqueBible > Appearance > Customise Colour
 
@@ -74,7 +50,7 @@ Even you can edit config.py manually, we recommend you to use GUI dialog instead
 
 You may check colour codes at https://htmlcolorcodes.com/color-names/ if you want do manual entries.
 
-# Save a Copy of Your Own Choices
+## Save a Copy of Your Own Choices
 
 With "Export" and "Import" buttons, you can save a copy or different copies of your own colour choices and load it as you want.
 
@@ -105,4 +81,24 @@ If anything goes wrong, you can always go back to the default colours by clickin
 <img width="1440" alt="Screenshot 2022-05-10 at 14 19 52" src="https://user-images.githubusercontent.com/25262722/167638471-b8f70c62-183f-43f3-98be-66463198b3d2.png">
 
 <img width="1440" alt="Screenshot 2022-05-10 at 14 18 39" src="https://user-images.githubusercontent.com/25262722/167638499-3d875424-6fbe-4248-9023-351210871f18.png">
+
+# Manual Modification
+
+You can also edit the configuration values manually.
+
+Customization is loaded either in config.py file or custom configurations in /plugin/config directory.  
+
+1) Exit UBA first, and make sure UBA is not running when you edit configuration values.
+
+2) Use a text editor to edit values in files in the directory /plugins/config.  If color customization files do not
+exist in /plugins/config, then edit the config.py file.
+
+> materialIconMaskColor = 'red'<br>
+> maskBackground = False<br>
+> pushButtonBackgroundColor = 'black'<br>
+> pushButtonForegroundColor = 'red'
+
+3) Start UBA and you should see the values above give you the following result.
+
+<img width="1002" alt="Screenshot 2022-04-27 at 21 41 24" src="https://user-images.githubusercontent.com/25262722/165627820-9c583836-cc78-45cb-857b-3228776641f2.png">
 
