@@ -1,13 +1,5 @@
 <img width="1440" alt="colours" src="https://user-images.githubusercontent.com/25262722/168187975-e4fe844d-1be7-4991-bf62-f55adabbefd6.png">
 
-# Switch to Material Menu Layout FIRST
-
-Our latest Material menu layout supports colour customisation.  To proceed, switch to Material menu layout first.
-
-Read for instructions about switching at:
-
-https://github.com/eliranwong/UniqueBible/wiki/Material-Menu-Layout#switch-to-material-menu-layout
-
 # Themes
 
 Select a theme to set an overall colour tone.  Read about themes at:
@@ -16,7 +8,7 @@ https://github.com/eliranwong/UniqueBible/wiki/Themes
 
 # Further Colour Customisation
 
-With Material menu layout, further Colour Customisation is possible, in addition to theme selection.  Below is a brief description.
+Further Colour Customisation is possible, in addition to theme selection.
 
 # Basics
 
@@ -48,9 +40,12 @@ Colour appearance of Material menu layout icons are controlled by the following 
 
 You can edit the configuration values manually.
 
+Customization is loaded either in config.py file or custom configurations in /plugin/config directory.  
+
 1) Exit UBA first, and make sure UBA is not running when you edit configuration values.
 
-2) Use a text editor to edit values in file UniqueBible/config.py, for example:
+2) Use a text editor to edit values in files in the directory /plugins/config.  If color customization files do not
+exist in /plugins/config, then edit the config.py file.
 
 > materialIconMaskColor = 'red'<br>
 > maskBackground = False<br>
@@ -81,7 +76,7 @@ You may check colour codes at https://htmlcolorcodes.com/color-names/ if you wan
 
 # Save a Copy of Your Own Choices
 
-With "Save as" and "Load my settings" buttons, you can save a copy or different copies of your own colour choices and load it as you want.
+With "Export" and "Import" buttons, you can save a copy or different copies of your own colour choices and load it as you want.
 
 <img width="513" alt="colour_customisation_dialog_import" src="https://user-images.githubusercontent.com/25262722/169650466-b11a4962-0845-4fc3-a62a-ef7eae2bad90.png">
 
