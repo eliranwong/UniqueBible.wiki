@@ -1,0 +1,37 @@
+# Install Termux on Android
+
+You can run UniqueBible.app via Termux on Android
+
+This wiki page briefly describe how to install Termux on Android device.
+
+# Do NOT use Play Store to Install Termux
+
+The play store version of Termux no longer work on latest Android versions.
+
+We prefer the following method to install Termux
+
+# FIRST, Give Permission to Chrome App
+
+We will describe how to install the Termux apk file via Chrome app, but first you need to enable your Chrome app to install unknown app.
+
+1. Go to "Settings > Apps and notifications > Special app access > Install unknown apps"
+
+2. Select Chrome
+
+3. Enable "Allow from this source"
+
+<b>Remarks:</b> You may now disable this feature after you install Termux app.
+
+# Install Termux App
+
+1. Launch Chrome on your Android device.
+
+2. Go to official Termux GitHub release page: https://github.com/termux/termux-app/releases
+
+3. Download the "universal" version from the list under "Assets"
+
+4. After the file is downloaded, select it from Chrome download list
+
+5. Select "Install"
+
+
