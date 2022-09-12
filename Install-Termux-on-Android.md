@@ -34,4 +34,10 @@ We will describe how to install the Termux apk file via Chrome app, but first yo
 
 5. Select "Install"
 
+# Update
 
+1. Launch the newly installed Termux app
+
+2. Run "apt update && apt full-upgrade"
+
+3. Answer "Y" in all prompts until finish
