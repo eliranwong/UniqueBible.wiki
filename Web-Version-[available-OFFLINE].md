@@ -50,7 +50,7 @@ There is a known issue that iSH is slows for database access.
 
 # Setup on Android
 
-1) Download "Termux" from standard Play Store.
+1) Download "Termux", read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
 
 2) Open "Termux" app after installed.
 
