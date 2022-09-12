@@ -20,7 +20,7 @@ We will describe how to install the Termux apk file via Chrome app, but first yo
 
 3. Enable "Allow from this source"
 
-<b>Remarks:</b> You may now disable this feature after you install Termux app.
+<b>Remarks:</b> You may disable this feature after you install Termux app.
 
 # Install Termux App
 
