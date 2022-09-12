@@ -12,7 +12,7 @@ With Termux, you can simply run UBA telnet-server on Android devices.  You may r
 
 # Setup of UBA telnet-server on Android
 
-1) Download "Termux" from standard Play Store.
+1) Download "Termux", read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
 
 2) Open "Termux" app after installed.
 
