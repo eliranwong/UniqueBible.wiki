@@ -34,6 +34,14 @@ We will describe how to install the Termux apk file via Chrome app, but first yo
 
 5. Select "Install"
 
+# Install Repositories
+
+Launch Termux and run,
+
+> pkg install root-repo
+
+> pkg install x11-repo
+
 # Update and Upgrade
 
 1. Launch the newly installed Termux app
