@@ -41,3 +41,12 @@ We will describe how to install the Termux apk file via Chrome app, but first yo
 2. Run "apt update && apt full-upgrade"
 
 3. Answer "Y" in all prompts until finish
+
+# Install "binutils"
+
+"binutils" is required to install certain python packages.  For details, read https://github.com/rogerbinns/apsw/issues/365
+
+To install, launch Termux and run:
+
+> pkg install binutils
+
