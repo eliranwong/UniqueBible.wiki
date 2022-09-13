@@ -54,13 +54,7 @@ There is a known issue that iSH is slows for database access.
 
 2) Open "Termux" app after installed.
 
-3) Run the following commands on your Termux app to get everything ready:
-
-> pkg install root-repo
-
-> pkg install python
-
-> pkg install git
+3) Download UBA:
 
 > git clone https://github.com/eliranwong/UniqueBible
 
