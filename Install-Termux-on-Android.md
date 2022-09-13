@@ -52,8 +52,6 @@ Launch Termux and run,
 
 # Install Packages
 
-To install packages, required for setting up UBA dependencies, launch Termux and run:
+To install packages, required for setting up UBA, launch Termux and run:
 
-> pkg install binutils
-
-> pkg install libxslt
+> pkg install python git binutils libxslt
