@@ -16,13 +16,7 @@ With Termux, you can simply run UBA telnet-server on Android devices.  You may r
 
 2) Open "Termux" app after installed.
 
-3) Run the following commands on your Termux app to get everything ready:
-
-> pkg install root-repo
-
-> pkg install python
-
-> pkg install git
+3) Download UBA:
 
 > git clone https://github.com/eliranwong/UniqueBible
 
