@@ -154,7 +154,7 @@ Otherwise, users can run _setconfig:::enableCmd:::True, which can cause trouble.
 
 Or any users may stop your server at anytime if you set either config.developer or config.webFullAccess to True.
 
-To check user-ip against spam database, login in with administrative rights and run:
+To check user-ip against spam database, login in with administrative rights, run the following command and restart the server once:
 
 > _setconfig:::enableHttpRemoteErrorRedirection:::True
 
