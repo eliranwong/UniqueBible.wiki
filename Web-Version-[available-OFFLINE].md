@@ -153,3 +153,9 @@ If you run an UBA http-server for multiple-users, it is better to set both confi
 Otherwise, users can run _setconfig:::enableCmd:::True, which can cause trouble.
 
 Or any users may stop your server at anytime if you set either config.developer or config.webFullAccess to True.
+
+To check user-ip against spam database, login in with administrative rights and run:
+
+> _setconfig:::enableHttpRemoteErrorRedirection:::True
+
+The value of config.enableHttpRemoteErrorRedirection is set to False by default.  Therefore, developers need to manually enable it for public server.
