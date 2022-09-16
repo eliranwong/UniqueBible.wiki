@@ -66,6 +66,8 @@ Remarks: It takes time for one-off automatic setup the first time UBA is launche
 
 > cd UniqueBible
 
+> echo "pydnsbl" >> "disabled_modules.txt"
+
 > python uba.py http-server & disown
 
 (Note: We use "& disown" here so that the opened terminal session won't be prevented from new input.)
