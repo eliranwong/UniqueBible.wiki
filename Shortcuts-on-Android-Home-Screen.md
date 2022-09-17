@@ -17,7 +17,9 @@ For example, steps to create a shortcut for KJV bible:
 
 ![select2](https://user-images.githubusercontent.com/25262722/190846194-2e72869c-ea78-40a6-b5d6-a6c95dca7ae3.png)
 
-3. Open Chrome app menu by touching the three-dot button at the right top corner
+3. Open Chrome app menu by touching the three-dot button at the right top corner.
+
+4. Select "Add to Home Screen"
 
 ![chrome_menu](https://user-images.githubusercontent.com/25262722/190846193-3a9156d3-2c4d-4143-8041-6677fec1ba9e.png)
 
