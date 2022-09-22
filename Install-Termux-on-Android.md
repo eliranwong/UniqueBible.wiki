@@ -54,4 +54,14 @@ Launch Termux and run,
 
 To install packages, required for setting up UBA, launch Termux and run:
 
-> pkg install python git binutils libxslt libjpeg-turbo
+> pkg install python git binutils libxslt libjpeg-turbo libpng
+
+# References
+
+https://wiki.termux.com/wiki/Package_Management
+
+https://wiki.termux.com/wiki/Python
+
+https://doc.qt.io/qtforpython/gettingstarted.html
+
+https://doc.qt.io/qtforpython/gettingstarted-linux.html
