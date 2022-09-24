@@ -2,6 +2,8 @@
 
 Terminal mode is a command line mode where all input and output is text based. It does not require users to install Qt graphical library, like PySide6, PySide2, or PyQt5. It runs locally without setting up a server. Users do not need a client to access UBA.
 
+It is the simplest way of running UBA on a device.  You can even runs terminal mode on Android via <a href="https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android">Termux</a> or iOS via [iSH App](https://apps.apple.com/us/app/ish-shell/id1436902243).
+
 Read https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes for running UBA in different modes.
 
 # Requirements
