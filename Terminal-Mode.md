@@ -34,6 +34,22 @@ Terminal mode takes UBA commands to display content.
 
 To get help, enter ".help" to read available commands.
 
+# Command Keyword Auto-completion
+
+Terminal mode supports command keyword auto-completion as users type.
+
+<img width="697" alt="Screenshot 2022-09-24 at 16 40 39" src="https://user-images.githubusercontent.com/25262722/192106698-c45e3ef4-7305-47c8-8287-0a3dda99440b.png">
+
+# What is
+
+Entering '.help' command displays a full list of command description.
+
+To display description about a single command keyword, use _whatis::: command keyword, for example:
+
+> _whatis:::BIBLE
+
+<img width="698" alt="Screenshot 2022-09-24 at 17 11 49" src="https://user-images.githubusercontent.com/25262722/192108063-d319e054-704d-4249-a020-ce967b62307d.png">
+
 # Quit or Restart
 
 Enter ".quit" to quit UBA
