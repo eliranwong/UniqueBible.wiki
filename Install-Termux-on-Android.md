@@ -72,6 +72,24 @@ You can run Unique Bible App in the following modes:
 
    `python uba.py telnet-server`
 
+# Automate UBA
+
+You may place the following line in file '/data/data/com.termux/files/home/.bashrc':
+
+> python /data/data/com.termux/files/home/UniqueBible/uba.py http-server & disown
+> alias uba="python /data/data/com.termux/files/home/UniqueBible/uba.py terminal"
+
+With these two lines in place, http-server automatically starts when you start a Termux session.
+
+In addition, you can simply run commands like below to launch terminal mode:
+
+> uba
+> uba John 3
+
+# Change Text Size
+
+"... text size can be adjusted by pinch zooming ..."
+
 # References
 
 https://wiki.termux.com/wiki/Package_Management
