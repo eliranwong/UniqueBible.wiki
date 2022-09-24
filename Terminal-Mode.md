@@ -63,3 +63,15 @@ Close UBA first, by entering ".quit".
 Run in terminal:
 
 > git pull
+
+# Change VLC playback speed
+
+To support VLC playback, make sure you have vlc installed, read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android#install-basic-packages
+
+For example, change to 2.0, run:
+
+> _setconfig:::vlcSpeed:::2.0
+
+Restart to save the settings, run:
+
+> .restart
