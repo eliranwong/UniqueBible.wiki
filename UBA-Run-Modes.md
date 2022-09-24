@@ -34,7 +34,7 @@ UniqueBibleApp is able to run in various modes:
 
 Terminal, CLI, Telnet modes are text-based modes running via a console.
 
-Terminal mode is the simplest one.  It does not require users to install Qt graphical library, like PySide6, PySide2, or PyQt5.  It runs locally without setting up a server.  Users do not need a client to Access UBA.
+Terminal mode is the simplest one.  It does not require users to install Qt graphical library, like PySide6, PySide2, or PyQt5.  It runs locally without setting up a server.  Users do not need a client to access UBA.
 
 CLI is also running locally.  CLI mode differs from Terminal mode in a way that it requires users to install a Qt graphical library.  Running CLI mode allows users to switch to GUI mode, by running ".gui" command.
 
