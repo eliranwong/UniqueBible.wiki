@@ -70,6 +70,8 @@ You can run Unique Bible App in the following modes:
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
+   `python uba.py telnet-server`
+
 # References
 
 https://wiki.termux.com/wiki/Package_Management
