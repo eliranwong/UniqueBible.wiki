@@ -66,7 +66,15 @@ Run in terminal:
 
 # Change VLC playback speed
 
-To support VLC playback, make sure you have vlc installed, read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android#install-basic-packages
+To support VLC playback, make sure you have vlc installed.
+
+For examples, to install vlc on macOS, run:
+
+> brew install vlc
+
+to install vlc on <a href="https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android">Termux</a> (Android), run:
+
+> pkg install vlc
 
 For example, change to 2.0, run:
 
