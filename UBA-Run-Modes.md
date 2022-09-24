@@ -10,7 +10,7 @@ UniqueBibleApp is able to run in various modes:
    
    `python uba.py gui`
 
-* HTTP/Web mode - UBA acts as a web server and can be accessed by browsers.  Runs on Windows / macOS / Linux / Chrome OS / Android / iOS platforms.
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">HTTP/Web mode</a> - UBA acts as a web server and can be accessed by browsers.  Runs on Windows / macOS / Linux / Chrome OS / Android / iOS platforms.
 
    `python uba.py http-server`
 
@@ -18,7 +18,11 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py cli`
 
-* Telnet mode - UBA acts as a telnet server and can be accessed by telnet clients.
+* Terminal mode - A command line mode, running locally, where all input and output is text based, without Qt library.
+
+   `python uba.py terminal`
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
    `python uba.py telnet-server`
 
@@ -26,7 +30,12 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py execute-macro macro.ubam`
 
+# Differences between Terminal / CLI / Telnet modes
 
-More info:
+Terminal, CLI, Telnet modes are text-based modes running via a console.
 
-https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI
+Terminal mode is the simplest one.  It does not require users to install Qt graphical library, like PySide6, PySide2, or PyQt5.  It runs locally without setting up a server.  Users do not need a client to Access UBA.
+
+CLI is also running locally.  CLI mode differs from Terminal mode in a way that it requires users to install a Qt graphical library.  Running CLI mode allows users to switch to GUI mode, by running ".gui" command.
+
+Telnet mode runs a telnet server on a device.  Users need to use a telnet client to access UBA content, either locally or remotely via available networks.
