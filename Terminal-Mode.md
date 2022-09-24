@@ -76,7 +76,7 @@ to install vlc on <a href="https://github.com/eliranwong/UniqueBible/wiki/Instal
 
 > pkg install vlc
 
-For example, change to 2.0, run:
+To change vlc playback rate, e.g. to 2.0, run:
 
 > _setconfig:::vlcSpeed:::2.0
 
