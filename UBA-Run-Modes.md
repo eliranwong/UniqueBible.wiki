@@ -18,7 +18,7 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py cli`
 
-* Terminal mode - A command line mode, running locally, where all input and output is text based, without Qt library.
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">Terminal mode</a> - A command line mode, running locally, where all input and output is text based, without Qt library.
 
    `python uba.py terminal`
 
