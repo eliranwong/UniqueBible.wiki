@@ -4,7 +4,7 @@ UniqueBibleApp is able to run in various modes:
 
 * Webtop mode - [Run UBA using docker](https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED)
 
-* GUI mode - A desktop application using the [Qt library](https://www.qt.io/).  Runs on Windows / macOS / Linux / Chrome OS platforms.  
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">GUI mode</a> - A desktop application using the [Qt library](https://www.qt.io/).  Runs on Windows / macOS / Linux / Chrome OS platforms.  
 
    `python uba.py` 
    
@@ -14,7 +14,7 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py http-server`
 
-* CLI mode - A command line mode where all input and output is text based.
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">CLI mode</a> - A command line mode where all input and output is text based.
 
    `python uba.py cli`
 
