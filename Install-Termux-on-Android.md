@@ -50,11 +50,25 @@ Launch Termux and run,
 
 3. Answer "Y" in all prompts until finish
 
-# Install Packages
+# Install Basic Packages
 
 To install packages, required for setting up UBA, launch Termux and run:
 
 > pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks
+
+# Run Unique Bible App via Termux
+
+You can run Unique Bible App in the following modes:
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">HTTP/Web mode</a> - UBA acts as a web server and can be accessed by browsers.
+
+   `python uba.py http-server`
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">Terminal mode</a> - A command line mode, running locally, where all input and output is text based, without Qt library.
+
+   `python uba.py terminal`
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
 # References
 
