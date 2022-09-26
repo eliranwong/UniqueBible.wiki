@@ -104,7 +104,14 @@ To check available downloads, run:
 
 <img width="623" alt="download1" src="https://user-images.githubusercontent.com/25262722/192340124-a53a4e72-eece-4019-904e-35885a35e369.png">
 
+Available downloads are displayed as commands and highlighted, e.g. to download KJV bible, select the command "DOWNLOAD:::marvelbible:::KJV" and copy it like below:
 
 <img width="622" alt="download2" src="https://user-images.githubusercontent.com/25262722/192340131-784f6170-28ab-4a83-930c-bd33604d21eb.png">
+
+To download, either paste the command and run
+
 <img width="625" alt="download3" src="https://user-images.githubusercontent.com/25262722/192340134-248d0f47-4ae0-44c5-b1bf-409a81da878b.png">
+
+OR simply run the ".paste" command
+
 <img width="622" alt="download4" src="https://user-images.githubusercontent.com/25262722/192340419-6790a256-5b72-4355-b7d7-d9073b4b2209.png">
