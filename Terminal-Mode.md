@@ -64,9 +64,9 @@ Run in terminal:
 
 > git pull
 
-# Change VLC playback speed
+# Bible Audio
 
-To support VLC playback, make sure you have vlc installed.
+To support bible audio playback, make sure you have vlc installed.
 
 For examples, to install vlc on macOS, run:
 
@@ -76,6 +76,18 @@ to install vlc on <a href="https://github.com/eliranwong/UniqueBible/wiki/Instal
 
 > pkg install vlc
 
+To play available audio in loaded content, run:
+
+> .read
+
+To read a particular passage, use read::: command, e.g.:
+
+> READ:::KJV:::John 3:16-20
+
+To stop audio playback, run:
+
+> .stopaudio
+
 To change vlc playback rate, e.g. to 2.0, run:
 
 > _setconfig:::vlcSpeed:::2.0
@@ -83,3 +95,16 @@ To change vlc playback rate, e.g. to 2.0, run:
 Restart to save the settings, run:
 
 > .restart
+
+# Download Resources
+
+To check available downloads, run:
+
+> .download
+
+<img width="623" alt="download1" src="https://user-images.githubusercontent.com/25262722/192340124-a53a4e72-eece-4019-904e-35885a35e369.png">
+
+
+<img width="622" alt="download2" src="https://user-images.githubusercontent.com/25262722/192340131-784f6170-28ab-4a83-930c-bd33604d21eb.png">
+<img width="625" alt="download3" src="https://user-images.githubusercontent.com/25262722/192340134-248d0f47-4ae0-44c5-b1bf-409a81da878b.png">
+<img width="622" alt="download4" src="https://user-images.githubusercontent.com/25262722/192340419-6790a256-5b72-4355-b7d7-d9073b4b2209.png">
