@@ -50,6 +50,12 @@ To display description about a single command keyword, use _whatis::: command ke
 
 <img width="698" alt="Screenshot 2022-09-24 at 17 11 49" src="https://user-images.githubusercontent.com/25262722/192108063-d319e054-704d-4249-a020-ce967b62307d.png">
 
+# Dot Commands
+
+Dot commands are created for running in terminal modes, in addition to standard UBA commands, to check available dot commands, run:
+
+> .dotcommands
+
 # Quit or Restart
 
 Enter ".quit" to quit UBA
