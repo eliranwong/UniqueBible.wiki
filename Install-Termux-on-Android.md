@@ -50,6 +50,20 @@ Launch Termux and run,
 
 3. Answer "Y" in all prompts until finish
 
+# Install Termux:API & termux-api [optional]
+
+Installing Termux:API & termux-api enables uba to interact more with mobile device api, e.g. sms bible verse.
+
+Termux:API app and termux-api package are two different elements that needed to be installed separately.
+
+* To install Termux:API app, read: https://github.com/termux/termux-api
+
+* To install termux-api package, run in termux:
+
+> pkg install termux-api
+
+Read more at https://wiki.termux.com/wiki/Termux:API
+
 # Install Basic Packages
 
 To install packages, required for setting up UBA, launch Termux and run:
