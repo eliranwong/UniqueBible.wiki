@@ -52,7 +52,7 @@ Launch Termux and run,
 
 # Install Termux:API & termux-api [optional]
 
-Installing Termux:API & termux-api enables uba to interact more with mobile device api, e.g. sms bible verse.
+Installing Termux:API & termux-api enables uba to interact more with mobile device api, e.g. sms bible verse, use google text-to-speech engine directly on Android phone without using a separate Google API key.
 
 Termux:API app and termux-api package are two different elements that needed to be installed separately.
 
