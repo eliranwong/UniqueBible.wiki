@@ -50,6 +50,10 @@ Launch Termux and run,
 
 3. Answer "Y" in all prompts until finish
 
+# Storage Setup
+
+Run termux-setup-storage and grant permissions when the dialog pops up. This will create a $HOME/storage directory with symlinks to respective paths of sdcard(s).
+
 # Install Termux:API & termux-api [optional]
 
 Installing Termux:API & termux-api enables uba to interact more with mobile device api, e.g. sms bible verse, use google text-to-speech engine directly on Android phone without using a separate Google API key.
