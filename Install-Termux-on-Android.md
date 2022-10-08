@@ -70,8 +70,13 @@ Termux:API app and termux-api package are two different elements that needed to 
 
 Read more at https://wiki.termux.com/wiki/Termux:API
 
-# Install Basic Packages
+# Use Termux API with UBA
 
+UBA terminal mode integrates some useful Termux API features, to enable it, run in UBA:
+
+> _setconfig:::terminalEnableTermuxAPI:::True
+
+# Install Basic Packages
 To install packages, required for setting up UBA, launch Termux and run:
 
 > pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim
