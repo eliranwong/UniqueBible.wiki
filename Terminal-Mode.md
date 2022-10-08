@@ -32,7 +32,17 @@ You can run with an initial command, e.g. John 3
 
 Terminal mode takes UBA commands to display content.
 
-To get help, enter ".help" to read available commands.
+To get help, run:
+
+> .help
+
+# User-interactive Menu
+
+User-interactive menu guides users to use Unique Bible App terminal mode.
+
+To open user-interactive menu, run:
+
+> .menu
 
 # Command Keyword Auto-completion
 
