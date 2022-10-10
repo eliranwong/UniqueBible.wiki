@@ -130,9 +130,7 @@ Available downloads are displayed as commands and highlighted, e.g. to download 
 
 To download, either paste the command and run
 
-<img width="625" alt="download3" src="https://user-images.githubusercontent.com/25262722/192340134-248d0f47-4ae0-44c5-b1bf-409a81da878b.png">
-
-OR simply run the ".run" or ".r" command
+<b>OR</b> simply run the ".run" or ".r" command
 
 <img width="622" alt="download4" src="https://user-images.githubusercontent.com/25262722/192340419-6790a256-5b72-4355-b7d7-d9073b4b2209.png">
 
