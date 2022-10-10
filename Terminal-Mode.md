@@ -132,8 +132,6 @@ To download, either paste the command and run
 
 <b>OR</b> simply run the ".run" or ".r" command
 
-<img width="622" alt="download4" src="https://user-images.githubusercontent.com/25262722/192340419-6790a256-5b72-4355-b7d7-d9073b4b2209.png">
-
 # Android Features
 
 We support running UBA terminal mode on Android via Termux
