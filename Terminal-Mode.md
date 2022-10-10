@@ -24,7 +24,11 @@ Install python library and git command first
 
 # Run with an Initial Command
 
-You can run with an initial command, e.g. John 3
+You can run UBA without an initial command with:
+
+> python3 uba.py terminal
+
+You can also run UBA with an initial command, e.g. John 3
 
 > python3 uba.py terminal John 3
 
@@ -128,6 +132,12 @@ To download, either paste the command and run
 
 <img width="625" alt="download3" src="https://user-images.githubusercontent.com/25262722/192340134-248d0f47-4ae0-44c5-b1bf-409a81da878b.png">
 
-OR simply run the ".paste" command
+OR simply run the ".run" or ".r" command
 
 <img width="622" alt="download4" src="https://user-images.githubusercontent.com/25262722/192340419-6790a256-5b72-4355-b7d7-d9073b4b2209.png">
+
+# Android Features
+
+We support running UBA terminal mode on Android via Termux
+
+Read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
