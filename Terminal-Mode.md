@@ -32,13 +32,11 @@ You can also run UBA with an initial command, e.g. John 3
 
 > python3 uba.py terminal John 3
 
-# UBA commands
+# Quick Start
 
-Terminal mode takes UBA commands to display content.
+To quick start, run:
 
-To get help, run:
-
-> .help
+> .quickstart
 
 # User-interactive Menu
 
@@ -47,6 +45,16 @@ User-interactive menu guides users to use Unique Bible App terminal mode.
 To open user-interactive menu, run:
 
 > .menu
+
+# Help Information
+
+To get help, run:
+
+> .help
+
+To read how-to guides, run:
+
+> .howto
 
 # Command Keyword Auto-completion
 
