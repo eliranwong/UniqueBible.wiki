@@ -145,3 +145,9 @@ To download, either paste the command and run
 We support running UBA terminal mode on Android via Termux
 
 Read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
+
+# Trouble-shooting Startup Freezing
+
+There is a possibility that the files, which keeps users entry records, are broken.  This can cause UBA unable to start as usual.  
+
+One of the possible fixes is to delete all files inside directory "terminal_history" and restart UBA.
