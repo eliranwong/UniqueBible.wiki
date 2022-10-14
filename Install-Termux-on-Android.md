@@ -81,6 +81,21 @@ To install packages, required for setting up UBA, launch Termux and run:
 
 > pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim
 
+# Install matplotlib on Termux
+
+To generate charts on bible references with UBA terminal mode, users need to have matplotlib installed.
+
+On Termux, do not use pip3 to install matplotlib, we manage to install matplotlib on Termux.
+
+pip3 install 'kiwisolver<1.4.0,>=1.0.1' --force-reinstall
+
+pip3 install cycler
+pip3 install fonttools
+pip3 install python-dateutil
+
+pkg install python-numpy
+pkg install matplotlib
+
 # Run Unique Bible App via Termux
 
 You can run Unique Bible App in the following modes:
