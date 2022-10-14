@@ -79,7 +79,9 @@ UBA terminal mode integrates some useful Termux API features, to enable it, run 
 # Install Basic Packages
 To install packages, required for setting up UBA, launch Termux and run:
 
-> pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim
+> pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt
+
+Read more at: https://wiki.termux.com/wiki/Python#Python_module_installation_tips_and_tricks
 
 # Install matplotlib on Termux
 
