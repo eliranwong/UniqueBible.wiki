@@ -89,14 +89,17 @@ To generate charts on bible references with UBA terminal mode, users need to hav
 
 On Termux, do not use pip3 to install matplotlib, we manage to install matplotlib on Termux.
 
-pip3 install 'kiwisolver<1.4.0,>=1.0.1' --force-reinstall
+> pip3 install 'kiwisolver<1.4.0,>=1.0.1' --force-reinstall
 
-pip3 install cycler
-pip3 install fonttools
-pip3 install python-dateutil
+> pip3 install cycler
 
-pkg install python-numpy
-pkg install matplotlib
+> pip3 install fonttools
+
+> pip3 install python-dateutil
+
+> pkg install python-numpy
+
+> pkg install matplotlib
 
 # Run Unique Bible App via Termux
 
