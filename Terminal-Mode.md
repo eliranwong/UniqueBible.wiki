@@ -1,5 +1,7 @@
 # Terminal Mode
 
+![Android](https://user-images.githubusercontent.com/25262722/195984210-aab8ceec-7034-490d-b459-650eec36cbfc.png)
+
 Terminal mode is a command line mode where all input and output is text based. It does not require users to install Qt graphical library, like PySide6, PySide2, or PyQt5. It runs locally without setting up a server. Users do not need a client to access UBA.
 
 It is the simplest way of running UBA on a device.  You can even run terminal mode on Android via <a href="https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android">Termux</a> or iOS via [iSH App](https://apps.apple.com/us/app/ish-shell/id1436902243).
@@ -151,3 +153,13 @@ Read: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
 There is a possibility that the files, which keeps users entry records, are broken.  This can cause UBA unable to start as usual.  
 
 One of the possible fixes is to delete all files inside directory "terminal_history" and restart UBA.
+
+# Developer Tools
+
+Terminal mode offers some tools for testing or debugging.
+
+To open developer menu, run:
+
+> .develop
+
+![devloper_tools](https://user-images.githubusercontent.com/25262722/195984908-97915783-ba8a-4f11-9732-b083994fc174.png)
