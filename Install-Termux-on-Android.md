@@ -1,5 +1,7 @@
 # Install Termux on Android
 
+![Android](https://user-images.githubusercontent.com/25262722/195984210-aab8ceec-7034-490d-b459-650eec36cbfc.png)
+
 You can run UniqueBible.app via Termux on Android
 
 This wiki page briefly describe how to install Termux on Android device.
