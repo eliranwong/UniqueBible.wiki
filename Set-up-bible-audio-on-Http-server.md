@@ -4,35 +4,17 @@ This apply to setup of public server, local server, or running UBA on Android wi
 
 # Download audio bibles to audio folder
 
-1) Create "bibles" directory, if it does not exist:
+1) Run UBA in terminal mode via ssh
 
-> cd UniqueBible/audio
+> python3 uba.py terminal
 
-> mkdir "bibles"
+2) Run the following command after UBA starts
 
-2) Install bible audio
+> .download bible audio
 
-Check for available audio bibles, for examples, repositories starting from "MP3_" at https://github.com/eliranwong?tab=repositories or repositories starting from "UniqueBible_MP3_" at https://github.com/otseng?tab=repositories
+3) Enter a number of your choice, e.g. KJV as illustrated in the screenshot below:
 
-For example, to install KJV (British accent)
-
-> cd UniqueBible/audio/bibles
-
-> mkdir KJV
-
-> cd KJV
-
-> git clone https://github.com/eliranwong/MP3_KingJamesVersion_british
-
-> mv MP3_KingJamesVersion_british default
-
-> cp ../../../util/unzip_all.py default/unzip_all.py
-
-> cd default
-
-> python3 unzip_all.py
-
-> rm *.zip
+<img width="583" alt="download_bible_audio" src="https://user-images.githubusercontent.com/25262722/196222981-d3c9fb90-6d90-48cd-a25f-f06934ccb15e.png">
 
 # Link Audio Folder for Http Access
 
