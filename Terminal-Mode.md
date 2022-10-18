@@ -20,9 +20,21 @@ Install python library and git command first
 
 2. Run UBA:
 
+For users using platforms other than Android Termux:
+
 > cd UniqueBible
 
 > python3 uba.py terminal
+
+For Android Termux users:
+
+> cd UniqueBible
+
+> touch use_system_site_packages
+
+> python3 uba.py terminal
+
+Read more about setting up Termux for UBA at: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
 
 # Run with an Initial Command
 
