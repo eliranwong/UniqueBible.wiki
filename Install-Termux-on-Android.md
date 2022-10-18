@@ -2,15 +2,17 @@
 
 ![Android](https://user-images.githubusercontent.com/25262722/195984210-aab8ceec-7034-490d-b459-650eec36cbfc.png)
 
-You can run UniqueBible.app via Termux on Android
+You can run UniqueBible.app via Termux on Android.
 
-This wiki page briefly describe how to install Termux on Android device.
+This wiki page briefly describe how to install and set up Termux on Android device, to prepare for running Unique Bible App.
 
 # Do NOT use Play Store to Install Termux
 
 The play store version of Termux no longer work on latest Android versions.
 
-We prefer the following method to install Termux
+We managed to install Termux with the method described below.
+
+(Remarks: Termux community also suggests installing Termux via F-droid, but unfortunately we haven't been able to install Termux via F-droid.  That's why we use the following method.)
 
 # FIRST, Give Permission to Chrome App
 
@@ -72,16 +74,12 @@ Termux:API app and termux-api package are two different elements that needed to 
 
 Read more at https://wiki.termux.com/wiki/Termux:API
 
-# Use Termux API with UBA
-
-UBA terminal mode integrates some useful Termux API features, to enable it, run in UBA:
-
-> _setconfig:::terminalEnableTermuxAPI:::True
-
 # Install Basic Packages
 To install packages, required for setting up UBA, launch Termux and run:
 
-> pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt
+> pkg install python git binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt python-apsw
+
+Please note that we install the official python-apsw package created by Termux team, rather than using pip3, in order to work with regular expression searches.  For details, read https://github.com/termux/termux-packages/issues/12340
 
 Read more at: https://wiki.termux.com/wiki/Python#Python_module_installation_tips_and_tricks
 
@@ -89,7 +87,7 @@ Read more at: https://wiki.termux.com/wiki/Python#Python_module_installation_tip
 
 To generate charts on bible references with UBA terminal mode, users need to have matplotlib installed.
 
-On Termux, do not use pip3 to install matplotlib, we manage to install matplotlib on Termux.
+On Termux, do not use pip3 to install matplotlib, we manage to install matplotlib on Termux by running:
 
 > pip3 install 'kiwisolver<1.4.0,>=1.0.1' --force-reinstall
 
@@ -103,9 +101,43 @@ On Termux, do not use pip3 to install matplotlib, we manage to install matplotli
 
 > pkg install matplotlib
 
-# Run Unique Bible App via Termux
+# Download and Install UBA on Termux
 
-You can run Unique Bible App in the following modes:
+To download:
+
+> git clone https://github.com/eliranwong/UniqueBible
+
+To set up for the first time:
+
+> cd UniqueBible
+
+> touch use_system_site_packages
+
+> python3 uba.py terminal
+
+Remarks:
+
+* When you run 'python3 uba.py terminal' for the first time, it takes some time for UBA to start as there is a script helping you to download all essential packages automatically.  The startup would be much quicker after the first setup.
+
+* The second step above 'touch use_system_site_packages' tells UBA to use official packages (e.g. as mentioned above, python-apsw, python-numpy, matplotlib).  This step should be executed before the first run or setup of virtual environment resource folder that starts with 'venv_*' in UBA directory.
+
+To run UBA thereafter:
+
+> python3 uba.py terminal
+
+# Use Termux API with UBA
+
+UBA terminal mode integrates some useful Termux API features.
+
+To enable it, run in UBA command prompt:
+
+> _setconfig:::terminalEnableTermuxAPI:::True
+
+# Run Unique Bible App in Different Modes on Termux
+
+There are several running mode that UBA supports.  You may read for more information at https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes
+
+Currently, we support running UBA in the following modes on Termux:
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">HTTP/Web mode</a> - UBA acts as a web server and can be accessed by browsers.
 
@@ -118,6 +150,10 @@ You can run Unique Bible App in the following modes:
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
    `python uba.py telnet-server`
+
+<b>Our recommendation:</b>
+
+We recommend users to run mainly terminal mode on Termux.  Most features available on GUI mode are available in terminal mode.  In addition, you can start or stop http-server mode via terminal when you need it.
 
 # Automate UBA
 
