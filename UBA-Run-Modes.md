@@ -1,7 +1,5 @@
 UniqueBibleApp is able to run in various modes:
 
-* [Binary mode](https://github.com/eliranwong/UniqueBible/releases) - Run UBA without needing to pre-install Python.  Currently only available for Windows.
-
 * Webtop mode - [Run UBA using docker](https://github.com/eliranwong/UniqueBible/wiki/Webtop-Version---RECOMMENDED)
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">GUI mode</a> - A desktop application using the [Qt library](https://www.qt.io/).  Runs on Windows / macOS / Linux / Chrome OS platforms.  
@@ -10,21 +8,25 @@ UniqueBibleApp is able to run in various modes:
    
    `python uba.py gui`
 
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">CLI mode</a> - A command line mode where all input and output is text based.  Running CLI mode requires installing Qt library.
+
+   `python uba.py cli`
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">Terminal mode</a> - A command line mode, running locally, where all input and output is text based, without installing Qt library.  Most features available in GUI mode are available in Terminal mode, which some additional utilities.
+
+   `python uba.py terminal`
+
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">HTTP/Web mode</a> - UBA acts as a web server and can be accessed by browsers.  Runs on Windows / macOS / Linux / Chrome OS / Android / iOS platforms.
 
    `python uba.py http-server`
 
-* <a href="https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface">CLI mode</a> - A command line mode where all input and output is text based.
-
-   `python uba.py cli`
-
-* <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">Terminal mode</a> - A command line mode, running locally, where all input and output is text based, without Qt library.
-
-   `python uba.py terminal`
-
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
    `python uba.py telnet-server`
+
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Running-in-API-server-mode">API mode</a> - UBA acts as a API server. This allows access to UBA from [Postman](https://www.postman.com/).
+
+   `python uba.py api-server`
 
 * Macro mode - Run a macro command.
 
