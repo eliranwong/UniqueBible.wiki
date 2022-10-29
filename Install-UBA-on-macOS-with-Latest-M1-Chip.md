@@ -16,6 +16,19 @@ We managed to run UBA desktop version with python version 3.10.4 on macOS with A
 
 The python version 3.10.4 installer, which we use, was downloaded from https://www.python.org/downloads/
 
+Go to https://www.python.org/downloads/ to download official python installer:
+
+<img width="1440" alt="py1" src="https://user-images.githubusercontent.com/25262722/172159326-c3512ce7-eb2c-4d6c-b2b6-67000aac2bcd.png">
+
+Locate the downloaded file in the "Download" directory:
+
+<img width="535" alt="py2" src="https://user-images.githubusercontent.com/25262722/172159343-b86e177a-61e9-4466-b666-647654cc6ce1.png">
+
+Double-click to install Python Library
+
+<img width="621" alt="py3" src="https://user-images.githubusercontent.com/25262722/172159345-0d77b5a4-f4a8-42e5-8f81-75bb719d0204.png">
+
+
 2) Download git
 
 An easy way to get "git" is to use <a href='https://brew.sh'>Homebrew</a>:
