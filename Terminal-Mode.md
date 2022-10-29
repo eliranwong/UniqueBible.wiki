@@ -175,3 +175,9 @@ To open developer menu, run:
 > .develop
 
 ![devloper_tools](https://user-images.githubusercontent.com/25262722/195984908-97915783-ba8a-4f11-9732-b083994fc174.png)
+
+# Suggestion to Windows users
+
+You can run terminal mode on Windows PowerShell or terminal apps.  
+
+However, you may enjoy more features if you use a <a href="https://learn.microsoft.com/en-us/windows/wsl/install">Windows Subsystem for Linux</a> terminal
