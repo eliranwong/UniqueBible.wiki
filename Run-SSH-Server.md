@@ -1,6 +1,6 @@
 # Run UBA as SSH-Server
 
-We supports running UBA as a ssh-server.
+... in progress ...
 
 # Preparations
 
