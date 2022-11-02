@@ -58,4 +58,4 @@ http-server - the most accessible via internet
 
 terminal mode - the quickest and the most comprehensive in case you are comfortable with command prompt
 
-webtop - the most consistent across different platforms but requires docker to be installed
+webtop - the most consistent UI across different platforms but requires docker to be installed
