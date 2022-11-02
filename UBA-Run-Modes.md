@@ -20,6 +20,10 @@ UniqueBibleApp is able to run in various modes:
 
    `python uba.py http-server`
 
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/Run-SSH-Server">SSH mode</a> - UBA acts as a ssh server and can be accessed by ssh clients.
+
+   `python uba.py ssh-server`
+
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
    `python uba.py telnet-server`
@@ -41,3 +45,17 @@ Terminal mode is the simplest one.  It does not require users to install Qt grap
 CLI is also running locally.  CLI mode differs from Terminal mode in a way that it requires users to install a Qt graphical library.  Running CLI mode allows users to switch to GUI mode, by running ".gui" command.
 
 Telnet mode runs a telnet server on a device.  Users need to use a telnet client to access UBA content, either locally or remotely via available networks.
+
+# Help to Choose
+
+Some comments are given below to help you to choose a mode that suits your needs.
+
+We recommend the following four modes, as they offer most UBA features to users:
+
+gui mode - the most visual
+
+http-server - the most accessible via internet
+
+terminal mode - the quickest and the most comprehensive in case you are comfortable with command prompt
+
+webtop - the most consistent across different platforms but requires docker to be installed
