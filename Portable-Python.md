@@ -6,17 +6,18 @@ Prepare USB stick:
 * Verify USB has at least 16 GB free
 * Rename USB stick to "UBA_USB"
 
-Prepare UBA:
+Download UBA:
 * Download [UBA.zip](https://github.com/eliranwong/UniqueBible/archive/refs/heads/main.zip)
 * Unzip UBA zip onto hard disk
+
+Minimize UBA:
+* In unzipped UBA folder, run `cd installation/portable-python` then run 'python [minimize.py](https://github.com/eliranwong/UniqueBible/blob/main/installation/portable-python/minimize.py)' to delete unused files (will delete over 84000 files)
+* If you don't do this, it will take forever to unzip all the files on the USB stick.
 
 ## Mac (M1 or x86)
 
 Download Portable Python:
 * Download [Portable Python 3.10.8](https://drive.google.com/drive/folders/12nyYAvh33ImFnU0_E1Nmv7RhQsOgMFYl)
-
-Minimize UBA:
-* In unzipped UBA folder, run 'python [minimize.py](https://github.com/eliranwong/UniqueBible/blob/main/installation/portable-python/minimize.py)' from the 'installation/portable-python' folder to delete unused files (will delete over 84000 files)
 
 Zip UBA:
 * Copy installation/portable-python/run*.sh to UBA root
@@ -40,10 +41,6 @@ Notes:
 
 Download Portable Python:
 * Download [WinPython 3.10.8](https://github.com/winpython/winpython/releases)
-
-Minimize UBA:
-* In unzipped UBA folder, run `python minimize.py` to delete unused files (will delete over 84000 files)
-* Zip the UBA folder
 
 Copy to stick:
 * Run WinPython and install the Python directory on the USB stick
