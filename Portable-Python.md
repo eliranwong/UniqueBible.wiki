@@ -11,7 +11,7 @@ Download UBA:
 * Unzip UBA zip onto hard disk
 
 Minimize UBA:
-* In unzipped UBA folder, run `cd installation/portable-python` then run 'python [minimize.py](https://github.com/eliranwong/UniqueBible/blob/main/installation/portable-python/minimize.py)' to delete unused files (will delete over 84000 files)
+* In unzipped UBA folder, `cd installation/portable-python` then run `python3 minimize.py` to delete unused files (will delete over 84000 files).  
 * If you don't do this, it will take forever to unzip all the files on the USB stick.
 
 ## Mac (M1 or x86)
@@ -21,16 +21,16 @@ Download Portable Python:
 
 Zip UBA:
 * Copy installation/portable-python/run*.sh to UBA root
-* Zip up the UBA folder that has deleted unused file and with the run scripts in the root
+* Zip up the UBA folder that has deleted unused files and with the run scripts in the root
 
 Copy to stick:
 * Copy Portable Python to stick and unzip
 * Rename Portable Python directory to either `3.10.8_m1` or `3.10.8_x86`
-* Run `unquarantine.sh` on Portable Python files on stick
-* Copy UBA zip to stick and unzip
+* Copy 'installation/portable-python/unquarantine.sh' to Portable Python directory and run `./unquarantine.sh`.  This will allow computer to run downloaded programs.
+* Copy UBA zip to stick and unzip and name the folder 'UniqueBible'.
 
 Run UBA:
-* Execute `run_m1.sh` or `run_x86.sh` on USB
+* Execute `run_m1.sh` or `run_x86.sh` on USB in 'UniqueBible' folder
 * This will take awhile to create the venv folder on the USB
 
 Notes:
