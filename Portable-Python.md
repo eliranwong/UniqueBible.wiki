@@ -16,13 +16,11 @@ Download Portable Python:
 * Download [Portable Python 3.10.8](https://drive.google.com/drive/folders/12nyYAvh33ImFnU0_E1Nmv7RhQsOgMFYl)
 
 Minimize UBA:
-* In unzipped UBA folder, run `python minimize.py` to delete unused files (will delete over 84000 files)
+* In unzipped UBA folder, run 'python [minimize.py](https://github.com/eliranwong/UniqueBible/blob/main/installation/portable-python/minimize.py)' from the 'installation/portable-python' folder to delete unused files (will delete over 84000 files)
 
-Configure:
+Zip UBA:
 * Copy installation/portable-python/run*.sh to UBA root
-* On hard drive, execute `run_m1.sh` (M1 Mac) or `run_x86.sh` (x86 Mac) 
-* Wait while the venv directory is being created
-* After UBA starts, optionally download resources
+* Zip up the UBA folder that has deleted unused file and with the run scripts in the root
 
 Copy to stick:
 * Copy Portable Python to stick and unzip
@@ -31,7 +29,8 @@ Copy to stick:
 * Copy UBA zip to stick and unzip
 
 Run UBA:
-* Execute `run_m1.sh` or `run_x86.sh` on stick
+* Execute `run_m1.sh` or `run_x86.sh` on USB
+* This will take awhile to create the venv folder on the USB
 
 Notes:
 * On Mac, USB is under `/Volumes`
