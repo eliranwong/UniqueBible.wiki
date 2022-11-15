@@ -84,3 +84,4 @@ On Android devices, users, who run <a href="https://github.com/eliranwong/Unique
 
 <img width="601" alt="save_settings" src="https://user-images.githubusercontent.com/25262722/178034411-6007c56b-42ce-4818-9558-9dd1f1e34580.png">
 
+Read more at: https://developers.google.com/maps/documentation/javascript/get-api-key
