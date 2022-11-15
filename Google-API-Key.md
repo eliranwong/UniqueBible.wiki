@@ -68,10 +68,17 @@ Remarks:
 
 * On Chrome OS, UBA desktop version is running on Crostini Linux container.  Users need to enter the Linux path for Google Maps to be displayed on Study Window, like '\_\_file_url\_\_//home/username/uniquebibleapp-webtop/UniqueBible/htmlResources/\*'.  However, they also need to enter the file path recognised by the parent OS for Chrome browser on Chrome OS to open a Google Map.  To locate the path, simply click the 'Web Browser' button to open a Google map.  At first, the map may fail to be displayed.  Copy the path from the link address field of the browser and add a restriction entry, like '\_\_file_url\_\_//media/fuse/crostini_xxxxxxxxxxxxxxxxxxxxx_termina_penguin/uniquebibleapp-webtop/UniqueBible/htmlResources/\*'.
 
-On Android device, users, who run http-server version via Termux, need to set, e.g.:
-* localhost:8080/*
-* 127.0.0.1:8080/*
-* [ip]:8080/*, where [ip] is the ip assigned to your Android device, if you want other people on the same network use the server running on your phone.
+On Android devices, users, who run http-server version via Termux, need to set, e.g.:
+
+> localhost:8080/*
+
+> 127.0.0.1:8080/*
+
+> [ip]:8080/*, where [ip] is the ip assigned to your Android device, if you want other people on the same network use the server running on your phone.
+
+On Android devices, users, who run terminal mode via Termux, need to set:
+
+> \_\_content_url\_\_/com.termux.documents/document/*
 
 7. Do not forget to select "Save" to save the restriction you defined.
 
