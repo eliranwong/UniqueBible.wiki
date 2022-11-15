@@ -68,7 +68,7 @@ Remarks:
 
 * On Chrome OS, UBA desktop version is running on Crostini Linux container.  Users need to enter the Linux path for Google Maps to be displayed on Study Window, like '\_\_file_url\_\_//home/username/uniquebibleapp-webtop/UniqueBible/htmlResources/\*'.  However, they also need to enter the file path recognised by the parent OS for Chrome browser on Chrome OS to open a Google Map.  To locate the path, simply click the 'Web Browser' button to open a Google map.  At first, the map may fail to be displayed.  Copy the path from the link address field of the browser and add a restriction entry, like '\_\_file_url\_\_//media/fuse/crostini_xxxxxxxxxxxxxxxxxxxxx_termina_penguin/uniquebibleapp-webtop/UniqueBible/htmlResources/\*'.
 
-On Android devices, users, who run http-server version via Termux, need to set, e.g.:
+On Android devices, users, who run <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">http-server</a> version via <a href="https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android">Termux</a>, need to set, e.g.:
 
 > localhost:8080/*
 
@@ -76,7 +76,7 @@ On Android devices, users, who run http-server version via Termux, need to set, 
 
 > [ip]:8080/*, where [ip] is the ip assigned to your Android device, if you want other people on the same network use the server running on your phone.
 
-On Android devices, users, who run terminal mode via Termux, need to set:
+On Android devices, users, who run <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">terminal</a> mode via <a href="https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android">Termux</a>, need to set:
 
 > \_\_content_url\_\_/com.termux.documents/document/*
 
