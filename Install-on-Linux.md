@@ -104,5 +104,7 @@ You may read more about WSL2 setup at:
 
 https://github.com/eliranwong/wsl2/blob/master/bible_apps/desktop.md
 
+# Installation troubleshooting
+
 For any installation issues, refer to [Installation troubleshooting](https://github.com/eliranwong/UniqueBible/wiki/Installation-troubleshooting)
 
