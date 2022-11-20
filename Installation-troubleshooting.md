@@ -1,6 +1,6 @@
-## General troubleshooting
+# General troubleshooting
 
-If you get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
+## You get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
 
 Try to manually install all the required packages to see what is the problem:
 
@@ -12,7 +12,7 @@ Try to manually install all the required packages to see what is the problem:
 
 Make sure the items in requirements.txt are in the pip list.
 
-4. Test manually importing packages
+4. Test if package can be loaded manually
 
 ```
 $ python
@@ -23,6 +23,12 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> from PySide2.QtWidgets import QApplication
 >>> from PyQt5 import QtGui
 ```
+
+## After running 'python3 uba.py', it keeps saying to install gdown or another package 
+
+Your venv directory could be corrupted.  Delete your venv directory and restart `python uba.py` to redownload the packages into your venv directory.
+
+If that doesn't work, try installing the package in the global python (not the virtual).  Then `touch use_system_site_packages` in the UBA root directory to force UBA to not use the virtual env.
 
 ## CentOS troubleshooting tips
 
@@ -71,4 +77,12 @@ Run the following line to install a Qt platform plugin:
 You may find extra information from our instructions on installing UBA on Chrome OS:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
+
+## Troubleshooting installation on Pop!_OS
+
+###This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Run `sudo apt-get install libxcb-xinerama0`
+
+
 
