@@ -1,6 +1,6 @@
 # General troubleshooting
 
-## You get the message, `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
+### `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
 
 Try to manually install all the required packages to see what is the problem:
 
@@ -24,7 +24,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> from PyQt5 import QtGui
 ```
 
-## After running 'python3 uba.py', it keeps saying to install gdown or another package 
+### After running 'python3 uba.py', it keeps saying to install gdown (or another package)
 
 Your venv directory could be corrupted.  Delete your venv directory and restart `python uba.py` to redownload the packages into your venv directory.
 
