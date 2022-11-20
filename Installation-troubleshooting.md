@@ -72,17 +72,17 @@ Run the following line to install a Qt platform plugin:
 
 > sudo apt install qt5dxcb-plugin
 
+## Troubleshooting installation on Pop!_OS
+
+### This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Run `sudo apt-get install libxcb-xinerama0`
+
 # Extra information on Chrome OS
 
 You may find extra information from our instructions on installing UBA on Chrome OS:
 
 https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS
-
-## Troubleshooting installation on Pop!_OS
-
-###This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
-
-Run `sudo apt-get install libxcb-xinerama0`
 
 
 
