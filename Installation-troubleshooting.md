@@ -1,4 +1,4 @@
-# General troubleshooting
+## General troubleshooting
 
 ### `Required feature 'xxxx' is not enabled.  Install either 'PySide2' or 'PyQt5' first!`
 
@@ -78,7 +78,7 @@ Run the following line to install a Qt platform plugin:
 
 Run `sudo apt-get install libxcb-xinerama0`
 
-# Extra information on Chrome OS
+## Extra information on Chrome OS
 
 You may find extra information from our instructions on installing UBA on Chrome OS:
 
