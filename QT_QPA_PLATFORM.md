@@ -42,3 +42,5 @@ There is a known issue that assigning 'wayland' to QT_QPA_PLATFORM on touchscree
 
 Therefore, use xcb instead on touchscreen devices.
 
+For non-touchscreen users, read https://github.com/eliranwong/ChromeOSLinux/blob/main/display/wayland.md
+
