@@ -38,7 +38,9 @@ Click "OK" and "Move Up" until it reaches the top.
 
 Click "OK" and "Move Up" until it reaches the top.
 
-9) Verify your python version in terminal by running:
+9) Click "OK" to close the "Edit environment variable" window
+
+10) Verify your python version in terminal by running:
 
 > python
 
