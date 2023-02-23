@@ -1,3 +1,5 @@
+Latest: For installing UBA on Windows via WSL2, read https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows-via-WSL2-Ubuntu
+
 There are two methods to install UBA on Windows:
 * Binary installation
 * Python code installation
