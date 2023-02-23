@@ -66,7 +66,11 @@ Run in WSL terminal:
 
 > python3 uba.py
 
+<img width="408" alt="runuba" src="https://user-images.githubusercontent.com/25262722/221002269-6c91f52b-c565-4812-9ebd-bd5e9f613ec5.png">
+
 (Remarks: It takes time for initial setup the first time when you will run UBA.)
+
+<img width="960" alt="firstrun" src="https://user-images.githubusercontent.com/25262722/221002289-2908e877-0740-413c-b59e-b4463d4135c9.png">
 
 # Note - How to Run Ubuntu Terminal
 
