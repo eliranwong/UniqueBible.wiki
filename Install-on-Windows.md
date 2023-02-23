@@ -1,3 +1,7 @@
+# Latest
+
+For installing UBA on Windows via WSL2, read https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows-via-WSL2-Ubuntu
+
 # Set up "Unique Bible App" on Windows
 
 Basically, you simply need to download UBA and run it if you have Python and git in place.
