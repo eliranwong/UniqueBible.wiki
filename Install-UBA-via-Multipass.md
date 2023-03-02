@@ -68,17 +68,7 @@ OR install PyQt5
 
 > sudo apt install pyqt5* python3-pyqt5*
 
-Change QtLibrary setting by running:
-
-> python3 uba.py terminal
-
-> .change config
-
-> qtLibrary
-
-> enter either 'pyside2' or 'pyqt5'
-
-> .quit
+Run UBA:
 
 > python3 uba.py
 
