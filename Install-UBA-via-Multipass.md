@@ -44,6 +44,44 @@ Click the '+' sign to add, enter ip and username and select 'Add'
 
 <img width="606" alt="multipass2" src="https://user-images.githubusercontent.com/25262722/222380138-2e73d38c-1324-4e94-a8c4-905e14ee7fe3.png">
 
+# Install UBA Desktop Version
+
+Launch Ubuntu desktop via Microsoft Remote Desktop App
+
+Launch Terminal app and install basic tools and libraries:
+
+> sudo apt -y install software-properties-common dirmngr apt-transport-https lsb-release ca-certificates apt-utils build-essential cmake tree wget curl git zip unzip xz-utils nano micro w3m lynx sqlite3 libsqlite3-dev libasound2 libnss3 libncurses5 libncurses5-dev libgl1-mesa-dev mesa-utils libglu1-mesa lsb-release binutils ffmpeg gawk opencc plocate gnome-keyring libssl-dev libffi-dev libpci3 libpci-dev python3 python-setuptools python3-pip python3-dev python3-venv zlib1g-dev libgdbm-dev libnss3-dev libreadline-dev libbz2-dev gcc xorg-dev exo-utils dex gthumb nautilus xdg-utils
+
+Download UBA
+
+> git clone https://github.com/eliranwong/UniqueBible
+
+> cd UniqueBible
+
+> touch use_system_site_packages
+
+EITHER install PySide2
+
+> sudo apt install -y python3-pyside2* shiboken2* libpyside2* libshiboken2*
+
+OR install PyQt5
+
+> sudo apt install pyqt5* python3-pyqt5*
+
+Change QtLibrary setting by running:
+
+> python3 uba.py terminal
+
+> .change config
+
+> qtLibrary
+
+> enter either 'pyside2' or 'pyqt5'
+
+> .quit
+
+> python3 uba.py
+
 # More about Multipass
 
 https://ubuntu.com/server/docs/virtualization-multipass
