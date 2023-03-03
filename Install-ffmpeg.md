@@ -12,7 +12,6 @@ We briefly describe some examples below.
 
     [on Linux]<br>
     - Run in terminal:
-    > sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
     > sudo apt install ffmpeg
 
     [on Windows]
