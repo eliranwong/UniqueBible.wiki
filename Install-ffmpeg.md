@@ -20,9 +20,9 @@ We briefly describe some examples below.
     > choco install ffmpeg
 
     Add ffmpeg path:<br>
-    1) Search in Windows search bar "Edit the system environment variables", and open it<br>
-    2) Select "System Variables" > "Path" > "Edit" > "New"<br>
-    3) Enter "C:\ProgramData\chocolatey\lib\ffmpeg\tools\ffmpeg\bin\"<br>
+    1) Search in Windows search bar "Edit the system environment variables", and open it
+    2) Select "System Variables" > "Path" > "Edit" > "New"
+    3) Enter "C:\ProgramData\chocolatey\lib\ffmpeg\tools\ffmpeg\bin\"
     4) Click "OK"
 
     [on macOS]
