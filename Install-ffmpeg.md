@@ -20,6 +20,16 @@ We briefly describe some examples below.
     - open Windows PowerShell (Admin), and run:
     > choco install ffmpeg
 
+    Add ffmpeg path:
+
+    1) Search in Windows search bar "Edit the system environment variables", and open it
+
+    2) Select "System Variables" > "Path" > "Edit" > "New"
+
+    3) Enter "C:\ProgramData\chocolatey\lib\ffmpeg\tools\ffmpeg\bin\"
+
+    4) Click "OK"
+
     [on macOS]
     - Install "homebrew" first. read https://brew.sh/
     - Run in terminal:
