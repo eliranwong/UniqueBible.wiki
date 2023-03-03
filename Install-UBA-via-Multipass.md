@@ -72,6 +72,36 @@ Run UBA:
 
 > python3 uba.py
 
+# Enable Sound Output
+
+It works only if there is supported audio hardware
+
+> sudo apt install alsa-base alsa-utils
+
+> sudo apt install linux-modules-extra-$(uname -r)
+
+> sudo modprobe snd-aloop
+
+> sudo usermod -aG audio $USER
+
+On Apple Terminal app, run:
+
+> multipass restart
+
+# Fix bluez
+
+When you run 'systemctl --user status pulseaudio' and see error about bluez, you may try:
+
+> systemctl --user restart pulseaudio
+
+> sudo systemctl stop bluetooth.service
+
+> sudo systemctl disable bluetooth.service
+
+> sudo apt install --reinstall bluez
+
+> systemctl --user status pulseaudio
+
 # More about Multipass
 
 https://ubuntu.com/server/docs/virtualization-multipass
