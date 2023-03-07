@@ -45,3 +45,12 @@ With "Bible Chat", users can:
 
 ... in progress
 
+# FAQ - Frequently Asked Questions
+
+Where is the offline database, that "Bible Chat" works with, stored?
+
+> UniqueBible/marvelData/BibleChat.sqlite
+
+Can I change the context to make the conversation context to focus on a particular area in bible study?
+
+> Yes.  Edit config.py while UniqueBible.app is closed.  Change the default "about the bible" to something you want to focus, e.g. "about the new testament in the bible"
