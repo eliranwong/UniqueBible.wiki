@@ -48,6 +48,10 @@ With "Bible Chat", users can:
 
 # FAQ - Frequently Asked Questions
 
+How to edit a record's title?
+
+> Edit the first line of a record to change its title.
+
 Where is the offline database, that "Bible Chat" works with, stored?
 
 > UniqueBible/marvelData/BibleChat.sqlite
