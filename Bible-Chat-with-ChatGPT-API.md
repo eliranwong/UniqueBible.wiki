@@ -38,8 +38,9 @@ With "Bible Chat", users can:
 
 # QuickStart
 
-1) Click "API Key" to enter your own OpenAI API key
-2) Enter your message in message entry field and press Enter key, to start a conversation
+1) Launch "Bible Chat" from plugins menu
+2) Click "Settings" to enter your own OpenAI API key
+3) Enter your message in message entry field and press Enter key, to start a conversation
 
 # Description about the GUI
 
@@ -53,4 +54,4 @@ Where is the offline database, that "Bible Chat" works with, stored?
 
 Can I change the context to make the conversation context to focus on a particular area in bible study?
 
-> Yes.  Edit config.py while UniqueBible.app is closed.  Change the default "about the bible" to something you want to focus, e.g. "about the new testament in the bible"
+> Yes.  Click the "Settings" button to edit the chat context.  Change the default "about the bible" to something you want to focus, e.g. "about the new testament in the bible"
