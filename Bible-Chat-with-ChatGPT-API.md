@@ -34,4 +34,14 @@ With "Bible Chat", users can:
 
 * edit and save conversations
 
-* listen to text-to-speech audio as Bible Chat generates responses.
+* listen to text-to-speech audio as Bible Chat generates responses
+
+# QuickStart
+
+1) Click "API Key" to enter your own OpenAI API key
+2) Enter your message in message entry field and press Enter key, to start a conversation
+
+# Description about the GUI
+
+... in progress
+
