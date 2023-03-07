@@ -2,7 +2,7 @@
 
 This wiki page describes how to use menu plugin "Bible Chat" in UniqueBible.app
 
-<img width="1082" alt="bible_chat_gui" src="https://user-images.githubusercontent.com/25262722/223558392-29070978-39ff-4c0e-823c-92ae04e5e020.png">
+<img width="1073" alt="bible_chat_gui" src="https://user-images.githubusercontent.com/25262722/223568553-ef51727f-f412-4051-9b9e-004a5a1afb68.png">
 
 # Bible Chat and ChatGPT API
 
