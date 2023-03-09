@@ -2,7 +2,7 @@
 
 This wiki page describes how to use menu plugin "Bible Chat" in UniqueBible.app
 
-<img width="1073" alt="bible_chat_gui" src="https://user-images.githubusercontent.com/25262722/223568553-ef51727f-f412-4051-9b9e-004a5a1afb68.png">
+![Screenshot from 2023-03-09 10-52-48](https://user-images.githubusercontent.com/25262722/224003152-aebe59d0-82f1-46b9-9695-a0b5e7406102.png)
 
 # Bible Chat and ChatGPT API
 
@@ -37,6 +37,8 @@ With "Bible Chat", users can:
 * listen to text-to-speech audio as Bible Chat generates responses
 
 # QuickStart
+
+![Screenshot from 2023-03-09 10-53-02](https://user-images.githubusercontent.com/25262722/224003093-81bd2652-0050-4bf4-9e57-47e2c81ac83a.png)
 
 1) Launch "Bible Chat" from plugins menu
 2) Click "Settings" to enter your own OpenAI API key
