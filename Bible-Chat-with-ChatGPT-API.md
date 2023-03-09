@@ -30,7 +30,7 @@ With "Bible Chat", users can:
 
 * save conversations for offline use
 
-* search history for title or content
+* search history, based on title or content
 
 * edit and save conversations
 
