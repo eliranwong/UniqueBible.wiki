@@ -38,6 +38,8 @@ With "Bible Chat", users can:
 
 * enter message with voice
 
+* use OpenAI image model to generate images
+
 # QuickStart
 
 ![Screenshot from 2023-03-09 10-53-02](https://user-images.githubusercontent.com/25262722/224003093-81bd2652-0050-4bf4-9e57-47e2c81ac83a.png)
