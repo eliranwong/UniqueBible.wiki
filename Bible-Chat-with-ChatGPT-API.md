@@ -24,6 +24,8 @@ Bible Chat uses the same model, but with enhanced features not available at Chat
 
 With "Bible Chat", users can:
 
+* work with text selected on UniqueBible.app main window / study window
+
 * enter message in multiline-input
 
 * start conversation about the bible directly.  Bible Chat set the bible as the context for conversations.  For example, asking "Who is David?" in "Bible Chat" get a different response from asking in ChatGPT web version
