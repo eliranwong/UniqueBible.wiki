@@ -8,7 +8,7 @@ Unique Bible App supports five different text-to-speech engines or modules.  Two
 
 Online Text-to-speech engines:
 
-1) Google Cloud Text-to-speech service - personal credential required (see below); nice voices with support of many languages; voice setup is not required; support speed adjustment and mp3 file export.  Read more at https://cloud.google.com/text-to-speech
+1) Google Cloud Text-to-speech service - personal credential required (see below); nice voices with support of many languages; voice setup is not required; support speed adjustment and mp3 file export.  Read more at https://cloud.google.com/text-to-speech  To begin and create credential key, read https://cloud.google.com/text-to-speech/docs/before-you-begin
 
 2) Python gTTS package - UBA installs this package for users on startup; no setup is required; support mp3 file export. However, this package does not support speed adjustment.  Read more at https://pypi.org/project/gTTS/
 
