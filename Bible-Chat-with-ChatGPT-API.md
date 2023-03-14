@@ -40,6 +40,8 @@ With "Bible Chat", users can:
 
 * edit and save conversations
 
+* search and replace chat content
+
 * support multiple database files for storing offline records; it helps users to organize different topics/categories/studies in separate files.
 
 * listen to text-to-speech audio as Bible Chat generates responses
@@ -82,7 +84,9 @@ On the right, from top to bottom:
 
 * Chat or Image - this determines whether the message to sent to generate a chat response or an image.
 
-* content view - display conversation content
+* Content view - display conversation content
+
+* Search and Replace - update content with search and replace
 
 * Control interface:
 
