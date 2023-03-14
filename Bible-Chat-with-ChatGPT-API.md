@@ -76,7 +76,7 @@ On the right, from top to bottom:
 
 * message input - users enter a message here to begin or continue a conversation.  The voice checkbox toggle voice-typing.  The send button sends the message.  Alternately, users can press the "Enter" key after text entry.  When a message is sent, a progress bar is displayed to indicate that the message is being processed.
 
-* + / - button - toggle multiline user input for message entry
+* \+ / - button - toggle multiline user input for message entry
 
 * Chat or Image - this determines whether the message to sent to generate a chat response or an image.
 
