@@ -2,6 +2,8 @@
 
 This wiki page describes how to use menu plugin "Bible Chat" in UniqueBible.app
 
+Developer: Eliran Wong
+
 ![Screenshot from 2023-03-09 10-52-48](https://user-images.githubusercontent.com/25262722/224003152-aebe59d0-82f1-46b9-9695-a0b5e7406102.png)
 
 # Bible Chat and ChatGPT API
@@ -22,6 +24,8 @@ Bible Chat uses the same model, but with enhanced features not available at Chat
 
 With "Bible Chat", users can:
 
+* enter message in multiline-input
+
 * start conversation about the bible directly.  Bible Chat set the bible as the context for conversations.  For example, asking "Who is David?" in "Bible Chat" get a different response from asking in ChatGPT web version
 
 * adjust temperature [What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.]
@@ -34,11 +38,15 @@ With "Bible Chat", users can:
 
 * edit and save conversations
 
+* support multiple database files for storing offline records; it helps users to organize different topics/categories/studies in separate files.
+
 * listen to text-to-speech audio as Bible Chat generates responses
 
 * enter message with voice
 
 * use OpenAI image model to generate images
+
+* support system tray
 
 # QuickStart
 
@@ -68,6 +76,8 @@ On the right, from top to bottom:
 
 * message input - users enter a message here to begin or continue a conversation.  The voice checkbox toggle voice-typing.  The send button sends the message.  Alternately, users can press the "Enter" key after text entry.  When a message is sent, a progress bar is displayed to indicate that the message is being processed.
 
+* + / - button - toggle multiline user input for message entry
+
 * Chat or Image - this determines whether the message to sent to generate a chat response or an image.
 
 * content view - display conversation content
@@ -88,16 +98,78 @@ On the right, from top to bottom:
 
 - "Save" saves edited conversation.  Each conservation is automatically saved when a new response is loaded.  Users may edit and updated the content with this button.
 
+Application menu:
+
+* New Database - create a new database file
+
+* Open Database - open an existing database file
+
+* Save Database as - duplicate the currently opened database a different file
+
+* New Chat - create a new chat
+
+* Save Chat - save chat content
+
+* Print Chat - print chat content
+
+* Configure - open settings dialog
+
+* Toggle Dark Theme - toggle between dark and light theme
+
+* Toggle System Tray - toggle system tray; restart the application is required
+
+* Exit - Exit the application
+
 # FAQ - Frequently Asked Questions
 
 How to edit a record's title?
 
 > Edit the first line of a record to change its title.
 
-Where is the offline database, that "Bible Chat" works with, stored?
+Where are database files stored?
 
-> UniqueBible/marvelData/BibleChat.sqlite
+> Chat database file is stored in folder "chats" by default.  The default file is named as "default.chat"
+
+What is the format of the database files?
+
+> We use ".chat" as extension for database files to work with the GUI.  They are all standard sqlite files.
 
 Can I change the context to make the conversation context to focus on a particular area in bible study?
 
 > Yes.  Click the "Settings" button to edit the chat context.  Change the default "about the bible" to something you want to focus, e.g. "about the new testament in the bible".  Press "OK" to close the "Settings" dialog.  Click "New" to start a new conversation.
+
+How to use python plugins to process ChatGPT responses before they are displayed?
+
+Create a python file and save it in folder "plugins".
+
+For example, print response on console in addition to displayint it on GUI:
+> import config<br>
+> <br>
+> def printOnConsole(text):<br>
+>     print(text)
+>     return text<br>
+> <br>
+> config.chatGPTTransformers.append(printOnConsole)<br>
+
+You may even modify the content before it is displayed on the GUI.
+
+In the python file, append the method that transform the response to config.chatGPTTransformers
+
+For example, change all characters to upper cases:
+> import config<br>
+> <br>
+> def convertToUpperCases(text):<br>
+>     return text.upper()<br>
+> <br>
+> config.chatGPTTransformers.append(convertToUpperCases)<br>
+
+For example, ChatGPT is weak to produce responses in traditional Chinese.  The following plugin convert all simplified Chinese into traditional Chinese characters:
+
+> import config<br>
+> from opencc import OpenCC<br>
+> <br>
+> def convertToTraditionalChinese(text):<br>
+>     cc = OpenCC('s2t')<br>
+>     return cc.convert(text)<br>
+> <br>
+> config.chatGPTTransformers.append(convertToTraditionalChinese)<br>
