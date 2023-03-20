@@ -192,6 +192,7 @@ For example:
 > import config
 
 > config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
+
 How to use plugins to customize predefined contexts?
 
 You can customize predefined contexts by modifying 'config.predefinedContexts' with use of plugins.
