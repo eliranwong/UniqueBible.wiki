@@ -190,6 +190,7 @@ For example:
 2. Add content, for example:
 
 > import config
+
 > config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
 How to use plugins to customize predefined contexts?
 
@@ -201,5 +202,7 @@ For example:
 2. Add content, for example:
 
 > import config
+
 > config.predefinedContexts["Introduction"] = """Write a introduction pertaining to the following content."""
+
 > config.predefinedContexts["Summary"] = """Write a summary pertaining to the following content."""
