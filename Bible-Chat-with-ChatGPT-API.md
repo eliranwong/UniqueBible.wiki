@@ -213,3 +213,7 @@ For example:
 > config.predefinedContexts["Introduction"] = """Write a introduction pertaining to the following content."""
 
 > config.predefinedContexts["Summary"] = """Write a summary pertaining to the following content."""
+
+Can I run ChatGPT-GUI without running UniqueBible app?
+
+> Yes.  For standalone application, read: https://github.com/eliranwong/ChatGPT-GUI
