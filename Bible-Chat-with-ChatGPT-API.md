@@ -10,47 +10,53 @@ Developer: Eliran Wong
 
 Bible Chat is a Qt-based graphical user interface that uses OpenAI ChatGPT API to generate chat conversations about the bible.
 
-To use "Bible Chat", users need to register an OpenAI account and generate a API key first.
+# ChatGPT API
+
+This plugin is a Qt-based graphical user interface that uses OpenAI ChatGPT API to generate chat conversations.
+
+Users need to register an OpenAI account and generate a API key first at: https://platform.openai.com/account/api-keys
 
 Read pricing at: https://openai.com/pricing
 
-Generate API key at: https://platform.openai.com/account/api-keys
-
-# Difference between Bible Chat interface and ChatGPT web version
+# Difference between "ChatGPT-GUI" interface and ChatGPT web version
 
 ChatGPT web version is available at: https://chat.openai.com/chat
 
-Bible Chat uses the same model, but with enhanced features not available at ChatGPT web version.
+"ChatGPT-GUI" uses the same model, but with enhanced features not available at ChatGPT web version.
 
-With "Bible Chat", users can:
+With "ChatGPT-GUI", users can:
 
-* work with text selected on UniqueBible.app main window / study window
+* include latest internet search results in ChatGPT responses
 
-* enter message in multiline-input
+* enter multiline-message
 
-* start conversation about the bible directly.  Bible Chat set the bible as the context for conversations.  For example, asking "Who is David?" in "Bible Chat" get a different response from asking in ChatGPT web version
+* predefine context for chat conversations.  With "ChatGPT-GUI", users can specify a context for conversations.  For example, enter "about the bible" as the chat context in "Chat Settings", to get ChatGPT responses related to the bible.
 
 * adjust temperature [What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.]
 
 * adjust number of choices in ChatGPT responses [How many chat completion choices to generate for each input message.]
 
+* adjust font size for text display
+
+* use python plugins, to automate tasks, add predefined context, or to process ChatGPT responses before they are displayed
+
+* edit, print and save conversations
+
 * save conversations for offline use
 
 * search history, based on title or content
 
-* edit and save conversations
+* perform search and replace on chat content
 
-* search and replace chat content
+* oranize chat history into different separate database files
 
-* support multiple database files for storing offline records; it helps users to organize different topics/categories/studies in separate files.
-
-* listen to text-to-speech audio as Bible Chat generates responses
-
-* enter message with voice
+* enter message with voice-typing
 
 * use OpenAI image model to generate images
 
 * support system tray
+
+* choose to use regular expression for search and replace
 
 # QuickStart
 
