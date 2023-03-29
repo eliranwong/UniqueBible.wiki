@@ -1,8 +1,8 @@
 # Bible Chat with ChatGPT API
 
-This wiki page describes how to use menu plugin "Bible Chat" in UniqueBible.app
+This wiki page describes how to use "Bible Chat", powered by ChatGPT, integrated in [Unique Bible App](https://github.com/eliranwong/UniqueBible)
 
-(For standalone application, go to https://github.com/eliranwong/ChatGPT-GUI)
+(For standalone application, i.e. running ChatGPT-GUI without the bible app, go to https://github.com/eliranwong/ChatGPT-GUI)
 
 Developer: Eliran Wong
 
