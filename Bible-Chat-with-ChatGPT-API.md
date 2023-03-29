@@ -2,9 +2,11 @@
 
 This wiki page describes how to use menu plugin "Bible Chat" in UniqueBible.app
 
+(For standalone application, go to https://github.com/eliranwong/ChatGPT-GUI)
+
 Developer: Eliran Wong
 
-![Screenshot from 2023-03-09 10-52-48](https://user-images.githubusercontent.com/25262722/224003152-aebe59d0-82f1-46b9-9695-a0b5e7406102.png)
+<img width="1192" alt="bible_chat" src="https://user-images.githubusercontent.com/25262722/228618352-1662dbb8-4efa-4582-87d8-3564c666b884.png">
 
 # Bible Chat and ChatGPT API
 
@@ -18,13 +20,15 @@ Users need to register an OpenAI account and generate a API key first at: https:
 
 Read pricing at: https://openai.com/pricing
 
-# Difference between "ChatGPT-GUI" interface and ChatGPT web version
+# Difference between "Bible Chat" interface and ChatGPT web version
 
 ChatGPT web version is available at: https://chat.openai.com/chat
 
-"ChatGPT-GUI" uses the same model, but with enhanced features not available at ChatGPT web version.
+"Bible Chat" uses the same models, but with enhanced features not available at ChatGPT web version.
 
-With "ChatGPT-GUI", users can:
+With "Bible Chat", users can:
+
+* work with Unique Bible App content directly
 
 * include latest internet search results in ChatGPT responses
 
@@ -65,6 +69,35 @@ With "ChatGPT-GUI", users can:
 1) Launch "Bible Chat" from plugins menu
 2) Click "Settings" to enter your own OpenAI API key
 3) Enter your message in message entry field and press Enter key, to start a conversation
+
+# Integration of ChatGPT with Unique Bible App
+
+## 1. Select text context and choose a study feature with "Bible Chat" button, to get specific ChatGPT response.
+
+Example of "Bible Chat" study features:
+
+        - Word Meaning, Meaning in the Bible, Write a Summary, Write a Sermon, Write a Prayer, <br>
+        - Key Words, Key Themes, Bible Topic, Bible Theology, Bible Place, Bible Person, Bible Promises, <br>
+        - Translate Content, Translate Hebrew Verse, Translate Greek Verse, <br>
+        - Introduce a Book, Summarize a Chapter, Interpret OT Verse, Interpret NT Verse
+
+Users can further customise predefined contexts or study features via use of plugins.
+
+<img width="1440" alt="main_window_integration" src="https://user-images.githubusercontent.com/25262722/228618374-e6355be2-e208-41dd-b0eb-d6a0e9ed501e.png">
+
+## 2. Launch "Bible Chat" to study a specific book, chapter or verse:
+
+Select "Bible Chat" in book / chapter / verse selection menu, to open book introduction / chapter overview / single-verse interpretation:
+
+<img width="214" alt="verse1" src="https://user-images.githubusercontent.com/25262722/228624416-e060a743-a6ef-4b88-abac-1acf5bb0682f.png">
+
+<img width="364" alt="verse2" src="https://user-images.githubusercontent.com/25262722/228624424-0efa5d09-a0c6-4ce8-bbb6-8470e3226378.png">
+
+## 3. Direct Access via System Tray
+
+You can launch "Bible Chat" directly via system tray:
+
+<img width="299" alt="system_tray" src="https://user-images.githubusercontent.com/25262722/228624429-1b1fdd8f-f999-4d0a-b5a4-e4f49b0daa88.png">
 
 # Graphical User Interface
 
