@@ -64,7 +64,7 @@ With "Bible Chat", users can:
 
 # QuickStart
 
-![Screenshot from 2023-03-09 10-53-02](https://user-images.githubusercontent.com/25262722/224003093-81bd2652-0050-4bf4-9e57-47e2c81ac83a.png)
+<img width="589" alt="settings" src="https://user-images.githubusercontent.com/25262722/228627568-cc924af7-a69b-4f1b-9beb-db054551f751.png">
 
 1) Launch "Bible Chat" from plugins menu
 2) Click "Settings" to enter your own OpenAI API key
@@ -164,6 +164,48 @@ Application menu:
 * Toggle System Tray - toggle system tray; restart the application is required
 
 * Exit - Exit the application
+
+# Chat Settings
+
+<img width="589" alt="settings" src="https://user-images.githubusercontent.com/25262722/228627568-cc924af7-a69b-4f1b-9beb-db054551f751.png">
+
+* OpenAI API Key - enter your OpenAI key
+
+* Organization ID - enter your organization ID; required for ChatGPT-4
+
+* API Model - select 'gpt-3.5-turbo', 'gpt-4' or 'gpt4-32k'
+
+* Max Token - specify maximum token
+
+* Predefined Context - '\[none\]' means do not apply any additional context; '\[custom\]' means apply applying context specified in 'Chat Context' described below; users can add more predefined context via pugins, read more below.
+
+* Chat Context - enter customized context
+
+* Apply Context in - 'First Input Only' or 'All Inputs'
+
+* Latest Online Search Results - check to include; uncheck to exclude
+
+* Maximum Onine Search Results - specify the maximum number of online search results to be included
+
+# Include Latest Internet Search Results
+
+OpenAI ChatGPT is currently limited to data up until September 2021.  Therefore, ChatGPT itself does not have access to real-time information.
+
+ChatGPT-GUI offers users an option to include the latest internet search results, powered by DuckDuckGo search engine, in ChaptGPT responses.
+
+DuckDuckGo is a search engine that emphasizes user privacy and security, and does not store or track user data like most other search engines do. It was launched in 2008 and has gained popularity among users who are concerned about their online privacy.
+
+You can find the option in "Chat Settings":
+
+<img width="606" alt="internetOption" src="https://user-images.githubusercontent.com/25262722/227799933-d0b00fa4-ad9e-4432-bdd5-55a38c0315f5.png">
+
+When latest internet search results are not included:
+
+<img width="1192" alt="ChatGPTwithoutInternet" src="https://user-images.githubusercontent.com/25262722/227804911-ea755b7c-3004-4e06-be26-9fdab7d4101c.png">
+
+When latest internet search results are included:
+
+<img width="1192" alt="ChatGPTwithInternet" src="https://user-images.githubusercontent.com/25262722/227799952-65cf6e6f-f1ae-49c4-89f6-b60a0cf7eb25.png">
 
 # FAQ - Frequently Asked Questions
 
