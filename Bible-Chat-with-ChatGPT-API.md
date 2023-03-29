@@ -81,7 +81,7 @@ Example of "Bible Chat" study features:
         - Translate Content, Translate Hebrew Verse, Translate Greek Verse,
         - Introduce a Book, Summarize a Chapter, Interpret OT Verse, Interpret NT Verse
 
-Users can further customise predefined contexts or study features via use of plugins.
+Users can further customise predefined contexts or study features via use of plugins. [read more here](https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API#faq---frequently-asked-questions)
 
 <img width="1440" alt="main_window_integration" src="https://user-images.githubusercontent.com/25262722/228618374-e6355be2-e208-41dd-b0eb-d6a0e9ed501e.png">
 
