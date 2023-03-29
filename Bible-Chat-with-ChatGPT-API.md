@@ -76,9 +76,9 @@ With "Bible Chat", users can:
 
 Example of "Bible Chat" study features:
 
-        - Word Meaning, Meaning in the Bible, Write a Summary, Write a Sermon, Write a Prayer, <br>
-        - Key Words, Key Themes, Bible Topic, Bible Theology, Bible Place, Bible Person, Bible Promises, <br>
-        - Translate Content, Translate Hebrew Verse, Translate Greek Verse, <br>
+        - Word Meaning, Meaning in the Bible, Write a Summary, Write a Sermon, Write a Prayer,
+        - Key Words, Key Themes, Bible Topic, Bible Theology, Bible Place, Bible Person, Bible Promises,
+        - Translate Content, Translate Hebrew Verse, Translate Greek Verse,
         - Introduce a Book, Summarize a Chapter, Interpret OT Verse, Interpret NT Verse
 
 Users can further customise predefined contexts or study features via use of plugins.
