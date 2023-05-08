@@ -48,7 +48,11 @@ GPTSEARCH:::[BIBLE_VERSION(S)]:::[QUERY]
 
 > GPTSEARCH:::NET:::verses contain spirit but not holy
 
-> GPTSEARCH:::NET:::faith in chapter 3
+> GPTSEARCH:::NET:::verses contain faith in chapter 3
+
+Remarks: Use book number to specify a book in a GPTSEARCH::: query:
+
+> GPTSEARCH:::NET:::verses contain faith in book 58 chapter 3
 
 # Semantic Search
 
