@@ -99,3 +99,9 @@ List of books to search
 `ALL` for all the books
 
 `OT, Mark, Jude-Rev`
+
+# Search Bibles with ChatGPT
+
+[Natural Language Search](https://github.com/eliranwong/UniqueBible/wiki/Search-Bible-with-Natural-Language-via-ChatGPT)
+
+[Semantic Search](https://github.com/eliranwong/UniqueBible/wiki/Semantic-Search)
