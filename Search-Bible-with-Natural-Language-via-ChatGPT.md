@@ -4,11 +4,13 @@ Two command keywords in Unique Bible App are created for users to search bible m
 
 They are:
 
-1. GPTSEARCH - generate a standard sql query, upon user input, and proceed a search
+1. GPTSEARCH::: - generate a standard sql query, upon user input, and proceed a search
 
-2. SEMANTIC - semantic search of bible texts
+2. SEMANTIC::: - semantic search of bible texts
 
 This wiki page describes the first case.
+
+Searching with GPTSEARCH::: is faster but searching with SEMANTIC::: is more flexible.
 
 For semantic search, read https://github.com/eliranwong/UniqueBible/wiki/Semantic-Search
 
