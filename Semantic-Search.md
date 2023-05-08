@@ -36,6 +36,8 @@ Enter your OpenAI API key in UBA:
 
 In desktop version, launch "OpenAI API Key" dialog from menu "UniqueBible > Other Preferences".
 
+<img width="201" alt="openai_api_key" src="https://user-images.githubusercontent.com/25262722/236951450-11aeeee8-c2a0-49fb-bbcc-9a299be3dfb2.png">
+
 Alternately, you can set it up via "Bible Chat" plugin in desktop version:
 
 https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API#quickstart
