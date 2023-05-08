@@ -292,3 +292,9 @@ For example:
 Can I run ChatGPT-GUI without running UniqueBible app?
 
 > Yes.  For standalone application, read: https://github.com/eliranwong/ChatGPT-GUI
+
+# Search Bibles with ChatGPT
+
+[Natural Language Search](https://github.com/eliranwong/UniqueBible/wiki/Search-Bible-with-Natural-Language-via-ChatGPT)
+
+[Semantic Search](https://github.com/eliranwong/UniqueBible/wiki/Semantic-Search)
