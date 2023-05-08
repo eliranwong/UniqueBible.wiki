@@ -64,6 +64,12 @@ You can verify a book numbers from UBA book menu as illustrated below:
 
 <img width="490" alt="book_menu" src="https://user-images.githubusercontent.com/25262722/236950457-1a40d195-2e2a-4659-bbb4-d600d43b3c43.png">
 
+# Graphical User Interface
+
+With Master Control Search tab, enter your query directly without entry of command keyword.
+
+<img width="1285" alt="master_search" src="https://user-images.githubusercontent.com/25262722/236953906-e402106f-df5a-4393-bce4-88de56e70287.png">
+
 # Semantic Search
 
 https://github.com/eliranwong/UniqueBible/wiki/Semantic-Search
