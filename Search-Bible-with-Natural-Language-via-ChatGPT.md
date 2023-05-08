@@ -20,7 +20,11 @@ Users need to register an OpenAI account and generate a API key first at: https:
 
 Read pricing at: https://openai.com/pricing
 
-After you get an OpenAI API key, set it up via "Bible Chat" plugin in desktop version:
+Enter your OpenAI API key in UBA:
+
+In desktop version, launch "OpenAI API Key" dialog from menu "UniqueBible > Other Preferences".
+
+Alternately, you can set it up via "Bible Chat" plugin in desktop version:
 
 https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API#quickstart
 
@@ -45,3 +49,11 @@ GPTSEARCH:::[BIBLE_VERSION(S)]:::[QUERY]
 > GPTSEARCH:::NET:::verses contain spirit but not holy
 
 > GPTSEARCH:::NET:::faith in chapter 3
+
+# Semantic Search
+
+https://github.com/eliranwong/UniqueBible/wiki/Semantic-Search
+
+# More about Using ChatGPT in UBA
+
+https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API
