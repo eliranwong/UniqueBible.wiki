@@ -36,13 +36,9 @@ After you get an OpenAI API key, set it up via "Bible Chat" plugin in desktop ve
 
 https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API#quickstart
 
-For terminal mode users, enter:
+For terminal mode users, run:
 
 > .chat
-
-> ...
-
-and select "change API key"
 
 In running modes other than desktop or terminal mode, configure "openaiApiKey" entry in file "config.py"
 
