@@ -32,9 +32,19 @@ Users need to register an OpenAI account and generate a API key first at: https:
 
 Read pricing at: https://openai.com/pricing
 
-After you get an OpenAI API key, set it up via "Bible Chat" plugin:
+After you get an OpenAI API key, set it up via "Bible Chat" plugin in desktop version:
 
 https://github.com/eliranwong/UniqueBible/wiki/Bible-Chat-with-ChatGPT-API#quickstart
+
+For terminal users, enter:
+
+> .chat
+
+> ...
+
+and select "change API key"
+
+In running modes other than desktop or terminal mode, configure "openaiApiKey" entry in file "config.py"
 
 # How to Use
 
