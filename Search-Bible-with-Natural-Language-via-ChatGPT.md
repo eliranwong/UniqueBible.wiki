@@ -60,7 +60,7 @@ Use a book number to specify a book in a GPTSEARCH::: query, for examples:
 
 > GPTSEARCH:::NET:::verses contain faith in chapter 3 of book 58 or chapter 4 of book 45
 
-You may check book numbers from book menu as illustrated below:
+You can verify a book numbers from UBA book menu as illustrated below:
 
 <img width="490" alt="book_menu" src="https://user-images.githubusercontent.com/25262722/236950457-1a40d195-2e2a-4659-bbb4-d600d43b3c43.png">
 
