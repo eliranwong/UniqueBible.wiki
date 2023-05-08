@@ -111,6 +111,12 @@ Output:
 
 > Mark 1 and John 1 both describe the beginning of Jesus' ministry. Mark 1 focuses on Jesus' baptism and the events that follow, while John 1 focuses on the identity of Jesus as the Word of God and the Lamb of God. Both passages emphasize Jesus' authority and the importance of repentance and belief in the gospel. Mark 1 also mentions John the Baptist's ministry of baptizing people for the forgiveness of sins, while John 1 emphasizes the importance of recognizing Jesus as the one sent from God.
 
+# Graphical User Interface
+
+With Master Control Search tab, enter your query directly without entry of command keyword.
+
+<img width="1285" alt="master_search" src="https://user-images.githubusercontent.com/25262722/236953906-e402106f-df5a-4393-bce4-88de56e70287.png">
+
 # More about Bible Search with Natural Language
 
 https://github.com/eliranwong/UniqueBible/wiki/Search-Bible-with-Natural-Language-via-ChatGPT
