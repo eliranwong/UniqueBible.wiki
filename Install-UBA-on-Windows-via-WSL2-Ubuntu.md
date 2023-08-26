@@ -50,7 +50,7 @@ Run in WSL terminal:
 
 (Remarks: Password entry is required once when you first use "sudo" in a single session.)
 
-> sudo apt -y install software-properties-common dirmngr apt-transport-https lsb-release ca-certificates apt-utils build-essential cmake tree wget curl git zip unzip xz-utils nano micro w3m lynx lib32stdc++6 sqlite3 libsqlite3-dev libasound2 libnss3 libncurses5 libncurses5-dev libgl1-mesa-dev mesa-utils libglu1-mesa lsb-release binutils ffmpeg gawk opencc plocate gnome-keyring libssl-dev libffi-dev libstdc++5 libpci3 libpci-dev python3 python-setuptools python3-pip python3-dev python3-venv zlib1g-dev libgdbm-dev libnss3-dev libreadline-dev libbz2-dev gcc xorg-dev exo-utils dex gthumb nautilus xdg-utils
+> sudo apt -y install software-properties-common dirmngr apt-transport-https lsb-release ca-certificates apt-utils build-essential cmake tree wget curl git zip unzip xz-utils nano micro w3m lynx lib32stdc++6 sqlite3 libsqlite3-dev libasound2 libnss3 libncurses5 libncurses5-dev libgl1-mesa-dev mesa-utils libglu1-mesa lsb-release binutils ffmpeg gawk opencc plocate gnome-keyring libssl-dev libffi-dev libstdc++5 libpci3 libpci-dev python3 python3-setuptools python3-pip python3-dev python3-venv zlib1g-dev libgdbm-dev libnss3-dev libreadline-dev libbz2-dev gcc xorg-dev exo-utils dex gthumb nautilus xdg-utils
 
 # Download UBA
 
@@ -71,6 +71,36 @@ Run in WSL terminal:
 (Remarks: It takes time for initial setup the first time when you will run UBA.)
 
 <img width="960" alt="firstrun" src="https://user-images.githubusercontent.com/25262722/221002289-2908e877-0740-413c-b59e-b4463d4135c9.png">
+
+# Note - Extra steps if you use "PyQt5" on Ubuntu [optional]
+
+UBA supports Qt library PySide6, PySide2 and PyQt5.  If you prefer using PyQt5 on Ubuntu, follow the steps below:
+
+1. Quit UBA first
+
+2. Install PyQt5 packages on Ubuntu, run:
+
+> sudo apt install python3-pyqt5 python3-pyqt5.sip python3-pyqt5.qtmultimedia python3-pyqt5.qtwebengine python3-pyqt5.qtwebchannel
+
+3. Edit file "config.py", located in UBA home directory:
+
+> qtLibrary = 'pyqt5'
+
+4. Remove existing venv* directories, by running
+
+> cd UniqueBible
+
+> rm -rf venv*
+
+5. Create an empty file "use_system_site_packages" in UniqueBible home directory, by running:
+
+> cd UniqueBible
+
+> touch use_system_site_packages
+
+6. Run UBA again:
+
+> python3 uba.py
 
 # Note - How to Run Ubuntu Terminal
 
