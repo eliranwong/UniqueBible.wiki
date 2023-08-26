@@ -38,6 +38,10 @@ Don't want to use git?  You can download a zip package of UBA and unzip it inste
 
 https://github.com/eliranwong/UniqueBible/archive/master.zip
 
+# Extra notes for Ubuntu users:
+
+https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows-via-WSL2-Ubuntu#install-basic-library-and-tools
+
 # Prepare for Installation [Arch Linux]
 
 Install tools and dependencies:
