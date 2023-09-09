@@ -302,3 +302,7 @@ Can I run ChatGPT-GUI without running UniqueBible app?
 # Plugins with Function Call
 
 Read https://github.com/eliranwong/ChatGPT-GUI/wiki/Plugins-%E2%80%90-ChatGPT-Function-Calling
+
+# Latest Updates
+
+You may find latest updates at https://github.com/eliranwong/ChatGPT-GUI/wiki
