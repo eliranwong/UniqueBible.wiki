@@ -54,6 +54,8 @@ GPTSEARCH:::[BIBLE_VERSION(S)]:::[QUERY]
 
 > GPTSEARCH:::verses that contain both 'God' and 'faith' in the book of Isaiah
 
+> GPTSEARCH:::verses that contain 'God' and 'Lord' and regular expression 'Jesus.*?love'
+
 # Graphical User Interface
 
 With Master Control Search tab, enter your query directly without entry of command keyword.
