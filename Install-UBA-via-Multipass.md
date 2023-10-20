@@ -28,7 +28,7 @@ Check VM ip
 
 > multipass shell
 
-> sudo apt update && sudo apt disc-upgrade -y
+> sudo apt update && sudo apt dist-upgrade -y
 
 > sudo apt install ubuntu-desktop xrdp -y
 
