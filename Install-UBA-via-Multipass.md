@@ -106,4 +106,6 @@ When you run 'systemctl --user status pulseaudio' and see error about bluez, you
 
 https://ubuntu.com/server/docs/virtualization-multipass
 
+https://multipass.run/docs
+
 https://medium.com/@paulrobu/how-to-run-ubuntu-22-04-vms-on-apple-m1-arm-based-systems-for-free-c8283fb38309
