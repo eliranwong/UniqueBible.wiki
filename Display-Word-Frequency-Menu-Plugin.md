@@ -51,4 +51,4 @@ Then you'll have a way to highlight the infrequently used words and a way to hig
 
 ## Troubleshooting
 
-If getting error `SQLError: no such table: data`, the marvelData/statistics/words.stats file might be corrupted or failed to download fully.  Delete that file and redownload the file.
+If getting error `SQLError: no such table: data`, the marvelData/statistics/words.stats file might be corrupted or failed to download fully.  Delete that file and redownload the file by selecting in the menu "Resources", "Add", "GitHub Statistics".
