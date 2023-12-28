@@ -12,5 +12,20 @@ This will only display frequency information in Bibles that contains Strongs num
 
 In the menu, go to "Resources", "Add", "GitHub Menu Plugins".  Select "Display Word Frequency" and install it.  Restart UBA.  Then it'll show up in the menu under "Plugins".  If you have not installed KJVx, it will prompt to have it downloaded.
 
-### 
+## How to configure the highlight colors
+
+In the marvelData/statistics folder, copy the frequency_color_mapping.txt to frequency_color_mapping_custom.txt.  It will then use the frequency_color_mapping_custom.txt file instead of frequency_color_mapping.txt.
+
+Modify the frequency_color_mapping_custom.txt with how you want the colors to be mapped.
+
+By default, the color mapping is:
+```
+1, 1, red, red
+2, 5, blue, orange
+6, 10, green, green
+11, 10000, black, white
+```
+If a word is only used once, it will be colored red.  If it's used 2 to 5 times, it will be blue in the light theme and orange in the dark/night themes.  
+
+
 
