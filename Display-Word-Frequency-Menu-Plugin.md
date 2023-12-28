@@ -27,5 +27,20 @@ By default, the color mapping is:
 ```
 If a word is only used once, it will be colored red.  If it's used 2 to 5 times, it will be blue in the light theme and orange in the dark/night themes.  
 
+## Advanced configuration
 
+You can have multiple color mapping files and reference those directly in your plugin.  For example, you can create a color mapping file named frequency_color_common.txt with mapping:
+```
+100, 499, green, green
+500, 999, blue, yellow
+1000, 4999, orange, orange
+5000, 10000, red, red
+```
 
+Then copy the "Display Word Frequency.py" file to "Display Word Frequency Common.py".  Then modify the new file and add ":::common" to the DISPLAYWORDFREQUENCY command.
+
+```
+config.mainWindow.runTextCommand("DISPLAYWORDFREQUENCY:::{0}:::{1} {2}:::common".format(text, book, config.mainC))
+```
+
+Then you'll have a way to highlight the infrequently used words and a way to highlight the most frequently used words.
