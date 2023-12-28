@@ -10,7 +10,7 @@ This will only display frequency information in Bibles that contains Strongs num
 
 ## How to run it
 
-Under "Plugins", run "Display Word Frequency".  If you do not have KJVx installed, it will prompt to have it downloaded.
+Under "Plugins", run "Display Word Frequency".  The first time you run it, it will ask to download the Statistics Words data file.  If you do not have KJVx installed, it will prompt to also have it downloaded.
 
 ## How to configure the highlight colors
 
