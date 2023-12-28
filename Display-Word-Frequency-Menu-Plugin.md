@@ -8,9 +8,9 @@ This is useful to point out special words that are used infrequently or frequent
 
 This will only display frequency information in Bibles that contains Strongs numbers in it, like KJVx.  The plugin will display using the current active Bible and passage.  If the current active Bible does not contain Strongs (any Bible that does not end with x or * or +), it will default to KJVx.
 
-## How to install it
+## How to run it
 
-In the menu, go to "Resources", "Add", "GitHub Menu Plugins".  Select "Display Word Frequency" and install it.  Restart UBA.  Then it'll show up in the menu under "Plugins".  If you have not installed KJVx, it will prompt to have it downloaded.
+Under "Plugins", run "Display Word Frequency".  If you do not have KJVx installed, it will prompt to have it downloaded.
 
 ## How to configure the highlight colors
 
@@ -31,7 +31,7 @@ If there is no match with what is in the mapping file (like a word is used more 
 
 ## Advanced configuration
 
-You can have multiple color mapping files and reference those directly in your plugin.  For example, you can create a color mapping file named frequency_color_common.txt with mapping:
+You can have multiple color mapping files and reference those in the plugins.  For example, you can create a color mapping file named frequency_color_common.txt with mapping:
 ```
 100, 499, green, green
 500, 999, blue, yellow
