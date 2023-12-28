@@ -49,3 +49,6 @@ Then you'll have a way to highlight the infrequently used words and a way to hig
 
 ![Screenshot from 2023-12-28 14-41-31](https://github.com/eliranwong/UniqueBible/assets/806056/5a0ea50f-aba2-4e91-b827-a4da0836210b)
 
+## Troubleshooting
+
+If getting error `SQLError: no such table: data`, the marvelData/statistics/words.stats file might be corrupted or failed to download fully.  Delete that file and redownload the file.
