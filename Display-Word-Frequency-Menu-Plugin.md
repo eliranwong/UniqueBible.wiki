@@ -4,9 +4,9 @@ This menu plugin will annotate words with how many times that Strongs word is us
 
 ![Screenshot from 2023-12-28 13-52-33](https://github.com/eliranwong/UniqueBible/assets/806056/f0ae52f6-b4ca-4fc0-b723-8031e2a87ee4)
 
-This is useful to point out special words that are only used infrequently or frequently in the Bible.  For example, Luke often uses words that are only once in the entire Bible.  
+This is useful to point out special words that are used infrequently or frequently in the Bible.  For example, Luke often uses words that are only once in the entire Bible.  
 
-This will only display frequency information in Bibles that contains Strongs numbers in it, like KJVx.  The plugin will display using the current active Bible and passage.  If the current active Bible does not contain Strongs, it will default to KJVx.
+This will only display frequency information in Bibles that contains Strongs numbers in it, like KJVx.  The plugin will display using the current active Bible and passage.  If the current active Bible does not contain Strongs (any Bible that does not end with x or * or +), it will default to KJVx.
 
 ## How to install it
 
@@ -26,6 +26,8 @@ By default, the color mapping is:
 11, 10000, black, white
 ```
 If a word is only used once, it will be colored red.  If it's used 2 to 5 times, it will be blue in the light theme and orange in the dark/night themes.  
+
+If there is no match with what is in the mapping file (like a word is used more than 10000 times), then it will not show the word frequency for that word.  Or if you delete the third and fourth lines, it will not show word frequency information if it occurs 6 times or more.
 
 ## Advanced configuration
 
