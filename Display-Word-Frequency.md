@@ -1,1 +1,0 @@
-This menu plugin will annotate words with how many times that Strongs word is used in the Bible.  
