@@ -1,3 +1,40 @@
+# Latest Updates
+
+* UniqueBible App is now distributed via PIP package.
+
+* User content is now stored in `~/UniqueBible`, to keep user content intact even the app is upgraded.  Therefore, it is not recommneded to install the application in `~/UniqueBible`.
+
+To install, for example:
+
+```
+cd
+mkdir -p apps
+cd apps
+python3 -m venv uniquebible
+source uniquebible/bin/activate
+pip install --upgrade uniquebible
+```
+
+For developers:
+
+```
+git clone https://github.com/eliranwong/UniqueBible
+cd UniqueBible
+pip install -e .
+```
+
+To run:
+
+```
+uniquebible
+```
+
+To integrate with ToolMate AI, install in the same environment:
+
+```
+pip install --upgrade toolmate[bible]
+```
+
 # For Non-technical Users
 
 For non-technical users who do not want to handle command-line tools, we provide step-by-step guide for installing Unique Bible App on Windows and macOS without any command entry.
