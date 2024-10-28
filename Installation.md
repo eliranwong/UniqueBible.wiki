@@ -41,6 +41,10 @@ To integrate with ToolMate AI, install in the same environment:
 pip install --upgrade toolmate[bible]
 ```
 
+# Old Instructions
+
+Below are old install instructions that may not work.
+
 # For Non-technical Users
 
 For non-technical users who do not want to handle command-line tools, we provide step-by-step guide for installing Unique Bible App on Windows and macOS without any command entry.
