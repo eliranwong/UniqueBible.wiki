@@ -43,7 +43,7 @@ pip install --upgrade toolmate[bible]
 
 # Old Instructions
 
-Below are old install instructions that may not work.
+Below are old install instructions, which were written before we distribute UniqueBible App via pip packages, They may not work for the latest codes.
 
 # For Non-technical Users
 
