@@ -2,17 +2,23 @@
 
 * UniqueBible App is now distributed via PIP package.
 
-* User content is now stored in `~/UniqueBible`, to keep user content intact even the app is upgraded.  Therefore, it is not recommneded to install the application in `~/UniqueBible`.
+* User content is now stored in `~/UniqueBible`, to keep user content intact even the app is upgraded.
 
 To install, for example:
 
 ```
 cd
-mkdir -p apps
-cd apps
-python3 -m venv uniquebible
-source uniquebible/bin/activate
+mkdir -p UniqueBible
+cd Uniquebible
+python3 -m venv venv
+source venv/bin/activate
 pip install --upgrade uniquebible
+```
+
+To create a shortcut on macOS / Linux:
+
+```
+echo "alias uniquebible='"$(which uniquebible)"'" >> ~/.bashrc
 ```
 
 For developers:
