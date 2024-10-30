@@ -41,6 +41,10 @@ To integrate with ToolMate AI, install in the same environment:
 pip install --upgrade toolmate[bible]
 ```
 
+## Migration from Old Versions
+
+If you have your previous non-pip versions of UniqueBible App placed at "~/UniqueBible", remove the directory "~/UniqueBible/plugins" once.  When the latest pip version of UniqueBible App launches, it automatically creates plugins folder for placing user plugins.
+
 # Old Instructions
 
 Below are old install instructions, which were written before we distribute UniqueBible App via pip packages, They may not work for the latest codes.
