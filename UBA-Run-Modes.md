@@ -24,6 +24,18 @@ UniqueBibleApp is able to run in various modes:
 
    `uniquebible http-server`
 
+   In addition, Web Mode offers web API endpoints without running a separate API server, e.g. to retrieve commentaries on John 2:4-7
+
+   Raw html output - https://bible.gospelchurch.uk/html?cmd=Commentary:::John%202:4-7
+
+   JSON output - https://bible.gospelchurch.uk/json?cmd=Commentary:::John%202:4-7
+
+   Plain text output - https://bible.gospelchurch.uk/plain?cmd=Commentary:::John%202:4-7
+
+   Remarks: API outputs use `utf-8` encoding.
+
+   Read more at: https://github.com/eliranwong/UniqueBibleAPI
+
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Run-SSH-Server">SSH mode</a> - UBA acts as a ssh server and can be accessed by ssh clients.
 
    `uniquebible ssh-server`
