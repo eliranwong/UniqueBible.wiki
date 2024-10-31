@@ -49,7 +49,9 @@ pip install --upgrade toolmate[bible]
 
 3. Built-in plugins and custom plugins are now placed in different directories. Built-in plugins are placed inside the package folder, which are changed with upgrading. Custom plugins should be placed inside subfolders in `~/UniqueBible/plugins`.  Do not place custom plugins in package folders, as they will be deleted during upgrades.
 
-# Old Instructions
+4. Place all database files inside UBA user directory `~/UniqueBible`, particularly `~/UniqueBible/marvelData`. Do not place additional bible modules or database files in the package folder.
+
+# Old Instructions Below - no longer supported
 
 Below are old install instructions, which were written before we distribute UniqueBible App via pip packages, They may not work for the latest codes.
 
