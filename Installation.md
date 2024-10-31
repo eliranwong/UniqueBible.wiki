@@ -47,6 +47,8 @@ pip install --upgrade toolmate[bible]
 
 2. If you have custom plugins written for UBA versions older than pip packages, you have to correct the import statements related to `uniquebible` package. For example, to import `config` module, we wrote `import config`. To work with the latest UBA package, you need to write `from uniquebible import config`.
 
+3. Built-in plugins and custom plugins are now placed in different directories. Built-in plugins are placed inside the package folder, which are changed with upgrading. Custom plugins should be placed inside subfolders in `~/UniqueBible/plugins`.  Do not place custom plugins in package folders, as they will be deleted during upgrades.
+
 # Old Instructions
 
 Below are old install instructions, which were written before we distribute UniqueBible App via pip packages, They may not work for the latest codes.
