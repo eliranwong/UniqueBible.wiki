@@ -30,6 +30,10 @@ Run `ubapi` without specifying a command, to launch a multiple-turn prompt sessi
 
 > ubapi
 
+Enter an UniqueBible App command to retrieve content in each turn.
+
+After you finish, use key combo `Ctrl+Q` or entering `.quit` to exit.
+
 # Configurations
 
 Three configurations in `config.py` relates to the use of the `api-client` mode:
