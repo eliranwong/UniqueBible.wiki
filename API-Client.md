@@ -30,9 +30,13 @@ Run `ubapi` without specifying a command, to launch a multiple-turn prompt sessi
 
 > ubapi
 
+![api_client](https://github.com/user-attachments/assets/9b62fef0-1cf3-4931-aeac-b8309d5235d1)
+
 Enter an UniqueBible App command to retrieve content in each turn.
 
 After you finish, use key combo `Ctrl+Q` or entering `.quit` to exit.
+
+Remarks: Command suggestions are enabled only in multiple-turn prompt session.
 
 # Configurations
 
