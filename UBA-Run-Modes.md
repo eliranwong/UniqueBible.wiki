@@ -14,15 +14,15 @@ UniqueBibleApp is able to run in various modes:
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Terminal-Mode">Terminal mode</a> - A command line mode, running locally, where all input and output is text based, without installing Qt library.  Most features available in GUI mode are available in Terminal mode.  Moreover, Terminal mode offers some additional utilities.
 
-   `uniquebible terminal`
+   `uniquebible terminal` or `ubterm`
 
 * [Stream mode](https://github.com/eliranwong/UniqueBible/wiki/Stream-Mode) - A command line mode, running locally, where all input and output is text based, without installing Qt library.  Most features available in GUI mode are available in Stream mode.  It differs from `Terminal` mode in a way that it accepts `stdin`.  It offers the simplest way to run a single-turn UBA command whereas `Terminal` mode opens sessions to run multiple-turn UBA commands.
 
-   `uniquebible stream`
+   `uniquebible stream` or `ub`
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D">HTTP/Web mode</a> - UBA acts as a web server and can be accessed by browsers.  Runs on Windows / macOS / Linux / Chrome OS / Android / iOS platforms.
 
-   `uniquebible http-server`
+   `uniquebible http-server` or `ubhttp`
 
    In addition, Web Mode offers web API endpoints without running a separate API server, e.g. to retrieve commentaries on John 2:4-7
 
@@ -36,13 +36,17 @@ UniqueBibleApp is able to run in various modes:
 
    Read more at: https://github.com/eliranwong/UniqueBibleAPI
 
+* <a href="https://github.com/eliranwong/UniqueBible/wiki/API-Client">API Client Mode</a> - UBA acts as a API client that connects to a UniqueBible App http-server.  To clarify, this api-client works with the `http-server` API endpoints, instead of `api-server`.
+
+   `uniquebible api-client` or `ubapi`
+
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Run-SSH-Server">SSH mode</a> - UBA acts as a ssh server and can be accessed by ssh clients.
 
-   `uniquebible ssh-server`
+   `uniquebible ssh-server` or `ubssh`
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI">Telnet mode</a> - UBA acts as a telnet server and can be accessed by telnet clients.
 
-   `uniquebible telnet-server`
+   `uniquebible telnet-server` or `ubtelnet`
 
 * <a href="https://github.com/eliranwong/UniqueBible/wiki/Running-in-API-server-mode">API mode</a> - UBA acts as a API server. This allows access to UBA from [Postman](https://www.postman.com/).
 
