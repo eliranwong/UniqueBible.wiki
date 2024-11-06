@@ -91,6 +91,7 @@ You simply need to download and run.  Everything else will be set up for you aut
 <b>To run:</b>
 
 > cd UniqueBible
+
 > python -m uniquebible.main
 
 # Alternative
