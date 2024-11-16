@@ -2,11 +2,18 @@ Steps to run UBA http-server behind Apache web server:
 
 1. Clone the code
 
-`git clone https://github.com/eliranwong/UniqueBible.git`
+```
+cd
+mkdir apps
+cd apps
+python3 -m venv uniquebible
+source apps/uniquebible/bin/activate
+pip install --upgrade uniquebible
+```
 
 2. Run UBA in http-server mode
 
-`nohup python uba.py http-server 8888 &`
+`nohup python $HOME/apps/uniquebible/bin/ubhttp 8888 &`
 
 3. Setup Apache config
 
