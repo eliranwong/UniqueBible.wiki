@@ -40,7 +40,7 @@ To run a single-turn command, use cli `ub`:
 ```
 # e.g. read John 3:16
 ub John 3:16
-# streaming supported, e.g.
+# pipes supported, e.g.
 echo "3:16" | ub John | less
 ```
 
