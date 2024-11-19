@@ -58,13 +58,15 @@ ubhttp
 
 Read more about running modes at https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes
 
-To integrate with ToolMate AI, install in the same environment:
+# Integration with ToolMate AI
+
+To integrate with [ToolMate AI](https://github.com/eliranwong/toolmate), install in the same environment:
 
 ```
 pip install --upgrade toolmate[bible]
 ```
 
-## Migration from Old Versions
+# Migration from Old Versions
 
 1. If you have your previous non-pip versions of UniqueBible App placed at `~/UniqueBible`, remove the directory `~/UniqueBible/plugins` once.  When the latest pip version of UniqueBible App launches, it automatically creates plugins folder for placing user plugins.
 
