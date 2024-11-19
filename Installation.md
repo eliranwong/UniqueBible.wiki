@@ -35,10 +35,13 @@ To run GUI mode:
 uniquebible
 ```
 
-To run a single-turn command, e.g.:
+To run a single-turn command, use cli command `ub`:
 
 ```
+# e.g. read John 3:16
 ub John 3:16
+# streaming supported, e.g.
+echo "3:16" | ub John
 ```
 
 To run multi-turn interactive terminal mode:
