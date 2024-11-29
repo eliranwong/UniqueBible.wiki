@@ -52,21 +52,23 @@ Run in WSL terminal:
 
 > sudo apt -y install software-properties-common dirmngr apt-transport-https lsb-release ca-certificates apt-utils build-essential cmake tree wget curl git zip unzip xz-utils nano micro w3m lynx lib32stdc++6 sqlite3 libsqlite3-dev libasound2 libnss3 libncurses5 libncurses5-dev libgl1-mesa-dev mesa-utils libglu1-mesa lsb-release binutils ffmpeg gawk opencc plocate gnome-keyring libssl-dev libffi-dev libstdc++5 libpci3 libpci-dev python3 python3-setuptools python3-pip python3-dev python3-venv zlib1g-dev libgdbm-dev libnss3-dev libreadline-dev libbz2-dev gcc xorg-dev exo-utils dex gthumb nautilus xdg-utils
 
-# Download UBA
+# Install UBA
 
 Run in WSL terminal:
 
-> git clone https://github.com/eliranwong/UniqueBible
-
-<img width="753" alt="gitclone" src="https://user-images.githubusercontent.com/25262722/220993858-6edd393b-df42-4bad-a106-0b931be587c1.png">
+```
+cd
+mkdir -p UniqueBible
+cd Uniquebible
+python3 -m venv venv
+source venv/bin/activate
+pip install --upgrade uniquebible
+echo "alias uniquebible='"$(which uniquebible)"'" >> ~/.bashrc
+```
 
 # Run UBA
 
-> cd UniqueBible
-
-> python3 uba.py
-
-<img width="408" alt="runuba" src="https://user-images.githubusercontent.com/25262722/221002269-6c91f52b-c565-4812-9ebd-bd5e9f613ec5.png">
+> uniquebible
 
 (Remarks: It takes time for initial setup the first time when you will run UBA.)
 
