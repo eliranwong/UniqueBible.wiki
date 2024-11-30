@@ -70,6 +70,10 @@ Read more about running modes at https://github.com/eliranwong/UniqueBible/wiki/
 
 [Multipass on macOS](https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-via-Multipass)
 
+[Linux](https://github.com/eliranwong/UniqueBible/wiki/Install-on-Linux)
+
+[Incus on Linux](https://github.com/eliranwong/incus_container_gui_setup)
+
 [Install on Android](https://github.com/eliranwong/UniqueBible/wiki/Install-on-Android)
 
 # Integration with ToolMate AI
