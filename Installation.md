@@ -66,6 +66,12 @@ ubhttp
 
 Read more about running modes at https://github.com/eliranwong/UniqueBible/wiki/UBA-Run-Modes
 
+# More examples
+
+[Windows](https://github.com/eliranwong/UniqueBible/wiki/Install-on-Windows)
+
+[WSL on Windows](https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-on-Windows-via-WSL2-Ubuntu)
+
 # Integration with ToolMate AI
 
 To integrate with [ToolMate AI](https://github.com/eliranwong/toolmate), install in the same environment:
