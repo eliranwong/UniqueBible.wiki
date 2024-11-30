@@ -74,6 +74,8 @@ Read more about running modes at https://github.com/eliranwong/UniqueBible/wiki/
 
 [Incus on Linux](https://github.com/eliranwong/incus_container_gui_setup)
 
+[Chrome OS](https://github.com/eliranwong/UniqueBible/wiki/Install-on-Chrome-OS)
+
 [Install on Android](https://github.com/eliranwong/UniqueBible/wiki/Install-on-Android)
 
 # Integration with ToolMate AI
