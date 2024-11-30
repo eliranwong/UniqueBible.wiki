@@ -35,7 +35,7 @@ or
 ubgui
 ```
 
-Windows users, please use `ubgui`
+Windows and macOS users, please use `ubgui`
 
 To run a single-turn command, use cli `ub`:
 
