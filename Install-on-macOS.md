@@ -39,4 +39,6 @@ source ~/.zprofile
 
 To start UniqueBible App, run on terminal:
 
-> uniquebible
+```
+uniquebible
+```
