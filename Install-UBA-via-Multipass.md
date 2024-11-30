@@ -54,23 +54,20 @@ Launch Terminal app and install basic tools and libraries:
 
 Download UBA
 
-> git clone https://github.com/eliranwong/UniqueBible
+```
+cd ~
+python3 -m venv ub
+source ub/bin/activate
+pip install --upgrade uniquebible
+echo "alias uniquebible='. $(pwd)/ub/bin/activate && $(which ubgui)'" >> ~/.bashrc
+source ~/.bashrc
+```
 
-> cd UniqueBible
+To start
 
-> touch use_system_site_packages
-
-EITHER install PySide2
-
-> sudo apt install -y python3-pyside2* shiboken2* libpyside2* libshiboken2*
-
-OR install PyQt5
-
-> sudo apt install pyqt5* python3-pyqt5*
-
-Run UBA:
-
-> python3 uba.py
+```
+uniquebible
+```
 
 # Enable Sound Output
 
