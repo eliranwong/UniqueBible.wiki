@@ -74,6 +74,8 @@ Read more about running modes at https://github.com/eliranwong/UniqueBible/wiki/
 
 [macOS](https://github.com/eliranwong/UniqueBible/wiki/Install-on-macOS)
 
+[Multipass on macOS](https://github.com/eliranwong/UniqueBible/wiki/Install-UBA-via-Multipass)
+
 # Integration with ToolMate AI
 
 To integrate with [ToolMate AI](https://github.com/eliranwong/toolmate), install in the same environment:
