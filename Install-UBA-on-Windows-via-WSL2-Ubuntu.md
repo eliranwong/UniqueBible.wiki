@@ -57,18 +57,17 @@ Run in WSL terminal:
 Run in WSL terminal:
 
 ```
-cd
-mkdir -p UniqueBible
-cd Uniquebible
-python3 -m venv venv
-source venv/bin/activate
+cd ~
+python3 -m venv ub
+source ub/bin/activate
 pip install --upgrade uniquebible
 echo "alias uniquebible='"$(which uniquebible)"'" >> ~/.bashrc
+source ~/.bashrc
 ```
 
 # Run UBA
 
-> ubgui
+> uniquebible
 
 (Remarks: It takes time for initial setup the first time when you will run UBA.)
 
