@@ -61,28 +61,6 @@ The shortcut file is automatically copied to ~/.local/share/applications
 
 You should be able to find it with application Launcher on Chrome OS.
 
-# Create a command alias [optional]:
-
-You can run UBA with terminal without typing a fullpath, by creating an alias.
-
-Below is an example:
-
-This example only works if:
-
-1) You use bash
-
-2) The following example assumes that you install UBA in your home directory.  You need to change the path if you install at a different location.
-
-> echo "alias uba='$HOME/UniqueBible/uba.py'" >> ~/.bashrc
-
-Close and reopen your terminal app, you should then be able to run UBA with this simple command:
-
-> uba
-
-Our setup script automatically makes file "uba.py" executable, but in case it is not running, you may need to set permission on it manually:
-
-> chmod u+x $HOME/UniqueBible/uba.py
-
 # A Note about Installing PySide2 [optional]
 
 PySide2 is a python package required for running UBA.  It is automatically set up for you the first time you run UBA.
