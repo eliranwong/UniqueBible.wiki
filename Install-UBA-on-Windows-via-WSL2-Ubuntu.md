@@ -46,7 +46,7 @@ After Windows is restarted, enter your username and password the first time you 
 
 Run in WSL terminal:
 
-> sudo apt update && sudo apt -y dist-upgrade
+> sudo apt update && sudo apt -y full-upgrade
 
 (Remarks: Password entry is required once when you first use "sudo" in a single session.)
 
