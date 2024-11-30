@@ -61,7 +61,7 @@ cd ~
 python3 -m venv ub
 source ub/bin/activate
 pip install --upgrade uniquebible
-echo "alias uniquebible='"$(which uniquebible)"'" >> ~/.bashrc
+echo "alias uniquebible='. $(pwd)'/activate' && "$(which uniquebible)"'" >> ~/.bashrc
 source ~/.bashrc
 ```
 
