@@ -35,6 +35,14 @@ To run GUI mode:
 uniquebible
 ```
 
+or
+
+```
+ubgui
+```
+
+Windows users, please use `ubgui`
+
 To run a single-turn command, use cli `ub`:
 
 ```
