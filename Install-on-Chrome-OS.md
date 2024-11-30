@@ -10,13 +10,13 @@ Basically, you simply need to download UBA and run it if you have Python and git
 
 Steps to set up for a fresh installation:
 
-1) Install Python and git
+1) Install Python and basic libraries
 
-2) Download UBA
+2) Install UBA
 
 3) Run UBA
 
-# Prepare for Installation
+1. Prepare for Installation
 
 <b>Get python ready!</b>
 
@@ -30,29 +30,20 @@ Below is one of the options we tested:
 
 > sudo apt install -y build-essential python3 python-setuptools python3-pip python3-dev python3-venv libssl-dev libffi-dev libnss3
 
-<b>Get git ready! [optional]</b>
+2. To download:
 
-There are different ways to download UBA, we use git in the following example.
+```
+cd ~
+python3 -m venv ub
+source ub/bin/activate
+pip install --upgrade uniquebible
+echo "alias uniquebible='. $(pwd)/ub/bin/activate && $(which ubgui)'" >> ~/.bashrc
+source ~/.bashrc
+```
 
-To install git, run on terminal:
+3. To run:
 
-> sudo apt install -y git
-
-Don't want to use git?  You can download a zip package of UBA and unzip it instead of using git:
-
-https://github.com/eliranwong/UniqueBible/archive/master.zip
-
-# Download UBA & Run
-
-You simply need to download and run.  Everything else will be set up for you automatically the first time you run UBA.
-
-<b>To download:</b>
-
-> git clone https://github.com/eliranwong/UniqueBible
-
-<b>To run:</b>
-
-> python3 UniqueBible/uba.py
+> uniquebible
 
 A screenshot is provided here, so you may know what to expect during the first-time setup:
 
