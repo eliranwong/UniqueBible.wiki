@@ -17,3 +17,5 @@ A Free Github API Key allows you to use OpenAI models, like gpt-4o
 1. Open Bible Chat
 2. Select "github" as the AI backend
 3. Click settings and enter Github API key
+
+Remarks: You can enter either a single API key or a list of multiple API keys.  For multiple key entry, follow the format: ['api_key_1', 'api_key_2', 'api_key_3'].  Multiple keys take turn for generating responses.
