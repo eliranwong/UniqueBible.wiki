@@ -19,3 +19,7 @@ To export the text of NET
 ## Additional Options
 
 > Bible("NET").exportToMarkdown(agbParagraphs=True, agbSubheadings=True, standardReference=True)
+
+# Exported Files
+
+Find exported files at ~/UniqueBible/temp/
