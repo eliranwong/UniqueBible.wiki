@@ -1,10 +1,3 @@
-# Audio Overview
-
-[![uniquebible](https://github.com/user-attachments/assets/3398fa29-595a-4d0d-82eb-af5aae8e7826)](https://www.youtube.com/watch?v=T9CAgrDz7o4)
-
-[Click to listen on YouTube](https://www.youtube.com/watch?v=T9CAgrDz7o4)
-
-
 # Welcome
 
 UniqueBible.app is a free cross-platform, multi-lingual Bible study application that has extensive features for serious study of the Bible.
@@ -17,6 +10,12 @@ For iOS / Android users, you may either:
 
 \- use our web interface (available OFFLINE): https://github.com/eliranwong/UniqueBible/wiki/Web-Version-%5Bavailable-OFFLINE%5D
 
+# Audio Overview
+
+[![uniquebible](https://github.com/user-attachments/assets/3398fa29-595a-4d0d-82eb-af5aae8e7826)](https://www.youtube.com/watch?v=T9CAgrDz7o4)
+
+[Click to listen on YouTube](https://www.youtube.com/watch?v=T9CAgrDz7o4)
+
 # Development Team
 
 <a href="https://github.com/eliranwong">Eliran Wong</a> is a full-time christian minister, serving a local church in London (UK).
@@ -27,7 +26,7 @@ For iOS / Android users, you may either:
 
 # UniqueBible.app
 
-<img width="750" src="https://github.com/eliranwong/UniqueBible/blob/main/screenshots/screenshot.png">
+<img width="750" src="https://github.com/eliranwong/UniqueBible/blob/main/uniquebible/screenshots/screenshot.png">
 
 [More screenshots](https://github.com/eliranwong/UniqueBible/wiki/Screenshots)
 
