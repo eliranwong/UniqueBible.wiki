@@ -32,7 +32,7 @@ For iOS / Android users, you may either:
 
 ## Latest changes
 
-[Latest changes](https://raw.githubusercontent.com/eliranwong/UniqueBible/master/latest_changes.txt)
+[Latest changes](https://raw.githubusercontent.com/eliranwong/UniqueBible/main/uniquebible/latest_changes.txt)
 
 # Installation
 
