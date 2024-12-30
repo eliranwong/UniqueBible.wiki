@@ -12,9 +12,9 @@ For iOS / Android users, you may either:
 
 # Audio Overview
 
-[![uniquebible](https://github.com/user-attachments/assets/3398fa29-595a-4d0d-82eb-af5aae8e7826)](https://www.youtube.com/watch?v=T9CAgrDz7o4)
+[![Watch the video](https://img.youtube.com/vi/NuTUhAD-zCk/maxresdefault.jpg)](https://youtu.be/NuTUhAD-zCk)
 
-[Click to listen on YouTube](https://www.youtube.com/watch?v=T9CAgrDz7o4)
+[Click to listen on YouTube](https://youtu.be/NuTUhAD-zCk)
 
 # Development Team
 
