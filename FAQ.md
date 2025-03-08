@@ -1,3 +1,23 @@
+
+
+
+
+
+
+
+
+## How to permanently disable the audio toolbar?
+
+Go to UniqueBible/Set Config Flags. Set UseThirdPartyVLCplayer. Next time you start up UBA, the audio toolbar will not be displayed.
+
+## How to update UBA if I installed it via pip?
+
+pip3 install --upgrade uniquebible
+
+## UBA hangs up or crashes when downloading Bible or Commentaries.
+
+In the Set Confg Flags, disable downloadGCloudModulesInSeparateThread. Then try downloading the Bibles and Commentaries again.
+
 ## How to get UBA running if it doesn't start after a recent update?
 
 See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Resolving-update-issues).
