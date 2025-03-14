@@ -111,9 +111,9 @@ Optional Configuration
 * [Command Line Interface](https://github.com/eliranwong/UniqueBible/wiki/Command-Line-Interface)
 * [Telnet Server](https://github.com/eliranwong/UniqueBible/wiki/Remote-CLI)
 
-## UBA Modules
+## GitHub Modules
 
-Additional modules are available for download from user Github repos: 
+Additional modules are available for download from GitHub repos: 
 
 * [UBA Bibles](https://github.com/otseng/UniqueBible_Bibles)
 * [UBA Commentaries](https://github.com/darrelwright/UniqueBible_Commentaries)
@@ -121,6 +121,8 @@ Additional modules are available for download from user Github repos:
 * [UBA Maps-Charts](https://github.com/darrelwright/UniqueBible_Maps-Charts)
 * [UBA PDF](https://github.com/otseng/UniqueBible_PDF)
 * [UBA EPUB](https://github.com/otseng/UniqueBible_EPUB)
+* [UBA Hymn Lyrics](https://github.com/otseng/UniqueBible_Hymn_Lyrics)
+* [UBA Devotionals)[https://github.com/otseng/UniqueBible_Devotionals)
 
 These can be installed directly via the menu.
 
