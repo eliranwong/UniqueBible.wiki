@@ -48,7 +48,7 @@ Optional Configuration
 
 ## Standard resources
 
-After these are downloaded, they are available for off-line use.
+After these are downloaded, they are available for offline use.
 
 * [Bibles](https://github.com/eliranwong/UniqueBible/wiki/Bible-Modules) - includes Hebrew & Greek resources
 * [Commentaries](https://github.com/eliranwong/UniqueBible/wiki/Commentary-Modules)
