@@ -1,3 +1,5 @@
+List of built-in Bibles included for download in UBA:
+
 | Bible | Description |
 | --- | --- |
 | ASV | AmericanStandardVersion |
@@ -22,3 +24,5 @@
 | ULT | unfoldingWordLiteralText |
 | UST | unfoldingWordSimplifiedText |
 | WEB | WorldEnglishBible |
+
+For Bibles available for download from GitHub, see [UniqueBible_Bibles](https://github.com/otseng/UniqueBible_Bibles)
