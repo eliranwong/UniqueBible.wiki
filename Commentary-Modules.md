@@ -1,4 +1,4 @@
-List of built-in commentaries included for download in UBA:
+List of standard commentaries included for download in UBA:
 
 | Commentary | Description |
 | --- | --- |
