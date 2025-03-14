@@ -1,14 +1,9 @@
 
+## Are any Bibles such as NIV, ESV, NASB, etc available for download?
 
+Only public domain Bibles are available directly through the app. However, you are free to use the import 3rd party if you have any other Bible data file.
 
-
-
-
-
-
-## How to permanently disable the audio toolbar?
-
-Go to UniqueBible/Set Config Flags. Set UseThirdPartyVLCplayer. Next time you start up UBA, the audio toolbar will not be displayed.
+https://github.com/eliranwong/UniqueBible/wiki#third-party-resources
 
 ## How to update UBA if I installed it via pip?
 
@@ -26,6 +21,10 @@ See [Resolving update issues](https://github.com/eliranwong/UniqueBible/wiki/Res
 
 See [Using custom fonts with Bibles](https://github.com/eliranwong/UniqueBible/wiki/Using-custom-fonts-with-Bibles).
 
+## How to permanently disable the audio toolbar?
+
+Go to UniqueBible/Set Config Flags. Set UseThirdPartyVLCplayer. Next time you start up UBA, the audio toolbar will not be displayed.
+
 ## I've installed VLC, why can't it play media files?
 
 Install 64 bit VLC, not 32 bit.  See [VLC is not enabled](https://github.com/eliranwong/UniqueBible/issues/797).  
@@ -34,9 +33,9 @@ Install 64 bit VLC, not 32 bit.  See [VLC is not enabled](https://github.com/eli
 
 Use Python 3.8 or higher.  See [#798](https://github.com/eliranwong/UniqueBible/issues/798).
 
-## Does UBA run in anaconda?
+## Does UBA run in Anaconda?
 
-UBA is developed and tested with regular python, so we do not support issues related to anaconda.
+UBA is developed and tested with regular Python, so we do not support issues related to Anaconda.
 
 ## How can I report a bug/issue in the UniqueBibleApp?
 
