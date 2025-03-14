@@ -46,7 +46,7 @@ Optional Configuration
 
 # Features
 
-## Built-in Resources
+## Standard resources
 
 After these are downloaded, they are available for off-line use.
 
@@ -62,8 +62,6 @@ After these are downloaded, they are available for off-line use.
 * Bible Promises
 * Timelines
 * Bible Characters and Locations
-* Devotionals
-* Hymn Lyrics
 
 ## UI
 
@@ -124,7 +122,7 @@ Additional modules are available for download from GitHub repos:
 * [UBA PDF](https://github.com/otseng/UniqueBible_PDF)
 * [UBA EPUB](https://github.com/otseng/UniqueBible_EPUB)
 * [UBA Hymn Lyrics](https://github.com/otseng/UniqueBible_Hymn_Lyrics)
-* [UBA Devotionals)[https://github.com/otseng/UniqueBible_Devotionals)
+* [UBA Devotionals](https://github.com/otseng/UniqueBible_Devotionals)
 
 These can be installed directly via the menu.
 
