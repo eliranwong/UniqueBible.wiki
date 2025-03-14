@@ -13,7 +13,7 @@ List of standard Bibles included for download in UBA:
 |  LXX1i     |  Septuagint / LXX interlinear [main]     |
 |   LXX2    |   Septuagint / LXX [alternate]       |
 |   LXX2i    |  Septuagint / LXX interlinear [alternate]        |
-|   MAB    |   Marvel Annotated Bible       |
+|   MAB    |   [Marvel Annotated Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMAB%3A%3A%3AGen+1%3A1)       |
 |    MIB   |   Marvel Interlinear Bible       |
 |    MOB   |   Marvel Original Bible     |
 |   MPB    |  Marvel Parallel Bible        |
