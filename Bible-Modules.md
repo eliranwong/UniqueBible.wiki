@@ -14,10 +14,10 @@ List of standard Bibles included for download in UBA:
 |   LXX2    |   Septuagint / LXX [alternate]       |
 |   LXX2i    |  Septuagint / LXX interlinear [alternate]        |
 |   MAB    |   [Marvel Annotated Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMAB%3A%3A%3AGen+1%3A1)       |
-|    MIB   |   Marvel Interlinear Bible       |
-|    MOB   |   Marvel Original Bible     |
-|   MPB    |  Marvel Parallel Bible        |
-|   MTB    |   Marvel Trilingual Bible       |
+|    MIB   |   [Marvel Interlinear Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMIB%3A%3A%3AGen+1%3A1)       |
+|    MOB   |   [Marvel Original Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMOB%3A%3A%3AGen+1%3A1)     |
+|   MPB    |  [Marvel Parallel Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMPB%3A%3A%3AGen+1%3A1)        |
+|   MTB    |   [Marvel Trilingual Bible](https://marvelbible.com/index.html?cmd=BIBLE%3A%3A%3AMTB%3A%3A%3AGen+1%3A1)      |
 |  NET     |   New English Translation      |
 |  SBLGNT     |  SBL Greek New Testament        |
 |  SBLGNTl     |   SBL Greek New Testament annotated       |
