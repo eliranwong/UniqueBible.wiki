@@ -48,6 +48,8 @@ Optional Configuration
 
 ## Built-in Resources
 
+After these are downloaded, they are available for off-line use.
+
 * [Bibles](https://github.com/eliranwong/UniqueBible/wiki/Bible-Modules) - includes Hebrew & Greek resources
 * [Commentaries](https://github.com/eliranwong/UniqueBible/wiki/Commentary-Modules)
 * Dictionaries
