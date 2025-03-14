@@ -1,4 +1,4 @@
-List of standard dictionaries in UBA:
+List of dictionaries in UBA:
 
 | Dictionary | Description |
 | --- | --- |
