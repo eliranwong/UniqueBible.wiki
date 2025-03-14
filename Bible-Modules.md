@@ -1,28 +1,27 @@
 List of built-in Bibles included for download in UBA:
 
-| Bible | Description |
-| --- | --- |
-| ASV | AmericanStandardVersion |
-| BSB | BereanStudyBible |
-| CUV | ChineseUnionVersionTraditionalChinese |
-| CUVs | ChineseUnionVersionSimplifiedChinese |
-| ISV | InternationalStandardVersion |
-| KJV | KingJamesVersion |
-| LEB | LexhameEnglishBible |
-| LXX1 | Septuagint/LXX[main] |
-| LXX1i | Septuagint/LXXinterlinear[main] |
-| LXX2 | Septuagint/LXX[alternate] |
-| LXX2i | Septuagint/LXXinterlinear[alternate] |
-| MAB | MarvelAnnotatedBible |
-| MIB | MarvelInterlinearBible |
-| MOB | MarvelOriginalBible |
-| MPB | MarvelParallelBible |
-| MTB | MarvelTrilingualBible |
-| NET | NewEnglishTranslation |
-| SBLGNT | SBLGreekNewTestament |
-| SBLGNTl | SBLGreekNewTestamentannotated |
-| ULT | unfoldingWordLiteralText |
-| UST | unfoldingWordSimplifiedText |
-| WEB | WorldEnglishBible |
-
+| Bible      | Description      |
+|  ---  |  ---  |
+|   ASV    |   American Standard Version    |
+|   BSB    |    Berean Study Bible    |
+|   CUV    |  Chinese Union Version  Traditional Chinese      |
+|   CUVs    |   Chinese Union Version  Simplified Chinese         |
+| ISV  |  International Standard Version      |
+|   KJV    |  King James Version      |
+|   LEB    |   Lexhame English Bible     |
+|    LXX1   |   Septuagint / LXX [main]     |
+|  LXX1i     |  Septuagint / LXX interlinear [main]     |
+|   LXX2    |   Septuagint / LXX [alternate]       |
+|   LXX2i    |  Septuagint / LXX interlinear [alternate]        |
+|   MAB    |   Marvel Annotated Bible       |
+|    MIB   |   Marvel Interlinear Bible       |
+|    MOB   |   Marvel Original Bible     |
+|   MPB    |  Marvel Parallel Bible        |
+|   MTB    |   Marvel Trilingual Bible       |
+|  NET     |   New English Translation      |
+|  SBLGNT     |  SBL Greek New Testament        |
+|  SBLGNTl     |   SBL Greek New Testament annotated       |
+|   ULT    |   unfoldingWord Literal Text       |
+|   UST    |   unfoldingWord Simplified Text      |
+|  WEB     | World English Bible      |
 For Bibles available for download from GitHub, see [UniqueBible_Bibles](https://github.com/otseng/UniqueBible_Bibles)
