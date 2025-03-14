@@ -26,3 +26,5 @@ List of standard Bibles included for download in UBA:
 |  WEB     | World English Bible      |
 
 For additional Bibles available for download from GitHub, see [UniqueBible_Bibles](https://github.com/otseng/UniqueBible_Bibles)
+
+For support of third-party resources, see https://github.com/eliranwong/UniqueBible/wiki#third-party-resources
