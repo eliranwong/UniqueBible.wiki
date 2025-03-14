@@ -46,6 +46,23 @@ Optional Configuration
 
 # Features
 
+## Built-in Resources
+
+* [Bibles](https://github.com/eliranwong/UniqueBible/wiki/Bible-Modules) - includes Hebrew & Greek resources
+* [Commentaries](https://github.com/eliranwong/UniqueBible/wiki/Commentary-Modules)
+* Dictionaries
+* Lexicons
+* Cross References
+* Bible Encyclopedia
+* Treasury of Scripture Knowledge
+* Discourse Analysis
+* Harmonies and Parallels
+* Bible Promises
+* Timelines
+* Bible Characters and Locations
+* Devotionals
+* Hymn Lyrics
+
 ## UI
 
 * [GUI Layout](https://github.com/eliranwong/UniqueBible/wiki/Graphical-User-Interface)
@@ -79,23 +96,6 @@ Optional Configuration
 * Verse highlighting
 * [External files read](https://github.com/eliranwong/UniqueBible/wiki/External-files-read)
 * [External files edit](https://github.com/eliranwong/UniqueBible/wiki/External-files-edit)
-
-## Built-in Resources
-
-* [Marvel resources](https://marvel.bible/)
-* Hebrew & Greek resources
-* Commentaries
-* Dictionary
-* Lexicon
-* Cross References
-* Bible Encyclopedia
-* Treasury of Scripture Knowledge
-* Discourse Analysis
-* Harmonies and Parallels
-* Bible Promises
-* Timelines
-* Bible Characters and Locations
-* Hymn Lyrics
 
 ## Extensions
 
