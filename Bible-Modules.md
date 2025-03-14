@@ -1,4 +1,4 @@
-List of built-in Bibles included for download in UBA:
+List of standard Bibles included for download in UBA:
 
 | Bible | Description      |
 |  ---  |  ---  |
