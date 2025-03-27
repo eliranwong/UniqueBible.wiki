@@ -1,3 +1,16 @@
+## How to fix "Could not find a version that satisfies the requirement"?
+
+When you try to install with `pip install --upgrade uniquebible` and get the following error:
+
+> ERROR: Could not find a version that satisfies the requirement uniquebible (from versions: none)
+
+> ERROR: No matching distribution found for uniquebible
+
+Your Python version must be >= 3.8 and < 3.13.
+
+Run `python -V` to find your version.
+
+One option to install multiple Python versions is [pyenv](https://github.com/pyenv/pyenv).
 
 ## Are any Bibles such as NIV, ESV, NASB, etc available for download?
 
@@ -11,7 +24,7 @@ pip3 install --upgrade uniquebible
 
 ## UBA hangs up or crashes when downloading Bible or Commentaries.
 
-In the Set Confg Flags, disable downloadGCloudModulesInSeparateThread. Then try downloading the Bibles and Commentaries again.
+In the Set Config Flags, disable downloadGCloudModulesInSeparateThread. Then try downloading the Bibles and Commentaries again.
 
 ## How to get UBA running if it doesn't start after a recent update?
 
